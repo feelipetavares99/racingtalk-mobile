@@ -27,8 +27,12 @@ jobs:
       - run: flutter analyze --no-fatal-infos --no-fatal-warnings lib
 
   build:
-    name: Montagem
-    runs-on: macos-26
+    name: Montagem (${{ matrix.runner }})
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [macos-26, macos-26-intel]
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 120
     env:
       LANG: en_US.UTF-8
