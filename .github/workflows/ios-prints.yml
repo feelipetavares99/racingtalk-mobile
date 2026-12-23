@@ -71,11 +71,17 @@ jobs:
           app=$(ls -d build/ios/iphonesimulator/*.app | head -1)
           xcrun simctl install "$device" "$app"
           xcrun simctl launch --console-pty "$device" br.com.racingtalk.app > prints/app.log 2>&1 &
-          for i in $(seq -w 1 100); do
-            xcrun simctl io "$device" screenshot "prints/$i.png" >/dev/null 2>&1 || true
-            echo "$i $(grep -ao 'PRINT:[^:]*' prints/app.log | tail -1)" >> prints/indice.txt
-            if grep -q PRINT_FIM prints/app.log; then break; fi
-            sleep 3
+          for name in 2-entrar 3-criar-conta 4-esqueci-a-senha; do
+            for i in $(seq 240); do
+              if grep -aqE "PRINT:$name:|PRINT_FIM" prints/app.log; then break; fi
+              sleep 1
+            done
+            sleep 2
+            date +"%T $name"
+            xcrun simctl io "$device" screenshot "prints/$name.png" || true
+            date +"%T done"
+            folder=$(grep -ao 'PRINT_PASTA:.*' prints/app.log | head -1 | cut -d: -f2- | tr -d '\r')
+            touch "$folder/$name.ok"
           done
           grep -aE 'PRINT|EXCEPTION|failed|passed' prints/app.log | head -40 || true
           xcrun simctl spawn "$device" log show --last 8m --style compact --predicate 'process == "Runner" AND messageType >= 16' > prints/sistema.log 2>&1 || true

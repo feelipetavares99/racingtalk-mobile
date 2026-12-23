@@ -24,6 +24,7 @@ Future<void> main(List<String> args) async {
 Future<void> _walk() async {
   try {
     _mark('1-abertura');
+    stdout.writeln('PRINT_PASTA:${Directory.systemTemp.path}');
     // The app has to install its binding before the navigator key can be read.
     await _wait(3);
     final DateTime deadline = DateTime.now().add(const Duration(minutes: 3));
@@ -39,18 +40,15 @@ Future<void> _walk() async {
       rootNavigatorKey.currentContext!,
       listen: false,
     );
-    _mark('2-entrar');
-    await _wait(12);
+    await _photograph('2-entrar');
 
     container.read(loginViewModelProvider.notifier).showRegisterScreen();
     await _wait(4);
-    _mark('3-criar-conta');
-    await _wait(12);
+    await _photograph('3-criar-conta');
 
     container.read(loginViewModelProvider.notifier).showForgotPasswordScreen();
     await _wait(4);
-    _mark('4-esqueci-a-senha');
-    await _wait(12);
+    await _photograph('4-esqueci-a-senha');
   } on Object catch (error, stack) {
     stdout.writeln('PRINT_ERRO $error\n$stack');
   } finally {
@@ -77,6 +75,17 @@ bool _isLoginVisible() {
 
   (root as Element).visitChildren(visit);
   return found;
+}
+
+/// Holds the screen until CI creates the `<name>.ok` file in the temporary
+/// folder of the app, because a simulator screenshot can take a minute.
+Future<void> _photograph(String name) async {
+  _mark(name);
+  final File done = File('${Directory.systemTemp.path}/$name.ok');
+  final DateTime deadline = DateTime.now().add(const Duration(minutes: 4));
+  while (!done.existsSync() && DateTime.now().isBefore(deadline)) {
+    await _wait(1);
+  }
 }
 
 void _mark(String name) => stdout.writeln('PRINT:$name:');
