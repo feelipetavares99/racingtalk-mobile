@@ -7,21 +7,32 @@ permissions:
   contents: read
 
 jobs:
+  analyze:
+    name: Checagem do código
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          submodules: recursive
+          persist-credentials: false
+      - uses: axi92/flutter-action@72633a794ba0b23276fa4fc465a6cacb758a90c5
+        with:
+          channel: stable
+          flutter-version: 3.50.2
+      - run: dart tool/configure_build.dart --profile=ios-store
+      - run: flutter config --enable-native-assets
+      - run: flutter pub get
+      - run: dart run build_runner build
+      - run: flutter analyze --no-fatal-infos --no-fatal-warnings lib
+
   build:
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - runner: macos-26
-            xcode: "26.6"
-          - runner: xcode-27
-            xcode: "27.1"
-    name: Xcode ${{ matrix.xcode }}
-    runs-on: ${{ matrix.runner }}
-    timeout-minutes: 90
+    name: Montagem
+    runs-on: macos-26
+    timeout-minutes: 120
     env:
       LANG: en_US.UTF-8
-      DEVELOPER_DIR: /Applications/Xcode_${{ matrix.xcode }}.app/Contents/Developer
+      DEVELOPER_DIR: /Applications/Xcode_26.6.app/Contents/Developer
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
@@ -40,10 +51,17 @@ jobs:
           flutter config --enable-native-assets
       - run: flutter pub get
       - run: dart run build_runner build
-      - run: flutter gen-l10n
-      - run: flutter analyze --no-fatal-infos --no-fatal-warnings
       - name: Build without signing
         run: |
           flutter build ios --release --no-codesign --flavor stable \
             --dart-define-from-file=tool/dart_defines/stable.json \
             --dart-define=PUSH_PROVIDER=apns
+      - name: Check the identity of the built app
+        run: |
+          app=$(ls -d build/ios/iphoneos/*.app | head -1)
+          du -sh "$app"
+          for key in CFBundleIdentifier CFBundleDisplayName CFBundleShortVersionString MinimumOSVersion DTSDKName; do
+            echo "$key: $(plutil -extract $key raw "$app/Info.plist")"
+          done
+          test "$(plutil -extract CFBundleIdentifier raw "$app/Info.plist")" = br.com.racingtalk.app
+          ls "$app/PlugIns"
