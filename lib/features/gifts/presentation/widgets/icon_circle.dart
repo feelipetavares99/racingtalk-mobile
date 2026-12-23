@@ -60,7 +60,7 @@ class GiftIconCircle extends StatelessWidget {
           size: iconSize,
           color: redeemed
               ? context.colors.textTertiaryMuted
-              : context.colors.textOnBrandPrimary,
+              : Colors.white,
         ),
       ),
     );

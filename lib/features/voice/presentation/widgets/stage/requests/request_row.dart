@@ -102,7 +102,7 @@ class _VoiceStageRequestRowState extends ConsumerState<VoiceStageRequestRow>
                 icon,
                 size: _kActionIconSize,
                 color: hovered
-                    ? context.colors.textOnBrandPrimary
+                    ? Colors.white
                     : context.colors.textPrimary,
               ),
             );

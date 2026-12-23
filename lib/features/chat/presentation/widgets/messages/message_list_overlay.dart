@@ -225,9 +225,7 @@ class MessageListNewMessagesBar extends ConsumerWidget {
       ),
     };
     final bool desktop = !isMobile && usesDesktopPointerUi(context);
-    final Color foreground = desktop
-        ? context.colors.brandPrimaryFill
-        : Colors.white;
+    final Color foreground = context.colors.brandPrimaryFill;
     final TextStyle textStyle = context.textStyles.smallText.copyWith(
       color: foreground,
       fontSize: 14,

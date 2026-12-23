@@ -577,7 +577,7 @@ class VideoPlayButtonOverlay extends StatelessWidget {
         ),
         child: Icon(
           Icons.play_arrow,
-          color: context.colors.textOnBrandPrimary,
+          color: Colors.white,
           size: 28,
         ),
       ),

@@ -69,7 +69,7 @@ class GuildDragFeedback extends StatelessWidget {
         ? Colors.transparent
         : colors.serverIconBackground;
     final Color acronymColor = isUnavailable
-        ? colors.textOnBrandPrimary
+        ? Colors.white
         : colors.textPrimary;
     return _FloatingDragIcon(
       child: DecoratedBox(
@@ -86,7 +86,7 @@ class GuildDragFeedback extends StatelessWidget {
                 ? Center(
                     child: PhosphorIcon(
                       PhosphorIconsBold.exclamationMark,
-                      color: colors.textOnBrandPrimary,
+                      color: Colors.white,
                       size: 28,
                     ),
                   )

@@ -262,7 +262,6 @@ class _VolumePopoutControlState extends State<VolumePopoutControl> {
 
   @override
   Widget build(BuildContext context) {
-    final colors = context.colors;
     return CompositedTransformTarget(
       link: _layerLink,
       child: Semantics(
@@ -289,7 +288,7 @@ class _VolumePopoutControlState extends State<VolumePopoutControl> {
                   : _effectiveVolume < 0.67
                   ? Icons.volume_down_rounded
                   : Icons.volume_up_rounded,
-              color: colors.textOnBrandPrimary,
+              color: Colors.white,
               size: widget.iconSize,
             ),
           ),

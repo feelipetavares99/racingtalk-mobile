@@ -6,9 +6,6 @@ on:
 permissions:
   contents: read
 
-env:
-  FLUTTER_VERSION: 3.50.2
-
 jobs:
   analyze:
     name: Checagem do código
@@ -22,7 +19,7 @@ jobs:
       - uses: axi92/flutter-action@72633a794ba0b23276fa4fc465a6cacb758a90c5
         with:
           channel: stable
-          flutter-version: ${{ env.FLUTTER_VERSION }}
+          flutter-version: 3.50.2
       - run: dart tool/configure_build.dart --profile=ios-store
       - run: flutter config --enable-native-assets
       - run: flutter pub get
@@ -37,12 +34,12 @@ jobs:
   # The same suite runs on the upstream release this app is based on, so a
   # failure can be told apart from one that was already there.
   testes:
-    name: Testes ${{ matrix.versao }} ${{ matrix.parte }}/8
+    name: Testes ${{ matrix.versao }} ${{ matrix.parte }}/16
     strategy:
       fail-fast: false
       matrix:
         versao: [racingtalk, original]
-        parte: [1, 2, 3, 4, 5, 6, 7, 8]
+        parte: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
         include:
           - versao: racingtalk
             repo: ${{ github.repository }}
@@ -51,7 +48,7 @@ jobs:
             repo: fluxerapp/flutter_client
             ref: 788a0da91f6743b3cb5c0efe364731b84b8faace
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
@@ -62,7 +59,7 @@ jobs:
       - uses: axi92/flutter-action@72633a794ba0b23276fa4fc465a6cacb758a90c5
         with:
           channel: stable
-          flutter-version: ${{ env.FLUTTER_VERSION }}
+          flutter-version: 3.50.2
       - run: dart tool/configure_build.dart --profile=ios-store
       - run: |
           sudo apt-get update -q
@@ -72,7 +69,7 @@ jobs:
       - run: flutter pub get
       - run: dart run build_runner build
       - run: |
-          flutter test --total-shards 8 --shard-index $((${{ matrix.parte }} - 1)) \
+          flutter test --total-shards 16 --shard-index $((${{ matrix.parte }} - 1)) \
             --reporter compact --file-reporter json:testes.json > testes.log 2>&1 || falhou=1
           tail -5 testes.log
           exit ${falhou:-0}

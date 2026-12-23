@@ -27,7 +27,7 @@ SelectedReactionChipColors selectedReactionChipColorsFor(
         0.18,
       )!,
       border: colors.brandPrimary.withValues(alpha: 0.45),
-      foreground: colors.brandPrimary,
+      foreground: colors.textLink,
     );
   }
   return (
@@ -42,7 +42,7 @@ SelectedReactionChipColors selectedReactionChipColorsFor(
       0.48,
     )!,
     border: colors.brandPrimary,
-    foreground: colors.textOnBrandPrimary,
+    foreground: colors.textPrimary,
   );
 }
 

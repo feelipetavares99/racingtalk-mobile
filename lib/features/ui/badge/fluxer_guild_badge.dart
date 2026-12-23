@@ -111,7 +111,7 @@ class _BuiltInGuildBadge extends StatelessWidget {
     final bool invert = onLightSurface && !isDark;
     final Color sealColor = invert
         ? context.colors.brandPrimary
-        : context.colors.brandPrimaryFill;
+        : Colors.white;
     final Color iconColor = invert
         ? context.colors.brandPrimaryFill
         : context.colors.brandPrimary;

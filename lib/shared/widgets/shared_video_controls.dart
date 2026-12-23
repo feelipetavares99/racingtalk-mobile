@@ -42,7 +42,6 @@ class SharedVideoControls extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final colors = context.colors;
     final FluxerLocalizations l10n = FluxerLocalizations.of(context);
     return MouseRegion(
       onHover: (_) => onShowControls(),
@@ -121,7 +120,7 @@ class SharedVideoControls extends StatelessWidget {
                             isPlaying
                                 ? Icons.pause_rounded
                                 : Icons.play_arrow_rounded,
-                            color: colors.textOnBrandPrimary,
+                            color: Colors.white,
                             size: 18,
                           ),
                         ),
@@ -149,7 +148,7 @@ class SharedVideoControls extends StatelessWidget {
                             child: Text(
                               '${playbackRate}x',
                               style: context.textStyles.smallText.copyWith(
-                                color: colors.textOnBrandPrimary,
+                                color: Colors.white,
                                 fontSize: 11,
                               ),
                             ),
@@ -165,7 +164,7 @@ class SharedVideoControls extends StatelessWidget {
                           onPressed: onToggleFullscreen,
                           icon: Icon(
                             Icons.fullscreen_rounded,
-                            color: colors.textOnBrandPrimary,
+                            color: Colors.white,
                             size: 18,
                           ),
                         ),

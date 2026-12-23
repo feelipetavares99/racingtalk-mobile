@@ -69,7 +69,7 @@ class _VoiceActivityBadge extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final Color glyphColor = context.colors.textOnBrandPrimary;
+    const Color glyphColor = Colors.white;
     final Widget glyph;
     switch (type) {
       case VoiceActivityType.video:
@@ -140,7 +140,7 @@ class _PauseBadge extends StatelessWidget {
         child: PhosphorIcon(
           PhosphorIconsFill.pause,
           size: 12,
-          color: context.colors.textOnBrandPrimary,
+          color: Colors.white,
         ),
       ),
     );

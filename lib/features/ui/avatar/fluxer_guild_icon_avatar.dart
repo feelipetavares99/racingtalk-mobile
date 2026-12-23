@@ -52,7 +52,7 @@ class FluxerGuildIconAvatar extends StatelessWidget {
       return Center(
         child: PhosphorIcon(
           PhosphorIconsBold.exclamationMark,
-          color: colors.textOnBrandPrimary,
+          color: Colors.white,
           size: _kUnavailableIconSize,
         ),
       );

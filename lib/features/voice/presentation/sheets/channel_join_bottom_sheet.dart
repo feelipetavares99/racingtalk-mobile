@@ -327,7 +327,9 @@ class _LobbyActionTile extends StatelessWidget {
         : primaryWhenNotActive
         ? colors.brandPrimary
         : colors.backgroundTertiary;
-    final Color iconColor = isEmphasis
+    final Color iconColor = activeIsDanger && isActive
+        ? Colors.white
+        : isEmphasis
         ? colors.textOnBrandPrimary
         : colors.textPrimary;
     return Semantics(

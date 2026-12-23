@@ -533,7 +533,7 @@ class _ForumPostTitle extends StatelessWidget {
             child: Text(
               l10n.forumPostNewBadge,
               style: context.textStyles.smallText.copyWith(
-                color: colors.textOnBrandPrimary,
+                color: Colors.white,
                 fontSize: 11,
                 fontWeight: FontWeight.w700,
                 height: 18 / 11,

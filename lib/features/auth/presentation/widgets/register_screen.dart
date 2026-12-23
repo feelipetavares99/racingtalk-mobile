@@ -664,7 +664,15 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                                     Localizations.localeOf(context).toString(),
                                   )
                                   .format(DateTime(2000, 12, 30))
-                                  .replaceAll('2000', 'yyyy')
+                                  .replaceAll(
+                                    '2000',
+                                    Localizations.localeOf(
+                                              context,
+                                            ).languageCode ==
+                                            'pt'
+                                        ? 'aaaa'
+                                        : 'yyyy',
+                                  )
                                   .replaceAll('30', 'dd')
                                   .replaceAll('12', 'mm'),
                         style: textStyles.bodySmall.copyWith(
