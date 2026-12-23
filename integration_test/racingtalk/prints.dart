@@ -24,6 +24,8 @@ Future<void> main(List<String> args) async {
 Future<void> _walk() async {
   try {
     _mark('1-abertura');
+    // The app has to install its binding before the navigator key can be read.
+    await _wait(3);
     final DateTime deadline = DateTime.now().add(const Duration(minutes: 3));
     while (!_isLoginVisible()) {
       if (DateTime.now().isAfter(deadline)) {
