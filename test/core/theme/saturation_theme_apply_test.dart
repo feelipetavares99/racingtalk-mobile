@@ -28,7 +28,7 @@ void main() {
       context,
     ).extension<FluxerColorTheme>()!.brandPrimary;
     expect(after, isNot(before));
-    expect(after.toARGB32(), const Color(0xFF8C8C8C).toARGB32());
+    expect(after.toARGB32(), const Color(0xFF8F8F8F).toARGB32());
   });
 
   testWidgets('previewSaturationFactor updates theme live', (tester) async {

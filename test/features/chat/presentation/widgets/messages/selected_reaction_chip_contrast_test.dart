@@ -10,6 +10,8 @@ import 'package:fluxer_app/core/theme/fluxer_color_theme.dart';
 import 'package:fluxer_app/core/theme/fluxer_layout_theme.dart';
 import 'package:fluxer_app/core/theme/fluxer_text_theme.dart';
 import 'package:fluxer_app/core/theme/fluxer_theme.dart';
+import 'package:fluxer_app/core/theme/fluxer_theme_mode.dart';
+import 'package:fluxer_app/core/theme/racingtalk_brand.dart';
 import 'package:fluxer_app/core/theme/reaction_chip_colors.dart';
 import 'package:fluxer_app/core/theme/themes/coal.dart';
 import 'package:fluxer_app/core/theme/themes/dark.dart';
@@ -29,15 +31,23 @@ typedef _Theme = ({
   Brightness brightness,
 });
 
+_Theme _branded(String name, FluxerThemeMode mode, FluxerColorTheme colors) => (
+  name: name,
+  colors: applyRacingTalkBrand(colors, mode: mode),
+  brightness: mode == FluxerThemeMode.light
+      ? Brightness.light
+      : Brightness.dark,
+);
+
 final List<_Theme> _themes = <_Theme>[
-  (name: 'dark', colors: buildDarkColorTheme(), brightness: Brightness.dark),
-  (name: 'coal', colors: buildCoalColorTheme(), brightness: Brightness.dark),
-  (
-    name: 'dark legacy',
-    colors: buildDarkLegacyColorTheme(),
-    brightness: Brightness.dark,
+  _branded('dark', FluxerThemeMode.dark, buildDarkColorTheme()),
+  _branded('coal', FluxerThemeMode.coal, buildCoalColorTheme()),
+  _branded(
+    'dark legacy',
+    FluxerThemeMode.darkLegacy,
+    buildDarkLegacyColorTheme(),
   ),
-  (name: 'light', colors: buildLightColorTheme(), brightness: Brightness.light),
+  _branded('light', FluxerThemeMode.light, buildLightColorTheme()),
 ];
 
 double _luminance(Color c) => c.computeLuminance();

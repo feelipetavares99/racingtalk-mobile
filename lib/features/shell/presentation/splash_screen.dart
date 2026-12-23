@@ -17,8 +17,8 @@ import 'package:fluxer_app/core/providers/instance/active_instance_compatibility
 import 'package:fluxer_app/core/providers/instance/active_instance_provider.dart';
 import 'package:fluxer_app/core/providers/instance/well_known_provider.dart';
 import 'package:fluxer_app/core/router/fluxer_router.dart';
-import 'package:fluxer_app/core/theme/color_utils.dart';
 import 'package:fluxer_app/core/theme/fluxer_theme_extension.dart';
+import 'package:fluxer_app/core/theme/racingtalk_brand.dart';
 import 'package:fluxer_app/features/auth/presentation/widgets/instance_domain_icon.dart';
 import 'package:fluxer_app/features/auth/presentation/widgets/offline_account_switcher_link.dart';
 import 'package:fluxer_app/features/auth/providers/account_manager_provider.dart';
@@ -33,7 +33,7 @@ import 'package:fluxer_app/features/shell/presentation/widgets/service_status_co
 import 'package:fluxer_app/features/shell/providers/service_status/incident_provider.dart';
 import 'package:fluxer_app/features/shell/utils/splash_quotes.dart';
 import 'package:fluxer_app/features/ui/animation/animation_controller_visibility_extension.dart';
-import 'package:fluxer_app/features/ui/background/starfield_background.dart';
+import 'package:fluxer_app/features/ui/background/carbon_background.dart';
 import 'package:fluxer_app/features/ui/button/fluxer_button.dart';
 import 'package:fluxer_app/features/ui/icons/instance_branding_image.dart';
 import 'package:fluxer_app/features/ui/tappable/fluxer_gesture_detector.dart';
@@ -58,9 +58,9 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
   static const Duration _problemsDelay = Duration(seconds: 10);
   static const Duration _hydrationWaitLimit = Duration(milliseconds: 1500);
   static const Duration _footerFadeDuration = Duration(milliseconds: 400);
-  static const Color _splashMutedText = Color(0xFF9B94B8);
-  static const Color _splashLinkText = Color(0xFFC4B8F0);
-  static const Color _splashQuoteText = Color(0xFFD6D0EC);
+  static const Color _splashMutedText = Color(0xFFAAAAAF);
+  static const Color _splashLinkText = Color(0xFFFFA686);
+  static const Color _splashQuoteText = Color(0xFFF2F2F5);
 
   static const Duration _zoomRevealMinVisible = Duration(seconds: 3);
 
@@ -254,12 +254,11 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
       ref
           .read(splashRevealZoomProvider.notifier)
           .setZoom(value: usePageZoomTransition);
-      final Color brand = context.colors.brandPrimary;
       SplashRevealOverlay.show(
         context: context,
         coverColor: context.colors.backgroundPrimary,
-        logoBrandColor: brand,
-        logoBrandSymbolColor: ColorUtils.bestContrastColor(brand.toARGB32()),
+        logoBrandColor: RacingTalkBrand.carbon,
+        logoBrandSymbolColor: RacingTalkBrand.orange,
         logoCenterGlobal:
             _logoCenterGlobal() ??
             MediaQuery.sizeOf(context).center(Offset.zero),
@@ -584,7 +583,7 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
 
     return Scaffold(
       backgroundColor: Colors.transparent,
-      body: StarfieldBackground(
+      body: CarbonBackground(
         child: Stack(
           fit: StackFit.expand,
           children: [
@@ -650,10 +649,7 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
                         ExcludeSemantics(
                           child: KeyedSubtree(
                             key: _logoKey,
-                            child: InstanceBrandMark(
-                              size: _logoHeight,
-                              backgroundColor: context.colors.brandPrimary,
-                            ),
+                            child: const InstanceBrandMark(size: _logoHeight),
                           ),
                         ),
                     ],

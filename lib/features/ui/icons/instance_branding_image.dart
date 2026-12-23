@@ -6,6 +6,7 @@ import 'package:fluxer_app/core/instance/instance_constants.dart';
 import 'package:fluxer_app/core/instance/runtime_config.dart';
 import 'package:fluxer_app/core/providers/instance/runtime_config_provider.dart';
 import 'package:fluxer_app/core/theme/fluxer_theme_extension.dart';
+import 'package:fluxer_app/core/theme/racingtalk_brand.dart';
 import 'package:fluxer_app/features/ui/icons/fluxer_brand_logo.dart';
 import 'package:fluxer_app/material_ui.dart';
 
@@ -23,15 +24,24 @@ class InstanceBrandMark extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final ({String? compactMarkUrl, String? themeColorHex}) branding = ref
-        .watch(
-          instanceRuntimeConfigProvider.select(
-            (InstanceRuntimeConfig config) => (
-              compactMarkUrl: config.compactMarkUrl,
-              themeColorHex: config.themeColorHex,
-            ),
-          ),
-        );
+    final ({String? compactMarkUrl, String? themeColorHex, String productName})
+    branding = ref.watch(
+      instanceRuntimeConfigProvider.select(
+        (InstanceRuntimeConfig config) => (
+          compactMarkUrl: config.compactMarkUrl,
+          themeColorHex: config.themeColorHex,
+          productName: config.productName,
+        ),
+      ),
+    );
+    // RacingTalk always shows the bundled symbol, as the desktop app does.
+    if (branding.productName == InstanceConstants.defaultProductName) {
+      return FluxerBrandLogo(
+        size: size,
+        backgroundColor: backgroundColor ?? RacingTalkBrand.carbon,
+        symbolColor: symbolColor ?? RacingTalkBrand.orange,
+      );
+    }
     final Color fill =
         backgroundColor ??
         parseCssHexColor(branding.themeColorHex) ??
@@ -175,11 +185,13 @@ class _FallbackWordmark extends StatelessWidget {
         label: productName,
         image: true,
         child: ExcludeSemantics(
-          child: SvgPicture.asset(
-            Assets.fluxerWordmarkMonochrome,
-            height: height,
-            theme: SvgTheme(currentColor: color),
-          ),
+          child: ThemeData.estimateBrightnessForColor(color) == Brightness.light
+              ? SvgPicture.asset(Assets.racingTalkSignature, height: height)
+              : SvgPicture.asset(
+                  Assets.fluxerWordmarkMonochrome,
+                  height: height,
+                  theme: SvgTheme(currentColor: color),
+                ),
         ),
       );
     }

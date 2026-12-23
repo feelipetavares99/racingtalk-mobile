@@ -13,7 +13,7 @@ const String kAndroidPushSilentDirectMessageChannelId =
     'fluxer_direct_messages_silent';
 
 const String kAndroidPushNotificationIcon = '@drawable/ic_stat_fluxer';
-const Color kAndroidPushAccentColor = Color(0xFF4641D9);
+const Color kAndroidPushAccentColor = Color(0xFFFF5A1F);
 
 String androidPushChannelId(
   Map<String, String> payload, {

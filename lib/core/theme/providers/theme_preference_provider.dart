@@ -15,6 +15,7 @@ import 'package:fluxer_app/core/theme/custom_theme_css.dart';
 import 'package:fluxer_app/core/theme/fluxer_color_theme.dart';
 import 'package:fluxer_app/core/theme/fluxer_text_theme.dart';
 import 'package:fluxer_app/core/theme/fluxer_theme_mode.dart';
+import 'package:fluxer_app/core/theme/racingtalk_brand.dart';
 import 'package:fluxer_app/core/theme/system_dynamic_colors.dart';
 import 'package:fluxer_app/core/theme/themes/coal.dart';
 import 'package:fluxer_app/core/theme/themes/dark.dart';
@@ -82,7 +83,11 @@ FluxerColorTheme _themedColor(
   }
   final FluxerColorTheme theme = applyCustomThemeCss(
     applySystemDynamicColors(
-      builder(saturationFactor: saturationFactor),
+      applyRacingTalkBrand(
+        builder(saturationFactor: saturationFactor),
+        mode: mode,
+        saturationFactor: saturationFactor,
+      ),
       palette: dynamicPalette,
       saturationFactor: saturationFactor,
     ),

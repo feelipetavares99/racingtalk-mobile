@@ -3,7 +3,8 @@ import 'dart:ui' show lerpDouble;
 
 import 'package:flutter/scheduler.dart';
 import 'package:fluxer_app/core/theme/color_utils.dart';
-import 'package:fluxer_app/features/ui/background/starfield_background.dart';
+import 'package:fluxer_app/core/theme/racingtalk_brand.dart';
+import 'package:fluxer_app/features/ui/background/carbon_background.dart';
 import 'package:fluxer_app/features/ui/icons/instance_branding_image.dart';
 import 'package:fluxer_app/material_ui.dart';
 
@@ -22,7 +23,7 @@ class SplashRevealOverlay {
   static const int maxTickMicros = 32000;
 
   static final Color silhouetteSymbolColor = ColorUtils.dim(
-    StarfieldBackground.cutoutSymbolColor,
+    RacingTalkBrand.orange,
     0.3,
   );
 
@@ -184,8 +185,8 @@ class _SplashRevealOverlayWidgetState extends State<_SplashRevealOverlayWidget>
     return renderObject.globalToLocal(widget.logoCenterGlobal);
   }
 
-  static const Widget _starfield = RepaintBoundary(
-    child: StarfieldBackground(animate: false),
+  static const Widget _carbon = RepaintBoundary(
+    child: CarbonBackground(),
   );
 
   ({Color fill, Color symbol}) _logoColors(double t) {
@@ -222,7 +223,7 @@ class _SplashRevealOverlayWidgetState extends State<_SplashRevealOverlayWidget>
           child: Stack(
             fit: StackFit.expand,
             children: [
-              Opacity(opacity: coverOpacity, child: _starfield),
+              Opacity(opacity: coverOpacity, child: _carbon),
               CustomPaint(
                 painter: _SplashRevealPainter(
                   symbolColor: SplashRevealOverlay.silhouetteSymbolColor,
@@ -261,7 +262,7 @@ class _SplashRevealOverlayWidgetState extends State<_SplashRevealOverlayWidget>
         child: Stack(
           fit: StackFit.expand,
           children: [
-            Opacity(opacity: coverOpacity, child: _starfield),
+            Opacity(opacity: coverOpacity, child: _carbon),
             Positioned(
               left: center.dx - logoHalf,
               top: center.dy - logoHalf,
@@ -336,13 +337,17 @@ class _SplashRevealPainter extends CustomPainter {
   }
 }
 
-const String _kFluxerSymbolPathData =
-    'M121.272 233.143c-13.443 0-24.6738-10.866-23.0194-24.208 1.7884-14.418 5.4904-26.692 11.1064-36.821 8.685-15.39 19.962-26.59 33.828-33.6 14.019-7.009 28.8-10.514 44.343-10.514 15.543 0 29.638 3.505 42.286 10.514 12.8 6.857 27.657 17.372 44.571 31.543 11.429 9.6 20.419 16.457 26.972 20.572 6.704 3.961 14.171 5.942 22.4 5.942 13.257 0 23.695-4.723 31.314-14.171 3.633-4.505 6.348-10.015 8.145-16.53 3.686-13.366 14.025-25.07 27.889-25.07 13.392 0 24.638 10.739 23.095 24.042-1.681 14.49-5.391 26.819-11.129 36.987-8.686 15.39-20.038 26.59-34.057 33.6-14.019 7.009-28.8 10.514-44.343 10.514-15.543 0-29.714-3.276-42.514-9.829-12.8-6.704-27.581-17.447-44.343-32.228-10.972-9.6-19.886-16.381-26.743-20.343-6.857-4.114-14.4-6.172-22.629-6.172-12.343 0-22.552 4.267-30.628 12.8-4.204 4.442-7.252 10.452-9.143 18.031-3.337 13.367-13.623 24.941-27.401 24.941Zm0 138.057c-13.443 0-24.6738-10.866-23.0194-24.207 1.7884-14.419 5.4904-26.693 11.1064-36.822 8.685-15.39 19.962-26.59 33.828-33.6 14.019-7.009 28.8-10.514 44.343-10.514 15.543 0 29.638 3.505 42.286 10.514 12.8 6.858 27.657 17.372 44.571 31.543 11.429 9.6 20.419 16.457 26.972 20.572 6.704 3.962 14.171 5.943 22.4 5.943 13.257 0 23.695-4.724 31.314-14.172 3.633-4.505 6.348-10.015 8.145-16.53 3.686-13.366 14.025-25.07 27.889-25.07 13.392 0 24.638 10.74 23.095 24.042-1.681 14.49-5.391 26.819-11.129 36.987-8.686 15.39-20.038 26.59-34.057 33.6-14.019 7.009-28.8 10.514-44.343 10.514-15.543 0-29.714-3.276-42.514-9.829-12.8-6.704-27.581-17.447-44.343-32.228-10.972-9.6-19.886-16.381-26.743-20.343-6.857-4.114-14.4-6.171-22.629-6.171-12.343 0-22.552 4.266-30.628 12.8-4.204 4.441-7.252 10.451-9.143 18.03-3.337 13.367-13.623 24.941-27.401 24.941Z';
+const String _kSymbolPathData =
+    'M104.43 141.96 339.06 308.65C341.55 310.42 342.14 313.87 340.37 316.36C338.6 318.85 335.15 319.44 332.66 317.67C332.66 317.67 98.03 150.98 98.03 150.98C95.54 149.21 94.95 145.76 96.72 143.27C98.49 140.78 101.94 140.19 104.43 141.96Z'
+    'M189.75 171.98 411.94 329.98C414.43 331.75 415.01 335.21 413.24 337.69C411.47 340.18 408.02 340.77 405.53 339C405.53 339 183.35 181 183.35 181C180.86 179.23 180.27 175.77 182.04 173.29C183.81 170.8 187.27 170.21 189.75 171.98Z'
+    'M188.92 171.95 336.25 171.95C339.31 171.95 341.78 174.42 341.78 177.48C341.78 180.53 339.31 183.01 336.25 183.01C336.25 183.01 188.92 183.01 188.92 183.01C185.87 183.01 183.39 180.53 183.39 177.48C183.39 174.42 185.87 171.95 188.92 171.95Z'
+    'M279.63 276.58 151.25 368.22C148.76 370 145.31 369.42 143.54 366.93C141.76 364.45 142.34 360.99 144.82 359.22C144.82 359.22 273.2 267.58 273.2 267.58C275.69 265.8 279.14 266.38 280.91 268.87C282.69 271.35 282.11 274.81 279.63 276.58Z'
+    'M147.05 358.98 336.25 358.98C339.31 358.98 341.78 361.46 341.78 364.51C341.78 367.56 339.31 370.04 336.25 370.04C336.25 370.04 147.05 370.04 147.05 370.04C144 370.04 141.52 367.56 141.52 364.51C141.52 361.46 144 358.98 147.05 358.98Z';
 
 Path? _symbolPath;
 
 Path splashRevealSymbolPath() {
-  return _symbolPath ??= _parseSplashRevealSvgPath(_kFluxerSymbolPathData);
+  return _symbolPath ??= _parseSplashRevealSvgPath(_kSymbolPathData);
 }
 
 Path _parseSplashRevealSvgPath(String source) {

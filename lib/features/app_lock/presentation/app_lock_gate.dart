@@ -7,7 +7,7 @@ import 'package:fluxer_app/core/platform/android_app_lock.dart';
 import 'package:fluxer_app/core/platform/fluxer_platform.dart';
 import 'package:fluxer_app/core/router/fluxer_router.dart';
 import 'package:fluxer_app/features/app_lock/presentation/app_lock_screen.dart';
-import 'package:fluxer_app/features/ui/background/starfield_background.dart';
+import 'package:fluxer_app/features/ui/background/carbon_background.dart';
 import 'package:fluxer_app/material_ui.dart';
 
 class AppLockGate extends ConsumerStatefulWidget {
@@ -46,7 +46,7 @@ class _AppLockGateState extends ConsumerState<AppLockGate> {
 
   Widget? _overlay(AppLockState lock) {
     if (!lock.loaded) {
-      return const StarfieldBackdrop();
+      return const CarbonBackground();
     }
     if (!lock.enabled) {
       return null;
@@ -55,7 +55,7 @@ class _AppLockGateState extends ConsumerState<AppLockGate> {
       return const _AppLockNavigator();
     }
     if (lock.isPrivacyCovered) {
-      return const StarfieldBackdrop();
+      return const CarbonBackground();
     }
     return null;
   }

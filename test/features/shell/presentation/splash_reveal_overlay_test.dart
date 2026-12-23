@@ -7,7 +7,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:fluxer_app/core/instance/runtime_config.dart';
 import 'package:fluxer_app/core/providers/instance/runtime_config_provider.dart';
 import 'package:fluxer_app/features/shell/presentation/splash_reveal_overlay.dart';
-import 'package:fluxer_app/features/ui/background/starfield_background.dart';
+import 'package:fluxer_app/features/ui/background/carbon_background.dart';
 import 'package:fluxer_app/features/ui/icons/instance_branding_image.dart';
 import 'package:fluxer_app/material_ui.dart';
 
@@ -101,7 +101,7 @@ void main() {
       }
 
       expect(find.byType(InstanceBrandMark), findsNothing);
-      expect(find.byType(StarfieldBackground), findsOneWidget);
+      expect(find.byType(CarbonBackground), findsOneWidget);
 
       await tester.pumpAndSettle();
     });
@@ -178,10 +178,10 @@ void main() {
       await tester.tap(find.text('reveal'));
       await tester.pump();
 
-      expect(find.byType(StarfieldBackground), findsOneWidget);
+      expect(find.byType(CarbonBackground), findsOneWidget);
       expect(
         find.ancestor(
-          of: find.byType(StarfieldBackground),
+          of: find.byType(CarbonBackground),
           matching: find.byType(ExcludeSemantics),
         ),
         findsWidgets,

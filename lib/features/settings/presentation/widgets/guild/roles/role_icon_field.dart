@@ -10,6 +10,8 @@ import 'package:fluxer_app/core/theme/fluxer_layout_theme.dart';
 import 'package:fluxer_app/core/theme/fluxer_text_theme.dart';
 import 'package:fluxer_app/core/theme/fluxer_theme.dart';
 import 'package:fluxer_app/core/theme/fluxer_theme_extension.dart';
+import 'package:fluxer_app/core/theme/fluxer_theme_mode.dart';
+import 'package:fluxer_app/core/theme/racingtalk_brand.dart';
 import 'package:fluxer_app/core/theme/themes/dark.dart';
 import 'package:fluxer_app/core/theme/themes/light.dart';
 import 'package:fluxer_app/features/chat/presentation/widgets/pickers/expression_picker.dart';
@@ -364,8 +366,14 @@ class _RoleIconPreviewThemes {
   _RoleIconPreviewThemes._();
 
   static final FluxerLayoutTheme _layout = FluxerLayoutTheme.scaled();
-  static final FluxerColorTheme _darkColors = buildDarkColorTheme();
-  static final FluxerColorTheme _lightColors = buildLightColorTheme();
+  static final FluxerColorTheme _darkColors = applyRacingTalkBrand(
+    buildDarkColorTheme(),
+    mode: FluxerThemeMode.dark,
+  );
+  static final FluxerColorTheme _lightColors = applyRacingTalkBrand(
+    buildLightColorTheme(),
+    mode: FluxerThemeMode.light,
+  );
   static final ThemeData dark = buildFluxerTheme(
     colorTheme: _darkColors,
     textTheme: FluxerTextTheme.fromColors(_darkColors),

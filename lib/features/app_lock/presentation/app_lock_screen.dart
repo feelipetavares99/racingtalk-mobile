@@ -14,7 +14,7 @@ import 'package:fluxer_app/features/auth/domain/stored_account.dart';
 import 'package:fluxer_app/features/auth/presentation/widgets/auth_viewport.dart';
 import 'package:fluxer_app/features/auth/presentation/widgets/form_error_text.dart';
 import 'package:fluxer_app/features/auth/providers/account_manager_provider.dart';
-import 'package:fluxer_app/features/ui/background/starfield_background.dart';
+import 'package:fluxer_app/features/ui/background/carbon_background.dart';
 import 'package:fluxer_app/features/ui/bottom_sheet/fluxer_confirm_sheet.dart';
 import 'package:fluxer_app/features/ui/button/fluxer_button.dart';
 import 'package:fluxer_app/features/ui/icons/instance_branding_image.dart';
@@ -221,7 +221,7 @@ class _AppLockScreenState extends ConsumerState<AppLockScreen> {
 
     return Scaffold(
       backgroundColor: Colors.transparent,
-      body: StarfieldBackground(
+      body: CarbonBackground(
         child: AuthViewport(
           maxWidth: 448,
           padding: EdgeInsets.symmetric(
@@ -233,7 +233,7 @@ class _AppLockScreenState extends ConsumerState<AppLockScreen> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Center(
-                child: InstanceWordmark(height: 32, color: colors.textPrimary),
+                child: InstanceWordmark(height: 56, color: colors.textPrimary),
               ),
               SizedBox(height: layout.s8),
               Center(

@@ -1,0 +1,83 @@
+name: Checagem e testes
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  FLUTTER_VERSION: 3.50.2
+
+jobs:
+  analyze:
+    name: Checagem do código
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          submodules: recursive
+          persist-credentials: false
+      - uses: axi92/flutter-action@72633a794ba0b23276fa4fc465a6cacb758a90c5
+        with:
+          channel: stable
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+      - run: dart tool/configure_build.dart --profile=ios-store
+      - run: flutter config --enable-native-assets
+      - run: flutter pub get
+      - run: flutter gen-l10n
+      - uses: actions/upload-artifact@v4
+        with:
+          name: textos-gerados
+          path: lib/l10n/generated/fluxer_localizations_pt.dart
+      - run: dart run build_runner build
+      - run: flutter analyze --no-fatal-infos --no-fatal-warnings lib test/core/theme test/features/shell
+
+  # The same suite runs on the upstream release this app is based on, so a
+  # failure can be told apart from one that was already there.
+  testes:
+    name: Testes ${{ matrix.versao }} ${{ matrix.parte }}/8
+    strategy:
+      fail-fast: false
+      matrix:
+        versao: [racingtalk, original]
+        parte: [1, 2, 3, 4, 5, 6, 7, 8]
+        include:
+          - versao: racingtalk
+            repo: ${{ github.repository }}
+            ref: ${{ github.sha }}
+          - versao: original
+            repo: fluxerapp/flutter_client
+            ref: 788a0da91f6743b3cb5c0efe364731b84b8faace
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          repository: ${{ matrix.repo }}
+          ref: ${{ matrix.ref }}
+          submodules: recursive
+          persist-credentials: false
+      - uses: axi92/flutter-action@72633a794ba0b23276fa4fc465a6cacb758a90c5
+        with:
+          channel: stable
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+      - run: dart tool/configure_build.dart --profile=ios-store
+      - run: |
+          (cd fluxer && rustup toolchain install)
+          flutter config --enable-native-assets
+      - run: flutter pub get
+      - run: dart run build_runner build
+      - run: |
+          flutter test --total-shards 8 --shard-index $((${{ matrix.parte }} - 1)) \
+            --reporter compact --file-reporter json:testes.json > testes.log 2>&1 || falhou=1
+          tail -5 testes.log
+          exit ${falhou:-0}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: testes-${{ matrix.versao }}-${{ matrix.parte }}
+          path: |
+            testes.json
+            testes.log

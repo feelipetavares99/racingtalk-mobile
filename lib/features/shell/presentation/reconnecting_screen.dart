@@ -12,7 +12,7 @@ import 'package:fluxer_app/features/shell/presentation/widgets/instance_unavaila
 import 'package:fluxer_app/features/shell/presentation/widgets/service_status_connection_footer.dart';
 import 'package:fluxer_app/features/shell/providers/service_status/incident_provider.dart';
 import 'package:fluxer_app/features/shell/providers/service_status/maintenance_provider.dart';
-import 'package:fluxer_app/features/ui/background/starfield_background.dart';
+import 'package:fluxer_app/features/ui/background/carbon_background.dart';
 import 'package:fluxer_app/features/ui/icons/instance_branding_image.dart'
     show InstanceBrandMark;
 import 'package:fluxer_app/material_ui.dart';
@@ -87,7 +87,7 @@ class _ReconnectingScreenState extends ConsumerState<ReconnectingScreen> {
     });
     return Scaffold(
       backgroundColor: Colors.transparent,
-      body: StarfieldBackground(
+      body: CarbonBackground(
         child: SafeArea(
           child: Center(
             child: ConstrainedBox(

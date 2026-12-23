@@ -16,7 +16,7 @@ import 'package:fluxer_app/features/auth/providers/auth_providers.dart';
 import 'package:fluxer_app/features/auth/providers/instance_selector_provider.dart';
 import 'package:fluxer_app/features/auth/providers/login_view_model.dart';
 import 'package:fluxer_app/features/shell/presentation/responsive_layout.dart';
-import 'package:fluxer_app/features/ui/background/starfield_background.dart';
+import 'package:fluxer_app/features/ui/background/carbon_background.dart';
 import 'package:fluxer_app/features/ui/icons/instance_branding_image.dart';
 import 'package:fluxer_app/material_ui.dart';
 
@@ -113,7 +113,7 @@ class LoginScreen extends ConsumerWidget {
 
     return Scaffold(
       backgroundColor: Colors.transparent,
-      body: StarfieldBackground(
+      body: CarbonBackground(
         child: Center(
           child: Container(
             width: 800,
@@ -143,7 +143,7 @@ class LoginScreen extends ConsumerWidget {
                           const InstanceBrandMark(size: 128),
                           SizedBox(height: layout.s4),
                           InstanceWordmark(
-                            height: 36,
+                            height: 48,
                             color: context.colors.textPrimary,
                           ),
                         ],
@@ -172,7 +172,7 @@ class LoginScreen extends ConsumerWidget {
 
     return Scaffold(
       backgroundColor: Colors.transparent,
-      body: StarfieldBackground(
+      body: CarbonBackground(
         child: AuthViewport(
           maxWidth: 448,
           padding: EdgeInsets.symmetric(
@@ -181,7 +181,7 @@ class LoginScreen extends ConsumerWidget {
           ),
           child: Column(
             children: [
-              InstanceWordmark(height: 32, color: context.colors.textPrimary),
+              InstanceWordmark(height: 56, color: context.colors.textPrimary),
               SizedBox(height: layout.s8),
               _buildAuthContent(context, ref),
             ],

@@ -9,7 +9,7 @@ import 'package:fluxer_app/core/theme/fluxer_layout_theme.dart';
 import 'package:fluxer_app/core/theme/fluxer_motion_theme.dart';
 import 'package:fluxer_app/core/theme/fluxer_theme_extension.dart';
 import 'package:fluxer_app/features/ui/animation/animation_controller_visibility_extension.dart';
-import 'package:fluxer_app/features/ui/background/starfield_background.dart';
+import 'package:fluxer_app/features/ui/background/carbon_background.dart';
 import 'package:fluxer_app/features/ui/icons/instance_branding_image.dart';
 import 'package:fluxer_app/l10n/generated/fluxer_localizations.dart';
 import 'package:fluxer_app/material_ui.dart';
@@ -303,7 +303,7 @@ class _GatewayReconnectBannerState
                         children: [
                           const Positioned.fill(
                             child: RepaintBoundary(
-                              child: ClipRect(child: StarfieldBackground()),
+                              child: ClipRect(child: CarbonBackground()),
                             ),
                           ),
                           const Positioned.fill(

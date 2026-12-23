@@ -5,6 +5,7 @@ export 'package:fluxer_app/features/ui/avatar/fluxer_avatar.dart';
 export 'package:fluxer_app/features/ui/avatar/fluxer_avatar_cluster.dart';
 export 'package:fluxer_app/features/ui/avatar/fluxer_avatar_stack.dart';
 export 'package:fluxer_app/features/ui/avatar/fluxer_guild_icon_avatar.dart';
+export 'package:fluxer_app/features/ui/background/carbon_background.dart';
 export 'package:fluxer_app/features/ui/background/starfield_background.dart';
 export 'package:fluxer_app/features/ui/badge/fluxer_badge.dart';
 export 'package:fluxer_app/features/ui/badge/fluxer_guild_badge.dart';

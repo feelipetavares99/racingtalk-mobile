@@ -19745,5 +19745,268 @@
     "voiceDiagnosticsInCallHint": "In a call",
     "@voiceDiagnosticsInCallHint": {
         "description": "Muted hint next to the copy voice diagnostics action when the user is currently connected to a voice call."
+    },
+    "signInWithBrowser": "Entrar pelo navegador",
+    "@signInWithBrowser": {
+        "description": "Button on the iOS sign-in and verification screens for a self-hosted instance. It opens the instance's web sign-in in a browser sheet, where the user can use a passkey, and signs the app in when they finish."
+    },
+    "signInWithBrowserPasskeyHint": "Para usar uma chave de acesso nesta instância, entre pelo navegador.",
+    "@signInWithBrowserPasskeyHint": {
+        "description": "Short note under the Sign in with your browser button on iOS for a self-hosted instance, where passkeys only work in the browser."
+    },
+    "browserSignInFailed": "Não foi possível entrar pelo navegador. Tente de novo.",
+    "@browserSignInFailed": {
+        "description": "Error on the sign-in screen when signing in through the browser sheet fails."
+    },
+    "signInFinishInBrowser": "Termine de entrar no navegador. Esta janela fecha quando você concluir.",
+    "@signInFinishInBrowser": {
+        "description": "Shown on Linux, and on Windows without the WebView2 Runtime, while the sign-in page is open in the system browser, until the browser sends the user back to the app."
+    },
+    "signInBrowserOpenFailed": "Não foi possível abrir o navegador. Defina um navegador padrão e tente de novo.",
+    "@signInBrowserOpenFailed": {
+        "description": "Error on the sign-in screen when the app cannot open the system browser for signing in."
+    },
+    "loginHeading": "Entrar no {productName}",
+    "@loginHeading": {
+        "description": "Heading on the sign-in screen. {productName} is the name of the instance the user is signing in to, for example RacingTalk.",
+        "placeholders": {
+            "productName": {
+                "type": "String"
+            }
+        }
+    },
+    "loginNewAccountPrompt": "Novo no {productName}? ",
+    "@loginNewAccountPrompt": {
+        "description": "Lead text before the create account link on the sign-in screen. The trailing space keeps spacing before the link.",
+        "placeholders": {
+            "productName": {
+                "type": "String"
+            }
+        }
+    },
+    "loginCreateAccountLink": "Criar conta",
+    "@loginCreateAccountLink": {
+        "description": "Link on the sign-in screen that opens the registration screen."
+    },
+    "mfaPasskeyUnavailableOnLinux": "Este app não usa chaves de acesso no Linux, e sua conta não tem outro método de verificação. Adicione um app autenticador à sua conta em outro dispositivo e entre aqui com o código dele.",
+    "@mfaPasskeyUnavailableOnLinux": {
+        "description": "Shown on the sign-in verification screen on Linux when a passkey is the account's only verification method."
+    },
+    "appLockTimeoutImmediately": "Imediatamente",
+    "@appLockTimeoutImmediately": {
+        "description": "App lock: appLockTimeoutImmediately"
+    },
+    "appLockTimeoutThirtySeconds": "30 segundos",
+    "@appLockTimeoutThirtySeconds": {
+        "description": "App lock: appLockTimeoutThirtySeconds"
+    },
+    "appLockTimeoutOneMinute": "1 minuto",
+    "@appLockTimeoutOneMinute": {
+        "description": "App lock: appLockTimeoutOneMinute"
+    },
+    "appLockTimeoutFiveMinutes": "5 minutos",
+    "@appLockTimeoutFiveMinutes": {
+        "description": "App lock: appLockTimeoutFiveMinutes"
+    },
+    "appLockTimeoutFifteenMinutes": "15 minutos",
+    "@appLockTimeoutFifteenMinutes": {
+        "description": "App lock: appLockTimeoutFifteenMinutes"
+    },
+    "appLockTimeoutOneHour": "1 hora",
+    "@appLockTimeoutOneHour": {
+        "description": "App lock: appLockTimeoutOneHour"
+    },
+    "appLockUnlockTitle": "Desbloquear o RacingTalk",
+    "@appLockUnlockTitle": {
+        "description": "App lock: appLockUnlockTitle"
+    },
+    "appLockUnlockSubtitlePin": "Digite seu PIN de {digits} dígitos",
+    "@appLockUnlockSubtitlePin": {
+        "description": "App lock: appLockUnlockSubtitlePin",
+        "placeholders": {
+            "digits": {
+                "type": "int"
+            }
+        }
+    },
+    "appLockCooldownMessage": "Muitas tentativas. Tente de novo em {time}.",
+    "@appLockCooldownMessage": {
+        "description": "App lock: appLockCooldownMessage",
+        "placeholders": {
+            "time": {
+                "type": "String"
+            }
+        }
+    },
+    "appLockWrongPin": "PIN incorreto",
+    "@appLockWrongPin": {
+        "description": "App lock: appLockWrongPin"
+    },
+    "appLockForgotPin": "Esqueceu o PIN? Sair",
+    "@appLockForgotPin": {
+        "description": "App lock: appLockForgotPin"
+    },
+    "appLockSignOutConfirmTitle": "Sair e desativar o bloqueio do app?",
+    "@appLockSignOutConfirmTitle": {
+        "description": "App lock: appLockSignOutConfirmTitle"
+    },
+    "appLockSignOutConfirmBody": "Todas as contas neste dispositivo serão desconectadas e o bloqueio do app será desativado.",
+    "@appLockSignOutConfirmBody": {
+        "description": "App lock: appLockSignOutConfirmBody"
+    },
+    "appLockBiometricReason": "Desbloquear o RacingTalk",
+    "@appLockBiometricReason": {
+        "description": "App lock: appLockBiometricReason"
+    },
+    "appLockPinFieldLabel": "PIN",
+    "@appLockPinFieldLabel": {
+        "description": "App lock: appLockPinFieldLabel"
+    },
+    "appLockBiometricFailed": "Não reconhecido. Tente de novo.",
+    "@appLockBiometricFailed": {
+        "description": "App lock: appLockBiometricFailed"
+    },
+    "appLockBiometricFaceId": "Face ID",
+    "@appLockBiometricFaceId": {
+        "description": "App lock: appLockBiometricFaceId"
+    },
+    "appLockBiometricFaceUnlock": "desbloqueio facial",
+    "@appLockBiometricFaceUnlock": {
+        "description": "App lock: appLockBiometricFaceUnlock"
+    },
+    "appLockBiometricFingerprint": "impressão digital",
+    "@appLockBiometricFingerprint": {
+        "description": "App lock: appLockBiometricFingerprint"
+    },
+    "appLockBiometricTouchId": "Touch ID",
+    "@appLockBiometricTouchId": {
+        "description": "App lock: appLockBiometricTouchId"
+    },
+    "appLockBiometricGeneric": "biometria",
+    "@appLockBiometricGeneric": {
+        "description": "App lock: appLockBiometricGeneric"
+    },
+    "appLockUseBiometric": "Usar {method}",
+    "@appLockUseBiometric": {
+        "description": "App lock: appLockUseBiometric",
+        "placeholders": {
+            "method": {
+                "type": "String"
+            }
+        }
+    },
+    "appLockUnlockSubtitleWithBiometric": "Use {method} ou digite seu PIN",
+    "@appLockUnlockSubtitleWithBiometric": {
+        "description": "App lock: appLockUnlockSubtitleWithBiometric",
+        "placeholders": {
+            "method": {
+                "type": "String"
+            }
+        }
+    },
+    "appLockBiometricEither": "{first} ou {second}",
+    "@appLockBiometricEither": {
+        "description": "App lock: appLockBiometricEither",
+        "placeholders": {
+            "first": {
+                "type": "String"
+            },
+            "second": {
+                "type": "String"
+            }
+        }
+    },
+    "macPermissionProgress": "Etapa {current} de {total}",
+    "@macPermissionProgress": {
+        "description": "Screen reader text for the progress dots under a macOS permission screen in the desktop first-run setup.",
+        "placeholders": {
+            "current": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            }
+        }
+    },
+    "keybindsNoOtherAccountMentions": "Nenhuma menção nova nas suas outras contas.",
+    "@keybindsNoOtherAccountMentions": {
+        "description": "Toast shown when the jump to mention shortcut finds no mention on any other signed-in account."
+    },
+    "quickSwitcherAccountSessionExpired": "Sessão expirada",
+    "@quickSwitcherAccountSessionExpired": {
+        "description": "Quick switcher row subtitle for another account whose session expired."
+    },
+    "accountSwitcherSlotHint": "Pressione de 1 a 9 para trocar direto.",
+    "@accountSwitcherSlotHint": {
+        "description": "Hint under the account switcher heading. Pressing a number key from 1 to 9 switches to the account in that position."
+    },
+    "accountSwitcherOpenHint": "Abra a qualquer momento com",
+    "@accountSwitcherOpenHint": {
+        "description": "Hint under the account switcher heading, followed by the keyboard shortcut that opens the account switcher."
+    },
+    "accountSwitcherManageHint": "Escolha uma conta para gerenciar ou arraste as contas para mudar a ordem.",
+    "@accountSwitcherManageHint": {
+        "description": "Hint under the account switcher heading while manage mode is on. The order of accounts also sets which number key switches to each one."
+    },
+    "accountSwitcherDone": "Concluído",
+    "@accountSwitcherDone": {
+        "description": "Button that leaves manage mode in the account switcher."
+    },
+    "accountSwitcherCurrentAccount": "Conta atual",
+    "@accountSwitcherCurrentAccount": {
+        "description": "Screen reader status for the account in use, read out on its tile in the account switcher."
+    },
+    "accountSwitcherSlotPosition": "Pressione {slot}",
+    "@accountSwitcherSlotPosition": {
+        "description": "Screen reader hint on an account tile in the account switcher. Pressing that number key switches to the account.",
+        "placeholders": {
+            "slot": {
+                "type": "int"
+            }
+        }
+    },
+    "accountSwitcherMoveLeft": "Mover para a esquerda",
+    "@accountSwitcherMoveLeft": {
+        "description": "Menu item for one account in the account switcher. It moves the account one place to the left, which also changes its number key."
+    },
+    "accountSwitcherMoveRight": "Mover para a direita",
+    "@accountSwitcherMoveRight": {
+        "description": "Menu item for one account in the account switcher. It moves the account one place to the right, which also changes its number key."
+    },
+    "accountSwitcherMoved": "{displayName} foi para a posição {position} de {count}",
+    "@accountSwitcherMoved": {
+        "description": "Screen reader announcement after an account is moved in the account switcher.",
+        "placeholders": {
+            "displayName": {
+                "type": "String"
+            },
+            "position": {
+                "type": "int"
+            },
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "accountSwitcherSearch": "Buscar contas",
+    "@accountSwitcherSearch": {
+        "description": "Placeholder and accessible label of the search field above the account grid in the account switcher."
+    },
+    "accountSwitcherNoMatches": "Nenhuma conta corresponde a \"{query}\".",
+    "@accountSwitcherNoMatches": {
+        "description": "Shown in the account switcher when the account search finds nothing.",
+        "placeholders": {
+            "query": {
+                "type": "String"
+            }
+        }
+    },
+    "navA11ySignInPage": "Página de entrada",
+    "@navA11ySignInPage": {
+        "description": "Screen reader label of the embedded web page used for single sign-on."
+    },
+    "uiA11yRecoveryKeyHint": "32 caracteres em 8 grupos de 4",
+    "@uiA11yRecoveryKeyHint": {
+        "description": "Screen reader hint on the recovery key field whose placeholder is XXXX-XXXX-XXXX-XXXX-XXXX-XXXX-XXXX-XXXX."
     }
 }
