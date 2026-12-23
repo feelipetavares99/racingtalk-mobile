@@ -93,14 +93,14 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get instanceUnavailableBody =>
-      'Fluxer keeps trying to reconnect. In the meantime, you can switch to an account on another instance.';
+      'RacingTalk keeps trying to reconnect. In the meantime, you can switch to an account on another instance.';
 
   @override
   String get instanceMaintenanceTitle => 'Down for maintenance';
 
   @override
   String instanceMaintenanceBody(String domain) {
-    return '$domain is undergoing maintenance. Fluxer reconnects on its own once it\'s back.';
+    return '$domain is undergoing maintenance. RacingTalk reconnects on its own once it\'s back.';
   }
 
   @override
@@ -122,7 +122,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get gatewayOfflineToast =>
-      'Вы не ў сетцы. Fluxer падключыцца зноў, калі з’явіцца сетка.';
+      'Вы не ў сетцы. RacingTalk падключыцца зноў, калі з’явіцца сетка.';
 
   @override
   String get sessionExpiredToast =>
@@ -4715,30 +4715,30 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get matureContentAppLockedBody =>
-      'Змесціва 18+ на iPhone і iPad выключана. Каб праглядаць тут суполкі і каналы з адзнакай 18+, адкрыйце Fluxer у вэб-версіі або на камп’ютары, перайдзіце ў раздзел «Прыватнасць» у наладах і ўключыце «Дазволіць змесціва 18+ на iPhone і iPad».';
+      'Змесціва 18+ на iPhone і iPad выключана. Каб праглядаць тут суполкі і каналы з адзнакай 18+, адкрыйце RacingTalk у вэб-версіі або на камп’ютары, перайдзіце ў раздзел «Прыватнасць» у наладах і ўключыце «Дазволіць змесціва 18+ на iPhone і iPad».';
 
   @override
   String get matureMessageHiddenPreview => 'Паведамленне ў канале 18+';
 
   @override
   String get ageRangeUnderMinimumTitle =>
-      'Fluxer недаступны для гэтага ўліковага запісу';
+      'RacingTalk недаступны для гэтага ўліковага запісу';
 
   @override
   String get ageRangeUnderMinimumBody =>
-      'Паводле ўзроставага дыяпазону, які перадае ваш Apple Account, вам менш за 13 гадоў. Fluxer прызначаны толькі для людзей ад 13 гадоў.';
+      'Паводле ўзроставага дыяпазону, які перадае ваш Apple Account, вам менш за 13 гадоў. RacingTalk прызначаны толькі для людзей ад 13 гадоў.';
 
   @override
   String get ageRangeUnderMinimumBodyGoogle =>
-      'Паводле ўзроставага дыяпазону, які перадае ваш Google Account, вам менш за 13 гадоў. Fluxer прызначаны толькі для людзей ад 13 гадоў.';
+      'Паводле ўзроставага дыяпазону, які перадае ваш Google Account, вам менш за 13 гадоў. RacingTalk прызначаны толькі для людзей ад 13 гадоў.';
 
   @override
   String get ageRangeUnlockUnderAdult =>
-      'Змесціва для дарослых застаецца выключаным, бо паводле ўзроставага дыяпазону ў вашым Apple Account вам менш за 18 гадоў. Дыяпазон застаецца на гэтай прыладзе і не адпраўляецца ў Fluxer.';
+      'Змесціва для дарослых застаецца выключаным, бо паводле ўзроставага дыяпазону ў вашым Apple Account вам менш за 18 гадоў. Дыяпазон застаецца на гэтай прыладзе і не адпраўляецца ў RacingTalk.';
 
   @override
   String get ageRangeUnlockUnderAdultGoogle =>
-      'Змесціва для дарослых застаецца выключаным, бо паводле ўзроставага дыяпазону ў вашым Google Account вам менш за 18 гадоў. Дыяпазон застаецца на гэтай прыладзе і не адпраўляецца ў Fluxer.';
+      'Змесціва для дарослых застаецца выключаным, бо паводле ўзроставага дыяпазону ў вашым Google Account вам менш за 18 гадоў. Дыяпазон застаецца на гэтай прыладзе і не адпраўляецца ў RacingTalk.';
 
   @override
   String get matureMediaBlurSkipTitle =>
@@ -4746,11 +4746,11 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get matureMediaBlurSkipBody =>
-      'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Apple Account. Fluxer only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.';
+      'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Apple Account. RacingTalk only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.';
 
   @override
   String get matureMediaBlurSkipBodyGoogle =>
-      'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Google Account. Fluxer only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.';
+      'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Google Account. RacingTalk only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.';
 
   @override
   String get matureMediaBlurSkipHelpLink => 'Learn more about 18+ content';
@@ -4760,15 +4760,15 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get matureMediaBlurSkipFailed =>
-      'Fluxer couldn\'t use your age range. Please try again later.';
+      'RacingTalk couldn\'t use your age range. Please try again later.';
 
   @override
   String get matureMediaBlurSkipSourceNotVerified =>
-      'Google hasn\'t verified the age on your Google Account, so Fluxer can\'t use it to skip the blur. You can still tap each image or video to show it.';
+      'Google hasn\'t verified the age on your Google Account, so RacingTalk can\'t use it to skip the blur. You can still tap each image or video to show it.';
 
   @override
   String get matureMediaBlurSkipInstallFromPlayHint =>
-      'Sharing the age range on your Google Account needs the copy of Fluxer from Google Play.';
+      'Sharing the age range on your Google Account needs the copy of RacingTalk from Google Play.';
 
   @override
   String get matureMediaBlurSkipFinishInPlayHint =>
@@ -4779,7 +4779,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get ageRangeUnlockDateOfBirthRequired =>
-      'Каб Fluxer мог выкарыстаць ваш узроставы дыяпазон, ва ўліковым запісе павінна быць указана дата нараджэння.';
+      'Каб RacingTalk мог выкарыстаць ваш узроставы дыяпазон, ва ўліковым запісе павінна быць указана дата нараджэння.';
 
   @override
   String get matureContentProceedButton => 'Працягнуць';
@@ -4818,7 +4818,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get sensitiveContentAppLockedHint =>
-      'Каб выбраць тут «Паказаць», адкрыйце Fluxer у вэб-версіі або на камп’ютары, перайдзіце ў раздзел «Прыватнасць» у наладах і ўключыце «Дазволіць змесціва 18+ на iPhone і iPad».';
+      'Каб выбраць тут «Паказаць», адкрыйце RacingTalk у вэб-версіі або на камп’ютары, перайдзіце ў раздзел «Прыватнасць» у наладах і ўключыце «Дазволіць змесціва 18+ на iPhone і iPad».';
 
   @override
   String chatUploadingAttachmentsSummary(int count) {
@@ -10461,7 +10461,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
   String get userSettingsNavSecurityLogin => 'Бяспека і ўваход';
 
   @override
-  String get userSettingsNavFluxerPlutonium => 'Fluxer Plutonium';
+  String get userSettingsNavFluxerPlutonium => 'RacingTalk Plutonium';
 
   @override
   String get userSettingsNavGiftsAndCodes => 'Падарункі';
@@ -11233,7 +11233,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get premiumCompletePaymentBody =>
-      'Цяпер вы пяройдзеце ў Stripe, каб завяршыць аплату. Пасля аплаты вярніцеся ў Fluxer.';
+      'Цяпер вы пяройдзеце ў Stripe, каб завяршыць аплату. Пасля аплаты вярніцеся ў RacingTalk.';
 
   @override
   String get premiumChoosePaymentMethodTitle => 'Выберыце спосаб аплаты';
@@ -11275,7 +11275,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get premiumExistingSubscriptionBody =>
-      'Мы знайшлі ў гэтага ўліковага запісу наяўную падпіску Fluxer Plutonium. Кіруйце ёю ў абароненым плацежным партале, каб абнавіць плацежныя даныя або праверыць стан працягнення. Калі вы толькі што аплацілі, пачакайце хвіліну і зноў адкрыйце гэту старонку.';
+      'Мы знайшлі ў гэтага ўліковага запісу наяўную падпіску RacingTalk Plutonium. Кіруйце ёю ў абароненым плацежным партале, каб абнавіць плацежныя даныя або праверыць стан працягнення. Калі вы толькі што аплацілі, пачакайце хвіліну і зноў адкрыйце гэту старонку.';
 
   @override
   String get premiumPurchasesDisabledTitle => 'Пакупкі недаступныя';
@@ -11291,11 +11291,11 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get premiumClaimAccountToPurchase =>
-      'Каб купіць Fluxer Plutonium, замацуйце за сабой уліковы запіс.';
+      'Каб купіць RacingTalk Plutonium, замацуйце за сабой уліковы запіс.';
 
   @override
   String get premiumVerifyEmailToPurchase =>
-      'Каб купіць Fluxer Plutonium, пацвердзіце адрас электроннай пошты.';
+      'Каб купіць RacingTalk Plutonium, пацвердзіце адрас электроннай пошты.';
 
   @override
   String get premiumPerkCommunities => 'Суполкі';
@@ -11462,11 +11462,11 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get storePlutoniumAlreadySubscribed =>
-      'У вас ужо ёсць падпіска Fluxer Plutonium.';
+      'У вас ужо ёсць падпіска RacingTalk Plutonium.';
 
   @override
   String get storePlutoniumOwnedByOtherAccount =>
-      'Apple Account на гэтай прыладзе ўжо аплачвае Plutonium для іншага ўліковага запісу Fluxer.';
+      'Apple Account на гэтай прыладзе ўжо аплачвае Plutonium для іншага ўліковага запісу RacingTalk.';
 
   @override
   String get storePlutoniumClaimFailedTitle => 'Plutonium не дададзены';
@@ -11565,10 +11565,10 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get premiumPageAboutCompany =>
-      'Fluxer is made by Fluxer Platform AB, a small independent company in Sweden. We have no venture capital, and we won\'t take any. Fluxer is paid for by the people who use it and choose to support it.';
+      'RacingTalk is made by RacingTalk Platform AB, a small independent company in Sweden. We have no venture capital, and we won\'t take any. RacingTalk is paid for by the people who use it and choose to support it.';
 
   @override
-  String get premiumPageAboutFounderRole => 'Creator of Fluxer';
+  String get premiumPageAboutFounderRole => 'Creator of RacingTalk';
 
   @override
   String premiumPageAboutLink(String productName, String premiumProductName) {
@@ -11915,7 +11915,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String audioAndVideoExternalProcessorWarning(String processor) {
-    return 'Looks like you\'re using $processor. Stacking Fluxer\'s processing on top can cause pumping or distortion. Direct input passes your audio through untouched.';
+    return 'Looks like you\'re using $processor. Stacking RacingTalk\'s processing on top can cause pumping or distortion. Direct input passes your audio through untouched.';
   }
 
   @override
@@ -12416,10 +12416,10 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get notificationsPushDeliveryBackgroundAllowAccessibility =>
-      'Background delivery restricted. Allow Fluxer to run in the background so notifications arrive on time';
+      'Background delivery restricted. Allow RacingTalk to run in the background so notifications arrive on time';
 
   @override
-  String get notificationsPushDeliveryRelayLabel => 'Рэтранслятар Fluxer Push';
+  String get notificationsPushDeliveryRelayLabel => 'Рэтранслятар RacingTalk Push';
 
   @override
   String get notificationsPushDeliveryRelayInUse => 'Выкарыстоўваецца';
@@ -12436,12 +12436,12 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String notificationsPushRelaySectionDescription(String pushProvider) {
-    return '$pushProvider дастаўляе push-апавяшчэнні толькі праз уласны сэрвіс, таму апавяшчэнні для гэтай прылады праходзяць праз рэтранслятар Fluxer.';
+    return '$pushProvider дастаўляе push-апавяшчэнні толькі праз уласны сэрвіс, таму апавяшчэнні для гэтай прылады праходзяць праз рэтранслятар RacingTalk.';
   }
 
   @override
   String get notificationsPushRelayConsentLabel =>
-      'Выкарыстоўваць push-рэтранслятар Fluxer';
+      'Выкарыстоўваць push-рэтранслятар RacingTalk';
 
   @override
   String get notificationsPushRelayConsentDescription =>
@@ -12452,7 +12452,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String pushRelayConsentDescription(String pushProvider) {
-    return '$pushProvider дастаўляе push-апавяшчэнні толькі праз уласны сэрвіс, таму апавяшчэнні для гэтай прылады праходзяць праз рэтранслятар Fluxer.';
+    return '$pushProvider дастаўляе push-апавяшчэнні толькі праз уласны сэрвіс, таму апавяшчэнні для гэтай прылады праходзяць праз рэтранслятар RacingTalk.';
   }
 
   @override
@@ -12566,7 +12566,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get appIconAndroidChangeDescription =>
-      'Fluxer перазапусціцца, каб прымяніць новы значок на галоўным экране.';
+      'RacingTalk перазапусціцца, каб прымяніць новы значок на галоўным экране.';
 
   @override
   String get appIconAndroidChangeConfirm => 'Змяніць значок';
@@ -12611,7 +12611,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get advancedCrashReportingSectionDescription =>
-      'Дапамажыце Fluxer выпраўляць памылкі ў гэтай праграме: дзяліцеся данымі пра збоі і прадукцыйнасць. Прадвызначана гэта выключана.';
+      'Дапамажыце RacingTalk выпраўляць памылкі ў гэтай праграме: дзяліцеся данымі пра збоі і прадукцыйнасць. Прадвызначана гэта выключана.';
 
   @override
   String get advancedPerformanceReportingLabel =>
@@ -12619,18 +12619,18 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get advancedCrashReportingDescription =>
-      'Справаздачы трапляюць у сістэму адсочвання памылак Fluxer, нават калі вы ўвайшлі на іншым экзэмпляры. Яны звязаны з выпадковым ID гэтага ўсталявання і не ўтрымліваюць ID вашага ўліковага запісу, назваў экзэмпляраў або змесціва паведамленняў.';
+      'Справаздачы трапляюць у сістэму адсочвання памылак RacingTalk, нават калі вы ўвайшлі на іншым экзэмпляры. Яны звязаны з выпадковым ID гэтага ўсталявання і не ўтрымліваюць ID вашага ўліковага запісу, назваў экзэмпляраў або змесціва паведамленняў.';
 
   @override
   String get observabilityReportingConsentTitle => 'Дапамажыце выправіць збоі';
 
   @override
   String get observabilityReportingConsentSubtitle =>
-      'Fluxer нечакана закрыўся. Справаздача пра збой дапаможа нам хутчэй знайсці і выправіць праблему.';
+      'RacingTalk нечакана закрыўся. Справаздача пра збой дапаможа нам хутчэй знайсці і выправіць праблему.';
 
   @override
   String get observabilityReportingConsentBody =>
-      'Справаздачы ўтрымліваюць журналы збояў, памылкі, даныя пра прадукцыйнасць, час выканання сеткавых запытаў, а таксама экраны і націсканні, якія папярэднічалі праблеме, і звязаны з выпадковым ID гэтага ўсталявання. Яны ніколі не ўтрымліваюць змесціва паведамленняў і трапляюць толькі ва ўласную сістэму адсочвання памылак Fluxer. Выключыць гэта можна ў любы час.';
+      'Справаздачы ўтрымліваюць журналы збояў, памылкі, даныя пра прадукцыйнасць, час выканання сеткавых запытаў, а таксама экраны і націсканні, якія папярэднічалі праблеме, і звязаны з выпадковым ID гэтага ўсталявання. Яны ніколі не ўтрымліваюць змесціва паведамленняў і трапляюць толькі ва ўласную сістэму адсочвання памылак RacingTalk. Выключыць гэта можна ў любы час.';
 
   @override
   String observabilityReportingConsentEnableLater(String reportingToggle) {
@@ -13216,7 +13216,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get userSettingsNavFluxerAppPrivacyPolicy =>
-      'Палітыка прыватнасці праграмы Fluxer';
+      'Палітыка прыватнасці праграмы RacingTalk';
 
   @override
   String get userSettingsTitle => 'Налады';
@@ -13240,7 +13240,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
   String get userSettingsNavWhatsNew => 'Што новага';
 
   @override
-  String get userSettingsJoinFluxerLabs => 'Далучыцца да Fluxer Labs';
+  String get userSettingsJoinFluxerLabs => 'Далучыцца да RacingTalk Labs';
 
   @override
   String get userSettingsGiveFeedback => 'Пакінуць водгук';
@@ -13496,7 +13496,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
       'Для афіцыйнага экзэмпляра ўвядзіце fluxer.com, а для ўласнага — дакладны URL экзэмпляра.';
 
   @override
-  String get resetToDefaultInstance => 'Вярнуць Fluxer';
+  String get resetToDefaultInstance => 'Вярнуць RacingTalk';
 
   @override
   String get instanceConnect => 'Падключыць';
@@ -13518,17 +13518,17 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String instanceOutdatedForClient(String domain) {
-    return 'Гэты экзэмпляр састарэў для гэтай праграмы. Папрасіце адміністратара $domain абнавіць Fluxer.';
+    return 'Гэты экзэмпляр састарэў для гэтай праграмы. Папрасіце адміністратара $domain абнавіць RacingTalk.';
   }
 
   @override
   String instanceRequiresNewerClient(String domain) {
-    return 'На $domain працуе навейшая версія Fluxer, чым гэта праграма. Абнавіце праграму і паспрабуйце яшчэ раз.';
+    return 'На $domain працуе навейшая версія RacingTalk, чым гэта праграма. Абнавіце праграму і паспрабуйце яшчэ раз.';
   }
 
   @override
   String instanceInsecureConnection(String domain) {
-    return '$domain не выкарыстоўвае абароненае злучэнне (https). Па http Fluxer падключаецца толькі да экзэмпляраў у вашай лакальнай сетцы.';
+    return '$domain не выкарыстоўвае абароненае злучэнне (https). Па http RacingTalk падключаецца толькі да экзэмпляраў у вашай лакальнай сетцы.';
   }
 
   @override
@@ -17327,20 +17327,20 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
   String get homeQuickActionDms => 'АЧ';
 
   @override
-  String get assistantNeedsLogin => 'Спачатку адкрыйце Fluxer і ўвайдзіце.';
+  String get assistantNeedsLogin => 'Спачатку адкрыйце RacingTalk і ўвайдзіце.';
 
   @override
   String get assistantNotInVoice => 'Вы не ў выкліку.';
 
   @override
-  String get assistantNotFound => 'Fluxer не ўдалося гэта знайсці.';
+  String get assistantNotFound => 'RacingTalk не ўдалося гэта знайсці.';
 
   @override
   String get assistantDmsDisabled =>
       'Асабістыя паведамленні адключаны на гэтым экзэмпляры.';
 
   @override
-  String get assistantFailed => 'Fluxer не ўдалося гэта выканаць.';
+  String get assistantFailed => 'RacingTalk не ўдалося гэта выканаць.';
 
   @override
   String get assistantOkMuted => 'Мікрафон выключаны.';
@@ -17363,7 +17363,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
   }
 
   @override
-  String get assistantOkOpened => 'Fluxer адкрываецца.';
+  String get assistantOkOpened => 'RacingTalk адкрываецца.';
 
   @override
   String get assistantOkMessageSent => 'Паведамленне адпраўлена.';
@@ -18776,7 +18776,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get appLockSettingDescription =>
-      'Fluxer будзе пытацца ваш PIN-код, калі праграма прабудзе ў фоне выбраны вамі час. Блакіроўка дзейнічае для ўсіх уліковых запісаў на гэтай прыладзе.';
+      'RacingTalk будзе пытацца ваш PIN-код, калі праграма прабудзе ў фоне выбраны вамі час. Блакіроўка дзейнічае для ўсіх уліковых запісаў на гэтай прыладзе.';
 
   @override
   String get appLockTimeoutLabel => 'Блакіраваць праз';
@@ -18807,7 +18807,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get appLockTurnOffConfirmBody =>
-      'Fluxer будзе адкрывацца без PIN-кода.';
+      'RacingTalk будзе адкрывацца без PIN-кода.';
 
   @override
   String get appLockEnterCurrentPinTitle => 'Увядзіце PIN-код';
@@ -18838,7 +18838,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
       'Занадта шмат спроб. Пачакайце, перш чым паспрабаваць зноў.';
 
   @override
-  String get appLockUnlockTitle => 'Разблакіраваць Fluxer';
+  String get appLockUnlockTitle => 'Разблакіраваць RacingTalk';
 
   @override
   String appLockUnlockSubtitlePin(int digits) {
@@ -18865,7 +18865,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
       'З усіх уліковых запісаў на гэтай прыладзе будзе выкананы выхад, а блакіроўка праграмы будзе выключана.';
 
   @override
-  String get appLockBiometricReason => 'Разблакіраваць Fluxer';
+  String get appLockBiometricReason => 'Разблакіраваць RacingTalk';
 
   @override
   String get appLockPinFieldLabel => 'PIN-код';
@@ -18910,7 +18910,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
   String get appLockChangePinButton => 'Змяніць PIN-код';
 
   @override
-  String get appLockRowDescription => 'Патрабаваць PIN-код для адкрыцця Fluxer';
+  String get appLockRowDescription => 'Патрабаваць PIN-код для адкрыцця RacingTalk';
 
   @override
   String appLockRowDescriptionEnabled(String duration) {
@@ -18919,11 +18919,11 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get appLockRowDescriptionEnabledImmediately =>
-      'Уключана. Блакіруецца адразу, як толькі вы выходзіце з Fluxer.';
+      'Уключана. Блакіруецца адразу, як толькі вы выходзіце з RacingTalk.';
 
   @override
   String appLockRowDescriptionWithBiometric(String method) {
-    return 'Патрабаваць PIN-код або $method для адкрыцця Fluxer';
+    return 'Патрабаваць PIN-код або $method для адкрыцця RacingTalk';
   }
 
   @override
@@ -19628,14 +19628,14 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get operatorPassWallReleaseListDescription =>
-      'Each yearly list goes into the notes of a Fluxer release and a file in its source code. Earlier versions and copies others made can\'t be recalled.';
+      'Each yearly list goes into the notes of a RacingTalk release and a file in its source code. Earlier versions and copies others made can\'t be recalled.';
 
   @override
-  String get operatorPassLabsTitle => 'Fluxer Labs';
+  String get operatorPassLabsTitle => 'RacingTalk Labs';
 
   @override
   String get operatorPassLabsDescription =>
-      'Your pass opens #operators in Fluxer Labs, where you can talk about self-hosting, bots and the API.';
+      'Your pass opens #operators in RacingTalk Labs, where you can talk about self-hosting, bots and the API.';
 
   @override
   String get operatorPassShowOperatorsLabel => 'Show #operators';
@@ -20912,7 +20912,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get stageJoinClientUnsupported =>
-      'This stage can\'t be joined from this connection yet. Restart Fluxer and try again.';
+      'This stage can\'t be joined from this connection yet. Restart RacingTalk and try again.';
 
   @override
   String get channelTypeStage => 'Stage';
@@ -23731,11 +23731,11 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get favoriteItemsCopiesMissingFolder =>
-      'Fluxer can\'t find the folder. Reconnect the drive or choose another folder.';
+      'RacingTalk can\'t find the folder. Reconnect the drive or choose another folder.';
 
   @override
   String get favoriteItemsCopiesNoPermission =>
-      'Fluxer isn\'t allowed to write to this folder. Choose another folder or change its permissions.';
+      'RacingTalk isn\'t allowed to write to this folder. Choose another folder or change its permissions.';
 
   @override
   String get favoriteItemsCopiesOtherAccount =>
@@ -23772,7 +23772,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get favoriteItemsKeepCopiesTextPhone =>
-      'Fluxer saves every favorite as a file on this phone and updates the copies when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.';
+      'RacingTalk saves every favorite as a file on this phone and updates the copies when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.';
 
   @override
   String get favoriteItemsCopiesTurnedOffPhone =>
@@ -23788,7 +23788,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get favoriteItemsCopiesSaveFailedPhone =>
-      'Fluxer couldn\'t save copies on this phone. Try again.';
+      'RacingTalk couldn\'t save copies on this phone. Try again.';
 
   @override
   String favoriteItemsRestoreMismatchPhone(String name) {
@@ -23816,7 +23816,7 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get favoriteItemsKeepCopiesText =>
-      'Fluxer saves every favorite as a file in a folder you choose and updates the folder when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.';
+      'RacingTalk saves every favorite as a file in a folder you choose and updates the folder when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.';
 
   @override
   String get favoriteItemsCopiesTurnedOff =>
@@ -24069,11 +24069,11 @@ class FluxerLocalizationsBe extends FluxerLocalizations {
 
   @override
   String get favoriteItemsImportUnreadable =>
-      'That file can\'t be read. Choose a Fluxer favorites archive (.zip) or a list of links (.txt).';
+      'That file can\'t be read. Choose a RacingTalk favorites archive (.zip) or a list of links (.txt).';
 
   @override
   String get favoriteItemsImportNewer =>
-      'This archive was made by a newer version of Fluxer. Update the app and try again.';
+      'This archive was made by a newer version of RacingTalk. Update the app and try again.';
 
   @override
   String get favoriteItemsExportCancelled => 'Export cancelled';

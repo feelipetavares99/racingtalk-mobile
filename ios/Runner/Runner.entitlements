@@ -6,13 +6,8 @@
 	<string>development</string>
 	<key>com.apple.developer.associated-domains</key>
 	<array>
-		<string>applinks:fluxer.com</string>
-		<string>applinks:fluxer.app</string>
-		<string>applinks:canary.fluxer.com</string>
-		<string>applinks:fluxer.gg</string>
-		<string>webcredentials:fluxer.app</string>
-		<string>webcredentials:web.fluxer.app</string>
-		<string>webcredentials:fluxer.com</string>
+		<string>applinks:chat.racingtalk.com.br</string>
+		<string>webcredentials:chat.racingtalk.com.br</string>
 	</array>
 	<key>com.apple.developer.declared-age-range</key>
 	<true/>
@@ -26,12 +21,12 @@
 	<true/>
 	<key>com.apple.security.application-groups</key>
 	<array>
-		<string>group.com.fluxer</string>
+		<string>group.br.com.racingtalk.app</string>
 	</array>
 	<key>keychain-access-groups</key>
 	<array>
-		<string>$(AppIdentifierPrefix)com.fluxer</string>
-		<string>$(AppIdentifierPrefix)com.fluxer.canary</string>
+		<string>$(AppIdentifierPrefix)br.com.racingtalk.app</string>
+		<string>$(AppIdentifierPrefix)br.com.racingtalk.app.canary</string>
 	</array>
 </dict>
 </plist>

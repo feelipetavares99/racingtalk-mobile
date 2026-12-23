@@ -2728,7 +2728,7 @@
     },
     "userProfilePremiumSubscriberSinceTooltip": "{premiumProductFullName} 구독 시작일: {date}",
     "@userProfilePremiumSubscriberSinceTooltip": {
-        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Fluxer Plutonium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
+        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example RacingTalk Plutonium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
         "placeholders": {
             "premiumProductFullName": {
                 "type": "String"
@@ -3561,7 +3561,7 @@
     },
     "systemDmComposerBarrier": "{productName} 직원의 시스템 공지입니다. 여기에 답장할 수 없습니다.",
     "@systemDmComposerBarrier": {
-        "description": "Read-only system DM barrier message. productName is the Fluxer product name.",
+        "description": "Read-only system DM barrier message. productName is the RacingTalk product name.",
         "placeholders": {
             "productName": {
                 "type": "String"
@@ -4285,7 +4285,7 @@
     },
     "lookAndFeelCollapseDMsLabel": "DM을 폴더로 축소",
     "@lookAndFeelCollapseDMsLabel": {
-        "description": "Toggle label — collapse unread DMs into the Fluxer button folder."
+        "description": "Toggle label — collapse unread DMs into the RacingTalk button folder."
     },
     "lookAndFeelCollapseDMsDescription": "활성화하면 서버 사이드바의 읽지 않은 DM이 {productName} 버튼 폴더로 축소됩니다. 폴더를 확장하거나 축소하려면 DM 페이지에서 {productName} 버튼을 클릭하세요.",
     "@lookAndFeelCollapseDMsDescription": {
@@ -5484,7 +5484,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "RacingTalk"
             }
         }
     },
@@ -5972,9 +5972,9 @@
     "@userSettingsNavSecurityLogin": {
         "description": "User settings navigation item for security and login settings."
     },
-    "userSettingsNavFluxerPlutonium": "Fluxer Plutonium",
+    "userSettingsNavFluxerPlutonium": "RacingTalk Plutonium",
     "@userSettingsNavFluxerPlutonium": {
-        "description": "User settings navigation item for Fluxer Plutonium subscription settings."
+        "description": "User settings navigation item for RacingTalk Plutonium subscription settings."
     },
     "userSettingsNavGiftsAndCodes": "선물",
     "@userSettingsNavGiftsAndCodes": {
@@ -6040,7 +6040,7 @@
     "@userSettingsNavAppLogs": {
         "description": "User settings navigation item for in-app logs."
     },
-    "userSettingsNavFluxerAppPrivacyPolicy": "Fluxer 앱 개인정보처리방침",
+    "userSettingsNavFluxerAppPrivacyPolicy": "RacingTalk 앱 개인정보처리방침",
     "userSettingsNavDeveloperTools": "개발자 도구",
     "@userSettingsNavDeveloperTools": {
         "description": "User settings navigation item for staff developer tools."
@@ -6235,17 +6235,17 @@
     "@instanceUrlHelper": {
         "description": "Helper text explaining official vs self-hosted instance URLs."
     },
-    "resetToDefaultInstance": "Fluxer로 재설정",
+    "resetToDefaultInstance": "RacingTalk로 재설정",
     "@resetToDefaultInstance": {
-        "description": "Tooltip for the button that resets the instance URL to the official Fluxer instance."
+        "description": "Tooltip for the button that resets the instance URL to the official RacingTalk instance."
     },
     "instanceConnect": "연결",
     "@instanceConnect": {
-        "description": "Button label to connect to a custom Fluxer instance."
+        "description": "Button label to connect to a custom RacingTalk instance."
     },
     "instanceConnecting": "연결 중…",
     "@instanceConnecting": {
-        "description": "Status text while discovering a custom Fluxer instance."
+        "description": "Status text while discovering a custom RacingTalk instance."
     },
     "instanceConnectFailed": "인스턴스에 연결하지 못했습니다",
     "@instanceConnectFailed": {
@@ -6270,7 +6270,7 @@
     },
     "changeInstance": "변경",
     "@changeInstance": {
-        "description": "Link to change the connected Fluxer instance."
+        "description": "Link to change the connected RacingTalk instance."
     },
     "instanceConnectionRequired": "로그인하려면 인스턴스에 연결하세요",
     "@instanceConnectionRequired": {
@@ -8636,9 +8636,9 @@
     },
     "notificationsPushRelaySectionTitle": "푸시 알림 릴레이",
     "@notificationsPushRelaySectionTitle": {
-        "description": "Notification settings section title for the Fluxer push relay."
+        "description": "Notification settings section title for the RacingTalk push relay."
     },
-    "notificationsPushRelaySectionDescription": "{pushProvider}은(는) 자사 서비스를 통해서만 푸시 알림을 전달하므로 이 기기의 푸시는 Fluxer 릴레이를 거칩니다.",
+    "notificationsPushRelaySectionDescription": "{pushProvider}은(는) 자사 서비스를 통해서만 푸시 알림을 전달하므로 이 기기의 푸시는 RacingTalk 릴레이를 거칩니다.",
     "@notificationsPushRelaySectionDescription": {
         "description": "Notification settings section description explaining why the push relay exists.",
         "placeholders": {
@@ -8647,9 +8647,9 @@
             }
         }
     },
-    "notificationsPushRelayConsentLabel": "Fluxer 푸시 릴레이 사용",
+    "notificationsPushRelayConsentLabel": "RacingTalk 푸시 릴레이 사용",
     "@notificationsPushRelayConsentLabel": {
-        "description": "Toggle label for agreeing to the Fluxer push relay on this device."
+        "description": "Toggle label for agreeing to the RacingTalk push relay on this device."
     },
     "notificationsPushRelayConsentDescription": "이 설정을 끄면 이 기기의 푸시 등록이 삭제되어 푸시 알림을 더 이상 받지 않습니다.",
     "@notificationsPushRelayConsentDescription": {
@@ -8657,9 +8657,9 @@
     },
     "pushRelayConsentTitle": "푸시 알림 릴레이",
     "@pushRelayConsentTitle": {
-        "description": "Title of the one-time Fluxer push relay consent sheet."
+        "description": "Title of the one-time RacingTalk push relay consent sheet."
     },
-    "pushRelayConsentDescription": "{pushProvider}은(는) 자사 서비스를 통해서만 푸시 알림을 전달하므로 이 기기의 푸시는 Fluxer 릴레이를 거칩니다.",
+    "pushRelayConsentDescription": "{pushProvider}은(는) 자사 서비스를 통해서만 푸시 알림을 전달하므로 이 기기의 푸시는 RacingTalk 릴레이를 거칩니다.",
     "@pushRelayConsentDescription": {
         "description": "Subtitle of the push relay consent sheet explaining why the relay exists.",
         "placeholders": {
@@ -9848,7 +9848,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "RacingTalk"
             }
         }
     },
@@ -10321,7 +10321,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "RacingTalk"
             }
         }
     },
@@ -12596,7 +12596,7 @@
     },
     "accessibilityReducedMotionOverrideLabel": "동작 줄이기",
     "@accessibilityReducedMotionOverrideLabel": {
-        "description": "Toggle label for reducing motion in Fluxer."
+        "description": "Toggle label for reducing motion in RacingTalk."
     },
     "accessibilityReducedMotionOverrideSyncedDescription": "애니메이션 및 전환 효과를 사용 중지합니다. 현재 시스템 설정에 따라 제어됩니다.",
     "@accessibilityReducedMotionOverrideSyncedDescription": {
@@ -13799,7 +13799,7 @@
     },
     "addGuildImportTemplateInvalid": "커뮤니티 템플릿 데이터가 유효하지 않거나 잘못되었습니다.",
     "@addGuildImportTemplateInvalid": {
-        "description": "API error when Fluxer rejects the imported community template payload."
+        "description": "API error when RacingTalk rejects the imported community template payload."
     },
     "memberListPermissionDeniedTitle": "멤버를 볼 수 없습니다",
     "@memberListPermissionDeniedTitle": {
@@ -14297,7 +14297,7 @@
         "description": "Note next to the subscription plans when the user still has gifted Plutonium time left."
     },
     "premiumComparisonFeatureColumn": "기능",
-    "premiumDisclaimerRefund": "결제 후 3일 이내, 30일마다 한 번씩 직접 환불할 수 있습니다. 구독을 환불하면 구독이 취소됩니다. EU/EEA 구매자는 콘텐츠에 즉시 액세스하기 위해 결제 시 14일 철회 권리를 포기합니다. 차지백 대신 앱 내 환불 버튼을 사용하세요. 차지백은 계정을 영구적으로 제한할 수 있습니다. Stripe가 결제를 안전하게 처리하며, Fluxer는 고객님의 전체 카드 번호를 볼 수 없습니다.",
+    "premiumDisclaimerRefund": "결제 후 3일 이내, 30일마다 한 번씩 직접 환불할 수 있습니다. 구독을 환불하면 구독이 취소됩니다. EU/EEA 구매자는 콘텐츠에 즉시 액세스하기 위해 결제 시 14일 철회 권리를 포기합니다. 차지백 대신 앱 내 환불 버튼을 사용하세요. 차지백은 계정을 영구적으로 제한할 수 있습니다. Stripe가 결제를 안전하게 처리하며, RacingTalk는 고객님의 전체 카드 번호를 볼 수 없습니다.",
     "premiumTermsOfService": "이용약관",
     "premiumPrivacyPolicy": "개인정보처리방침",
     "premiumCheckoutStartFailedTitle": "결제를 시작할 수 없습니다",
@@ -14317,7 +14317,7 @@
         }
     },
     "premiumCompletePaymentTitle": "결제 완료하기",
-    "premiumCompletePaymentBody": "결제를 완료하기 위해 Stripe로 이동합니다. 완료 후 Fluxer로 돌아오세요.",
+    "premiumCompletePaymentBody": "결제를 완료하기 위해 Stripe로 이동합니다. 완료 후 RacingTalk로 돌아오세요.",
     "premiumChoosePaymentMethodTitle": "결제 수단 선택",
     "premiumPixPaymentPromptDescription": "자동 Pix 결제로 브라질 은행에서 직접 정기 결제를 승인하세요. 또는 카드 사용을 선택하여 Stripe의 다음 화면에서 신용카드를 입력하세요.",
     "premiumUsePix": "Pix 사용",
@@ -14329,7 +14329,7 @@
     "premiumAlreadyVisionaryTitle": "이미 Visionary이시네요",
     "premiumAlreadyVisionaryBody": "Visionary에는 이미 영구 이용 권한이 포함되어 있어 반복 구독이 필요하지 않습니다. 다른 사람에게 줄 선물은 계속 구매할 수 있습니다.",
     "premiumExistingSubscriptionTitle": "이미 구독 중입니다",
-    "premiumExistingSubscriptionBody": "이 계정에 기존 Fluxer Plutonium 구독이 있습니다. 결제 정보 업데이트 또는 갱신 상태 확인은 보안 결제 포털에서 관리하세요. 방금 결제하셨다면 1분 정도 기다렸다가 이 페이지를 다시 열어주세요.",
+    "premiumExistingSubscriptionBody": "이 계정에 기존 RacingTalk Plutonium 구독이 있습니다. 결제 정보 업데이트 또는 갱신 상태 확인은 보안 결제 포털에서 관리하세요. 방금 결제하셨다면 1분 정도 기다렸다가 이 페이지를 다시 열어주세요.",
     "premiumPurchasesDisabledTitle": "구매 불가",
     "premiumPurchasesDisabledBody": "이 계정에서는 구매가 비활성화되어 있습니다. 문제가 잘못된 것으로 보이면 {supportEmail}으로 문의하세요.",
     "@premiumPurchasesDisabledBody": {
@@ -14344,8 +14344,8 @@
     "@premiumPurchasesDisabledBodySelfHosted": {
         "description": "Shown on a self-hosted instance when purchases are disabled for the account. Names no email address."
     },
-    "premiumClaimAccountToPurchase": "Fluxer Plutonium을 구매하려면 계정을 등록하세요.",
-    "premiumVerifyEmailToPurchase": "Fluxer Plutonium을 구매하려면 먼저 이메일을 인증해야 합니다.",
+    "premiumClaimAccountToPurchase": "RacingTalk Plutonium을 구매하려면 계정을 등록하세요.",
+    "premiumVerifyEmailToPurchase": "RacingTalk Plutonium을 구매하려면 먼저 이메일을 인증해야 합니다.",
     "premiumPerkCommunities": "커뮤니티",
     "premiumPerkMessageCharacterLimit": "메시지 글자 수 제한",
     "premiumPerkBookmarkedMessages": "북마크한 메시지",
@@ -14387,7 +14387,7 @@
     "storePlutoniumHighlightsMore": "그 외 더 많은 혜택",
     "storePlutoniumRenewsThroughPlay": "취소할 때까지 Google Play를 통해 자동 갱신됩니다.",
     "storePlutoniumRenewsThroughAppStore": "취소할 때까지 App Store를 통해 자동 갱신됩니다.",
-    "storePlutoniumAlreadySubscribed": "이미 Fluxer Plutonium을 구독 중입니다.",
+    "storePlutoniumAlreadySubscribed": "이미 RacingTalk Plutonium을 구독 중입니다.",
     "storePlutoniumWaiting": "구매가 완료되었습니다. Plutonium이 활성화되면 여기에 표시됩니다.",
     "storePlutoniumVisionaryStatus": "Visionary에는 영구 액세스가 포함되어 있으므로 정기 구독은 필요하지 않습니다.",
     "userSettingsNavShortcuts": "단축키",
@@ -14648,9 +14648,9 @@
             }
         }
     },
-    "userSettingsJoinFluxerLabs": "Fluxer Labs 가입하기",
+    "userSettingsJoinFluxerLabs": "RacingTalk Labs 가입하기",
     "@userSettingsJoinFluxerLabs": {
-        "description": "User settings What's New action to join the Fluxer Labs community."
+        "description": "User settings What's New action to join the RacingTalk Labs community."
     },
     "userSettingsNavAppLicenses": "앱 라이선스",
     "@userSettingsNavAppLicenses": {
@@ -15490,7 +15490,7 @@
     "@homeQuickActionDms": {
         "description": "Home screen quick action that opens Direct Messages."
     },
-    "assistantNeedsLogin": "Fluxer를 열고 먼저 로그인하세요.",
+    "assistantNeedsLogin": "RacingTalk를 열고 먼저 로그인하세요.",
     "@assistantNeedsLogin": {
         "description": "Siri/Shortcuts result when the user is logged out."
     },
@@ -15498,7 +15498,7 @@
     "@assistantNotInVoice": {
         "description": "Siri/Shortcuts result when mute or leave runs with no live call."
     },
-    "assistantNotFound": "Fluxer에서 찾을 수 없습니다.",
+    "assistantNotFound": "RacingTalk에서 찾을 수 없습니다.",
     "@assistantNotFound": {
         "description": "Siri/Shortcuts result when a friend, channel, or community cannot be resolved."
     },
@@ -15506,7 +15506,7 @@
     "@assistantDmsDisabled": {
         "description": "Siri/Shortcuts result when DM actions are blocked by instance config."
     },
-    "assistantFailed": "Fluxer가 작업을 완료할 수 없습니다.",
+    "assistantFailed": "RacingTalk가 작업을 완료할 수 없습니다.",
     "@assistantFailed": {
         "description": "Siri/Shortcuts fallback when an assistant command fails."
     },
@@ -15523,7 +15523,7 @@
             }
         }
     },
-    "assistantOkOpened": "Fluxer를 엽니다.",
+    "assistantOkOpened": "RacingTalk를 엽니다.",
     "applicationsTitle": "앱",
     "@applicationsTitle": {
         "description": "Title for the developer Applications settings tab."
@@ -16384,7 +16384,7 @@
     },
     "notificationsPushDeliveryRelayOff": "꺼짐",
     "@notificationsPushDeliveryRelayOff": {
-        "description": "Fluxer relay is required but not enabled for this device."
+        "description": "RacingTalk relay is required but not enabled for this device."
     },
     "appIconAndroidChangeConfirm": "아이콘 변경",
     "@appIconAndroidChangeConfirm": {
@@ -17881,17 +17881,17 @@
     "@notificationsPushDeliveryGatewayLabel": {
         "description": "Label for the UnifiedPush gateway host on notification settings."
     },
-    "notificationsPushDeliveryRelayLabel": "Fluxer 푸시 릴레이",
+    "notificationsPushDeliveryRelayLabel": "RacingTalk 푸시 릴레이",
     "@notificationsPushDeliveryRelayLabel": {
-        "description": "Label for Fluxer Push relay status on notification settings."
+        "description": "Label for RacingTalk Push relay status on notification settings."
     },
     "notificationsPushDeliveryRelayInUse": "사용 중",
     "@notificationsPushDeliveryRelayInUse": {
-        "description": "Fluxer relay is active for this device."
+        "description": "RacingTalk relay is active for this device."
     },
     "notificationsPushDeliveryRelayNotUsed": "사용 안 함",
     "@notificationsPushDeliveryRelayNotUsed": {
-        "description": "This push provider does not use the Fluxer relay."
+        "description": "This push provider does not use the RacingTalk relay."
     },
     "appIconSectionDescriptionAndroid": "홈 화면에 표시할 아이콘을 선택하세요. 아이콘을 변경하면 앱이 다시 시작됩니다.",
     "@appIconSectionDescriptionAndroid": {
@@ -17901,7 +17901,7 @@
     "@appIconAndroidChangeTitle": {
         "description": "Title for the confirmation sheet before changing the app icon on Android."
     },
-    "appIconAndroidChangeDescription": "새 홈 화면 아이콘을 적용하기 위해 Fluxer가 다시 시작됩니다.",
+    "appIconAndroidChangeDescription": "새 홈 화면 아이콘을 적용하기 위해 RacingTalk가 다시 시작됩니다.",
     "@appIconAndroidChangeDescription": {
         "description": "Body for the confirmation sheet before changing the app icon on Android."
     },
@@ -17929,13 +17929,13 @@
     "@appIconOptionGreyscaleBrutalist": {
         "description": "App icon option for the greyscale brutalist alternate icon."
     },
-    "advancedCrashReportingSectionDescription": "충돌 및 성능 데이터를 공유하여 Fluxer가 이 앱의 버그를 고칠 수 있도록 도와주세요. 기본적으로 꺼져 있습니다.",
+    "advancedCrashReportingSectionDescription": "충돌 및 성능 데이터를 공유하여 RacingTalk가 이 앱의 버그를 고칠 수 있도록 도와주세요. 기본적으로 꺼져 있습니다.",
     "@advancedCrashReportingSectionDescription": {
-        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Fluxer as is. Fluxer is the company that runs the error tracker."
+        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name RacingTalk as is. RacingTalk is the company that runs the error tracker."
     },
-    "advancedCrashReportingDescription": "다른 인스턴스에 로그인되어 있더라도 보고서는 Fluxer의 오류 추적 시스템으로 전송됩니다. 보고서는 이 설치의 임의 ID에 연결되며, 계정 ID, 인스턴스 이름, 메시지 내용은 포함되지 않습니다.",
+    "advancedCrashReportingDescription": "다른 인스턴스에 로그인되어 있더라도 보고서는 RacingTalk의 오류 추적 시스템으로 전송됩니다. 보고서는 이 설치의 임의 ID에 연결되며, 계정 ID, 인스턴스 이름, 메시지 내용은 포함되지 않습니다.",
     "@advancedCrashReportingDescription": {
-        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Fluxer, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Fluxer as is."
+        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by RacingTalk, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name RacingTalk as is."
     },
     "observabilityReportingConsentTitle": "충돌 문제 해결에 도움 주기",
     "@observabilityReportingConsentTitle": {
@@ -17957,13 +17957,13 @@
     },
     "userSettingsGiveFeedback": "피드백 보내기",
     "@userSettingsGiveFeedback": {
-        "description": "User settings navigation action to open the Fluxer feedback site."
+        "description": "User settings navigation action to open the RacingTalk feedback site."
     },
     "instanceInvalidDiscoveryResponse": "이 인스턴스의 구성을 읽을 수 없습니다. 주소를 확인하고 다시 시도해 주세요.",
     "@instanceInvalidDiscoveryResponse": {
         "description": "Error when the instance discovery document cannot be parsed."
     },
-    "instanceOutdatedForClient": "이 인스턴스는 이 앱을 지원하기에는 버전이 오래되었습니다. {domain} 운영자에게 Fluxer 업데이트를 요청하세요.",
+    "instanceOutdatedForClient": "이 인스턴스는 이 앱을 지원하기에는 버전이 오래되었습니다. {domain} 운영자에게 RacingTalk 업데이트를 요청하세요.",
     "@instanceOutdatedForClient": {
         "description": "Error when the instance api_code_version is below what this client requires.",
         "placeholders": {
@@ -17972,7 +17972,7 @@
             }
         }
     },
-    "instanceRequiresNewerClient": "{domain}은(는) 이 앱보다 최신 버전의 Fluxer를 실행 중입니다. 앱을 업데이트한 후 다시 시도해 주세요.",
+    "instanceRequiresNewerClient": "{domain}은(는) 이 앱보다 최신 버전의 RacingTalk를 실행 중입니다. 앱을 업데이트한 후 다시 시도해 주세요.",
     "@instanceRequiresNewerClient": {
         "description": "Error when the instance speaks a protocol generation this client does not support.",
         "placeholders": {
@@ -18642,7 +18642,7 @@
     "@animatedImageUseStatic": {
         "description": "Body of the dialog shown when an animated image can't be used on this account."
     },
-    "gatewayOfflineToast": "오프라인 상태입니다. 다시 온라인이 되면 Fluxer가 다시 연결됩니다.",
+    "gatewayOfflineToast": "오프라인 상태입니다. 다시 온라인이 되면 RacingTalk가 다시 연결됩니다.",
     "@gatewayOfflineToast": {
         "description": "Banner shown instead of the reconnecting message when the device has no network connection. The app keeps showing cached content and reconnects on its own."
     },
@@ -19094,7 +19094,7 @@
     "@matureMediaMinorLockedLabel": {
         "description": "Shown on blurred sensitive media when the account belongs to a minor, in place of the reveal button."
     },
-    "matureContentAppLockedBody": "iPhone 및 iPad에서는 18+ 콘텐츠가 꺼져 있습니다. 여기에서 18+로 표시된 커뮤니티와 채널을 보려면 웹이나 데스크톱에서 Fluxer를 열고 설정의 \"개인정보 보호\"로 이동한 다음 \"iPhone 및 iPad에서 18+ 콘텐츠 허용\"을(를) 켜세요.",
+    "matureContentAppLockedBody": "iPhone 및 iPad에서는 18+ 콘텐츠가 꺼져 있습니다. 여기에서 18+로 표시된 커뮤니티와 채널을 보려면 웹이나 데스크톱에서 RacingTalk를 열고 설정의 \"개인정보 보호\"로 이동한 다음 \"iPhone 및 iPad에서 18+ 콘텐츠 허용\"을(를) 켜세요.",
     "@matureContentAppLockedBody": {
         "description": "Body of the gate shown in place of an 18+ community or channel in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's Privacy tab and switch."
     },
@@ -19102,15 +19102,15 @@
     "@matureMessageHiddenPreview": {
         "description": "Shown instead of a message preview in the inbox, mentions, saved messages and the DM list when 18+ content is not available to the account or device."
     },
-    "ageRangeUnderMinimumTitle": "이 계정에서는 Fluxer를 이용할 수 없습니다",
+    "ageRangeUnderMinimumTitle": "이 계정에서는 RacingTalk를 이용할 수 없습니다",
     "@ageRangeUnderMinimumTitle": {
         "description": "Title of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "ageRangeUnderMinimumBody": "회원님의 Apple Account에서 공유한 연령대가 13세 미만입니다. Fluxer는 13세 이상만 이용할 수 있습니다.",
+    "ageRangeUnderMinimumBody": "회원님의 Apple Account에서 공유한 연령대가 13세 미만입니다. RacingTalk는 13세 이상만 이용할 수 있습니다.",
     "@ageRangeUnderMinimumBody": {
         "description": "Body of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "sensitiveContentAppLockedHint": "여기에서 \"표시\"를 선택하려면 웹이나 데스크톱에서 Fluxer를 열고 설정의 \"개인정보 보호\"로 이동한 다음 \"iPhone 및 iPad에서 18+ 콘텐츠 허용\"을(를) 켜세요.",
+    "sensitiveContentAppLockedHint": "여기에서 \"표시\"를 선택하려면 웹이나 데스크톱에서 RacingTalk를 열고 설정의 \"개인정보 보호\"로 이동한 다음 \"iPhone 및 iPad에서 18+ 콘텐츠 허용\"을(를) 켜세요.",
     "@sensitiveContentAppLockedHint": {
         "description": "Hint under the sensitive content settings in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's labels."
     },
@@ -19324,9 +19324,9 @@
     "@storePlutoniumRestoreFailed": {
         "description": "Toast when \"Restore purchases\" on the iOS Plutonium page failed."
     },
-    "storePlutoniumOwnedByOtherAccount": "이 기기의 Apple Account는 이미 다른 Fluxer 계정의 Plutonium 요금을 결제하고 있습니다.",
+    "storePlutoniumOwnedByOtherAccount": "이 기기의 Apple Account는 이미 다른 RacingTalk 계정의 Plutonium 요금을 결제하고 있습니다.",
     "@storePlutoniumOwnedByOtherAccount": {
-        "description": "Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another Fluxer account."
+        "description": "Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another RacingTalk account."
     },
     "storePlutoniumClaimFailedTitle": "Plutonium이 추가되지 않았습니다",
     "@storePlutoniumClaimFailedTitle": {
@@ -19348,11 +19348,11 @@
     "@storePlutoniumRetry": {
         "description": "Button on the Plutonium page that loads the plans again after a failure."
     },
-    "observabilityReportingConsentSubtitle": "Fluxer가 예기치 않게 종료되었습니다. 충돌 보고서를 보내 주시면 문제를 더 빨리 찾아 해결하는 데 도움이 됩니다.",
+    "observabilityReportingConsentSubtitle": "RacingTalk가 예기치 않게 종료되었습니다. 충돌 보고서를 보내 주시면 문제를 더 빨리 찾아 해결하는 데 도움이 됩니다.",
     "@observabilityReportingConsentSubtitle": {
-        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Fluxer as is."
+        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name RacingTalk as is."
     },
-    "observabilityReportingConsentBody": "보고서에는 충돌 로그, 오류, 성능 데이터, 네트워크 요청 시간, 문제가 발생하기까지의 화면과 탭 기록이 포함되며, 이 설치에 대한 임의 ID와 연결됩니다. 메시지 내용은 절대 포함되지 않으며, 보고서는 Fluxer 자체 오류 추적기로만 전송됩니다. 언제든지 이 기능을 끌 수 있습니다.",
+    "observabilityReportingConsentBody": "보고서에는 충돌 로그, 오류, 성능 데이터, 네트워크 요청 시간, 문제가 발생하기까지의 화면과 탭 기록이 포함되며, 이 설치에 대한 임의 ID와 연결됩니다. 메시지 내용은 절대 포함되지 않으며, 보고서는 RacingTalk 자체 오류 추적기로만 전송됩니다. 언제든지 이 기능을 끌 수 있습니다.",
     "@observabilityReportingConsentBody": {
         "description": "Body copy on the post-crash crash reporting opt-in sheet explaining what is collected."
     },
@@ -19403,7 +19403,7 @@
     "@userSettingsNavHelp": {
         "description": "User settings navigation item that opens the help center on the official instance."
     },
-    "instanceInsecureConnection": "{domain}은(는) 보안 연결(https)을 사용하지 않습니다. Fluxer는 로컬 네트워크에 있는 인스턴스에만 http로 연결합니다.",
+    "instanceInsecureConnection": "{domain}은(는) 보안 연결(https)을 사용하지 않습니다. RacingTalk는 로컬 네트워크에 있는 인스턴스에만 http로 연결합니다.",
     "@instanceInsecureConnection": {
         "description": "Error when adding an instance whose address uses http on the public internet. domain is the instance address.",
         "placeholders": {
@@ -19712,7 +19712,7 @@
     },
     "notificationChannelDescription": "메시지 및 알림",
     "@notificationChannelDescription": {
-        "description": "Description shown for Fluxer notification channels in Android settings."
+        "description": "Description shown for RacingTalk notification channels in Android settings."
     },
     "notificationNewMessageFallback": "새 메시지",
     "@notificationNewMessageFallback": {

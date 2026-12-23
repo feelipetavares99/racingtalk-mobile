@@ -8,6 +8,7 @@ const String appProtocolScheme = 'fluxer';
 const Set<String> kInviteShortLinkHosts = <String>{'fluxer.gg'};
 
 const Set<String> kOfficialAppLinkHosts = <String>{
+  'chat.racingtalk.com.br',
   'fluxer.com',
   'fluxer.app',
   'canary.fluxer.com',

@@ -1,6 +1,6 @@
-const String kPushRelayOrigin = 'https://push.fluxer.com';
+const String kPushRelayOrigin = 'https://chat.racingtalk.com.br';
 
-const String kPushRelayNoticeUrl = 'https://fluxer.com/push-relay';
+const String kPushRelayNoticeUrl = 'https://chat.racingtalk.com.br/privacidade';
 
 String fcmRelayUrl({required String appId, required String deviceToken}) {
   return '$kPushRelayOrigin/relay/v1/fcm/${_segment(appId)}/${_segment(deviceToken)}';

@@ -2728,7 +2728,7 @@
     },
     "userProfilePremiumSubscriberSinceTooltip": "{premiumProductFullName} 订阅者，自 {date} 起",
     "@userProfilePremiumSubscriberSinceTooltip": {
-        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Fluxer Plutonium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
+        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example RacingTalk Plutonium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
         "placeholders": {
             "premiumProductFullName": {
                 "type": "String"
@@ -3561,7 +3561,7 @@
     },
     "systemDmComposerBarrier": "来自 {productName} 员工的系统公告。你无法在此回复。",
     "@systemDmComposerBarrier": {
-        "description": "Read-only system DM barrier message. productName is the Fluxer product name.",
+        "description": "Read-only system DM barrier message. productName is the RacingTalk product name.",
         "placeholders": {
             "productName": {
                 "type": "String"
@@ -4285,7 +4285,7 @@
     },
     "lookAndFeelCollapseDMsLabel": "将私信折叠到文件夹",
     "@lookAndFeelCollapseDMsLabel": {
-        "description": "Toggle label — collapse unread DMs into the Fluxer button folder."
+        "description": "Toggle label — collapse unread DMs into the RacingTalk button folder."
     },
     "lookAndFeelCollapseDMsDescription": "启用后，服务器边栏中的未读私信将折叠到 {productName} 按钮文件夹中。在私信页面上单击 {productName} 按钮可展开或折叠文件夹。",
     "@lookAndFeelCollapseDMsDescription": {
@@ -5484,7 +5484,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "RacingTalk"
             }
         }
     },
@@ -5972,9 +5972,9 @@
     "@userSettingsNavSecurityLogin": {
         "description": "User settings navigation item for security and login settings."
     },
-    "userSettingsNavFluxerPlutonium": "Fluxer Plutonium",
+    "userSettingsNavFluxerPlutonium": "RacingTalk Plutonium",
     "@userSettingsNavFluxerPlutonium": {
-        "description": "User settings navigation item for Fluxer Plutonium subscription settings."
+        "description": "User settings navigation item for RacingTalk Plutonium subscription settings."
     },
     "userSettingsNavGiftsAndCodes": "礼物",
     "@userSettingsNavGiftsAndCodes": {
@@ -6040,7 +6040,7 @@
     "@userSettingsNavAppLogs": {
         "description": "User settings navigation item for in-app logs."
     },
-    "userSettingsNavFluxerAppPrivacyPolicy": "Fluxer 应用隐私政策",
+    "userSettingsNavFluxerAppPrivacyPolicy": "RacingTalk 应用隐私政策",
     "userSettingsNavDeveloperTools": "开发者工具",
     "@userSettingsNavDeveloperTools": {
         "description": "User settings navigation item for staff developer tools."
@@ -6235,17 +6235,17 @@
     "@instanceUrlHelper": {
         "description": "Helper text explaining official vs self-hosted instance URLs."
     },
-    "resetToDefaultInstance": "重置为 Fluxer",
+    "resetToDefaultInstance": "重置为 RacingTalk",
     "@resetToDefaultInstance": {
-        "description": "Tooltip for the button that resets the instance URL to the official Fluxer instance."
+        "description": "Tooltip for the button that resets the instance URL to the official RacingTalk instance."
     },
     "instanceConnect": "连接",
     "@instanceConnect": {
-        "description": "Button label to connect to a custom Fluxer instance."
+        "description": "Button label to connect to a custom RacingTalk instance."
     },
     "instanceConnecting": "连接中…",
     "@instanceConnecting": {
-        "description": "Status text while discovering a custom Fluxer instance."
+        "description": "Status text while discovering a custom RacingTalk instance."
     },
     "instanceConnectFailed": "无法连接到实例",
     "@instanceConnectFailed": {
@@ -6270,7 +6270,7 @@
     },
     "changeInstance": "更改",
     "@changeInstance": {
-        "description": "Link to change the connected Fluxer instance."
+        "description": "Link to change the connected RacingTalk instance."
     },
     "instanceConnectionRequired": "连接到实例后才能登录",
     "@instanceConnectionRequired": {
@@ -11433,7 +11433,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "RacingTalk"
             }
         }
     },
@@ -11447,7 +11447,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "RacingTalk"
             }
         }
     },
@@ -11507,9 +11507,9 @@
     },
     "notificationsPushRelaySectionTitle": "推送通知中继",
     "@notificationsPushRelaySectionTitle": {
-        "description": "Notification settings section title for the Fluxer push relay."
+        "description": "Notification settings section title for the RacingTalk push relay."
     },
-    "notificationsPushRelaySectionDescription": "{pushProvider} 只通过自家服务投递推送通知，因此本设备的推送会经过 Fluxer 中继。",
+    "notificationsPushRelaySectionDescription": "{pushProvider} 只通过自家服务投递推送通知，因此本设备的推送会经过 RacingTalk 中继。",
     "@notificationsPushRelaySectionDescription": {
         "description": "Notification settings section description explaining why the push relay exists.",
         "placeholders": {
@@ -11518,9 +11518,9 @@
             }
         }
     },
-    "notificationsPushRelayConsentLabel": "使用 Fluxer 推送中继",
+    "notificationsPushRelayConsentLabel": "使用 RacingTalk 推送中继",
     "@notificationsPushRelayConsentLabel": {
-        "description": "Toggle label for agreeing to the Fluxer push relay on this device."
+        "description": "Toggle label for agreeing to the RacingTalk push relay on this device."
     },
     "notificationsPushRelayConsentDescription": "关闭后将移除本设备的推送注册，本设备将不再接收推送通知。",
     "@notificationsPushRelayConsentDescription": {
@@ -11528,9 +11528,9 @@
     },
     "pushRelayConsentTitle": "推送通知中继",
     "@pushRelayConsentTitle": {
-        "description": "Title of the one-time Fluxer push relay consent sheet."
+        "description": "Title of the one-time RacingTalk push relay consent sheet."
     },
-    "pushRelayConsentDescription": "{pushProvider} 只通过自家服务投递推送通知，因此本设备的推送会经过 Fluxer 中继。",
+    "pushRelayConsentDescription": "{pushProvider} 只通过自家服务投递推送通知，因此本设备的推送会经过 RacingTalk 中继。",
     "@pushRelayConsentDescription": {
         "description": "Subtitle of the push relay consent sheet explaining why the relay exists.",
         "placeholders": {
@@ -12596,7 +12596,7 @@
     },
     "accessibilityReducedMotionOverrideLabel": "减少动态效果",
     "@accessibilityReducedMotionOverrideLabel": {
-        "description": "Toggle label for reducing motion in Fluxer."
+        "description": "Toggle label for reducing motion in RacingTalk."
     },
     "accessibilityReducedMotionOverrideSyncedDescription": "禁用动画和过渡效果。当前由你的系统设置控制。",
     "@accessibilityReducedMotionOverrideSyncedDescription": {
@@ -13799,7 +13799,7 @@
     },
     "addGuildImportTemplateInvalid": "社区模板数据无效或格式错误。",
     "@addGuildImportTemplateInvalid": {
-        "description": "API error when Fluxer rejects the imported community template payload."
+        "description": "API error when RacingTalk rejects the imported community template payload."
     },
     "memberListPermissionDeniedTitle": "你无法查看成员",
     "@memberListPermissionDeniedTitle": {
@@ -14317,7 +14317,7 @@
         }
     },
     "premiumCompletePaymentTitle": "完成支付",
-    "premiumCompletePaymentBody": "您即将跳转至 Stripe 完成支付。完成后请返回 Fluxer。",
+    "premiumCompletePaymentBody": "您即将跳转至 Stripe 完成支付。完成后请返回 RacingTalk。",
     "premiumChoosePaymentMethodTitle": "选择付款方式",
     "premiumPixPaymentPromptDescription": "使用 Pix 自动支付，直接从您的巴西银行账户授权定期扣款。或者选择使用银行卡，在 Stripe 的下一个屏幕上输入信用卡信息。",
     "premiumUsePix": "使用 Pix",
@@ -14329,7 +14329,7 @@
     "premiumAlreadyVisionaryTitle": "你已经是 Visionary",
     "premiumAlreadyVisionaryBody": "Visionary 已包含永久访问权限，因此无需周期性订阅。你仍然可以为他人购买礼物。",
     "premiumExistingSubscriptionTitle": "订阅已存在",
-    "premiumExistingSubscriptionBody": "我们已在此账号下找到一个现有的 Fluxer Plutonium 订阅。请在安全账单门户中管理它，以更新付款详情或查看续订状态。如果您刚付款，请等待一分钟后重新打开此页面。",
+    "premiumExistingSubscriptionBody": "我们已在此账号下找到一个现有的 RacingTalk Plutonium 订阅。请在安全账单门户中管理它，以更新付款详情或查看续订状态。如果您刚付款，请等待一分钟后重新打开此页面。",
     "premiumPurchasesDisabledTitle": "无法购买",
     "premiumPurchasesDisabledBody": "此账号已禁用购买功能。如果此情况不正确，请联系 {supportEmail}。",
     "@premiumPurchasesDisabledBody": {
@@ -14344,8 +14344,8 @@
     "@premiumPurchasesDisabledBodySelfHosted": {
         "description": "Shown on a self-hosted instance when purchases are disabled for the account. Names no email address."
     },
-    "premiumClaimAccountToPurchase": "认领您的账号以购买 Fluxer Plutonium。",
-    "premiumVerifyEmailToPurchase": "您需要先验证您的电子邮件，然后才能购买 Fluxer Plutonium。",
+    "premiumClaimAccountToPurchase": "认领您的账号以购买 RacingTalk Plutonium。",
+    "premiumVerifyEmailToPurchase": "您需要先验证您的电子邮件，然后才能购买 RacingTalk Plutonium。",
     "premiumPerkCommunities": "社区",
     "premiumPerkMessageCharacterLimit": "消息字数限制",
     "premiumPerkBookmarkedMessages": "已添加书签的消息",
@@ -14387,7 +14387,7 @@
     "storePlutoniumHighlightsMore": "以及更多",
     "storePlutoniumRenewsThroughPlay": "通过 Google Play 自动续订，直到你取消。",
     "storePlutoniumRenewsThroughAppStore": "通过 App Store 自动续订，直到你取消。",
-    "storePlutoniumAlreadySubscribed": "你已拥有 Fluxer Plutonium 订阅。",
+    "storePlutoniumAlreadySubscribed": "你已拥有 RacingTalk Plutonium 订阅。",
     "storePlutoniumWaiting": "已收到购买。Plutonium 激活后将在此处显示。",
     "storePlutoniumVisionaryStatus": "Visionary 已包含永久访问权限，因此无需重复订阅。",
     "userSettingsNavShortcuts": "快捷键",
@@ -14648,9 +14648,9 @@
             }
         }
     },
-    "userSettingsJoinFluxerLabs": "加入 Fluxer 实验室",
+    "userSettingsJoinFluxerLabs": "加入 RacingTalk 实验室",
     "@userSettingsJoinFluxerLabs": {
-        "description": "User settings What's New action to join the Fluxer Labs community."
+        "description": "User settings What's New action to join the RacingTalk Labs community."
     },
     "userSettingsNavAppLicenses": "应用许可",
     "@userSettingsNavAppLicenses": {
@@ -15490,7 +15490,7 @@
     "@homeQuickActionDms": {
         "description": "Home screen quick action that opens Direct Messages."
     },
-    "assistantNeedsLogin": "请先打开 Fluxer 并登录。",
+    "assistantNeedsLogin": "请先打开 RacingTalk 并登录。",
     "@assistantNeedsLogin": {
         "description": "Siri/Shortcuts result when the user is logged out."
     },
@@ -15498,7 +15498,7 @@
     "@assistantNotInVoice": {
         "description": "Siri/Shortcuts result when mute or leave runs with no live call."
     },
-    "assistantNotFound": "Fluxer 找不到该内容。",
+    "assistantNotFound": "RacingTalk 找不到该内容。",
     "@assistantNotFound": {
         "description": "Siri/Shortcuts result when a friend, channel, or community cannot be resolved."
     },
@@ -15506,7 +15506,7 @@
     "@assistantDmsDisabled": {
         "description": "Siri/Shortcuts result when DM actions are blocked by instance config."
     },
-    "assistantFailed": "Fluxer 无法完成此操作。",
+    "assistantFailed": "RacingTalk 无法完成此操作。",
     "@assistantFailed": {
         "description": "Siri/Shortcuts fallback when an assistant command fails."
     },
@@ -15523,7 +15523,7 @@
             }
         }
     },
-    "assistantOkOpened": "正在打开 Fluxer。",
+    "assistantOkOpened": "正在打开 RacingTalk。",
     "applicationsTitle": "应用",
     "@applicationsTitle": {
         "description": "Title for the developer Applications settings tab."
@@ -16409,7 +16409,7 @@
     },
     "notificationsPushDeliveryRelayOff": "关",
     "@notificationsPushDeliveryRelayOff": {
-        "description": "Fluxer relay is required but not enabled for this device."
+        "description": "RacingTalk relay is required but not enabled for this device."
     },
     "appIconAndroidChangeConfirm": "更改图标",
     "@appIconAndroidChangeConfirm": {
@@ -17897,17 +17897,17 @@
     "@notificationsPushDeliveryGatewayLabel": {
         "description": "Label for the UnifiedPush gateway host on notification settings."
     },
-    "notificationsPushDeliveryRelayLabel": "Fluxer Push 中继",
+    "notificationsPushDeliveryRelayLabel": "RacingTalk Push 中继",
     "@notificationsPushDeliveryRelayLabel": {
-        "description": "Label for Fluxer Push relay status on notification settings."
+        "description": "Label for RacingTalk Push relay status on notification settings."
     },
     "notificationsPushDeliveryRelayInUse": "使用中",
     "@notificationsPushDeliveryRelayInUse": {
-        "description": "Fluxer relay is active for this device."
+        "description": "RacingTalk relay is active for this device."
     },
     "notificationsPushDeliveryRelayNotUsed": "未使用",
     "@notificationsPushDeliveryRelayNotUsed": {
-        "description": "This push provider does not use the Fluxer relay."
+        "description": "This push provider does not use the RacingTalk relay."
     },
     "appIconSectionDescriptionAndroid": "选择显示在主屏幕上的图标。更改图标会重启应用。",
     "@appIconSectionDescriptionAndroid": {
@@ -17917,7 +17917,7 @@
     "@appIconAndroidChangeTitle": {
         "description": "Title for the confirmation sheet before changing the app icon on Android."
     },
-    "appIconAndroidChangeDescription": "Fluxer 将重启以应用新的主屏幕图标。",
+    "appIconAndroidChangeDescription": "RacingTalk 将重启以应用新的主屏幕图标。",
     "@appIconAndroidChangeDescription": {
         "description": "Body for the confirmation sheet before changing the app icon on Android."
     },
@@ -17945,13 +17945,13 @@
     "@appIconOptionGreyscaleBrutalist": {
         "description": "App icon option for the greyscale brutalist alternate icon."
     },
-    "advancedCrashReportingSectionDescription": "共享崩溃和性能数据，帮助 Fluxer 修复此应用中的错误。此功能默认关闭。",
+    "advancedCrashReportingSectionDescription": "共享崩溃和性能数据，帮助 RacingTalk 修复此应用中的错误。此功能默认关闭。",
     "@advancedCrashReportingSectionDescription": {
-        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Fluxer as is. Fluxer is the company that runs the error tracker."
+        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name RacingTalk as is. RacingTalk is the company that runs the error tracker."
     },
-    "advancedCrashReportingDescription": "报告会发送到 Fluxer 的错误追踪服务，即使你登录的是其他实例也是如此。报告会关联到此次安装的随机 ID，不包含你的账号 ID、实例名称或消息内容。",
+    "advancedCrashReportingDescription": "报告会发送到 RacingTalk 的错误追踪服务，即使你登录的是其他实例也是如此。报告会关联到此次安装的随机 ID，不包含你的账号 ID、实例名称或消息内容。",
     "@advancedCrashReportingDescription": {
-        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Fluxer, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Fluxer as is."
+        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by RacingTalk, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name RacingTalk as is."
     },
     "observabilityReportingConsentTitle": "帮助修复崩溃",
     "@observabilityReportingConsentTitle": {
@@ -17973,13 +17973,13 @@
     },
     "userSettingsGiveFeedback": "提供反馈",
     "@userSettingsGiveFeedback": {
-        "description": "User settings navigation action to open the Fluxer feedback site."
+        "description": "User settings navigation action to open the RacingTalk feedback site."
     },
     "instanceInvalidDiscoveryResponse": "无法读取此实例的配置。请检查地址后重试。",
     "@instanceInvalidDiscoveryResponse": {
         "description": "Error when the instance discovery document cannot be parsed."
     },
-    "instanceOutdatedForClient": "此实例的版本对本应用来说过旧。请联系 {domain} 的运营者更新 Fluxer。",
+    "instanceOutdatedForClient": "此实例的版本对本应用来说过旧。请联系 {domain} 的运营者更新 RacingTalk。",
     "@instanceOutdatedForClient": {
         "description": "Error when the instance api_code_version is below what this client requires.",
         "placeholders": {
@@ -17988,7 +17988,7 @@
             }
         }
     },
-    "instanceRequiresNewerClient": "{domain} 运行的 Fluxer 版本比本应用更新。请更新应用后重试。",
+    "instanceRequiresNewerClient": "{domain} 运行的 RacingTalk 版本比本应用更新。请更新应用后重试。",
     "@instanceRequiresNewerClient": {
         "description": "Error when the instance speaks a protocol generation this client does not support.",
         "placeholders": {
@@ -18642,7 +18642,7 @@
     "@animatedImageUseStatic": {
         "description": "Body of the dialog shown when an animated image can't be used on this account."
     },
-    "gatewayOfflineToast": "你已离线。恢复联网后，Fluxer 会自动重新连接。",
+    "gatewayOfflineToast": "你已离线。恢复联网后，RacingTalk 会自动重新连接。",
     "@gatewayOfflineToast": {
         "description": "Banner shown instead of the reconnecting message when the device has no network connection. The app keeps showing cached content and reconnects on its own."
     },
@@ -19094,7 +19094,7 @@
     "@matureMediaMinorLockedLabel": {
         "description": "Shown on blurred sensitive media when the account belongs to a minor, in place of the reveal button."
     },
-    "matureContentAppLockedBody": "18+ 内容在 iPhone 和 iPad 上已关闭。如需在这里查看标记为 18+ 的社区和频道，请在网页版或桌面版上打开 Fluxer，前往设置中的“隐私”，然后开启“允许在 iPhone 和 iPad 上显示 18+ 内容”。",
+    "matureContentAppLockedBody": "18+ 内容在 iPhone 和 iPad 上已关闭。如需在这里查看标记为 18+ 的社区和频道，请在网页版或桌面版上打开 RacingTalk，前往设置中的“隐私”，然后开启“允许在 iPhone 和 iPad 上显示 18+ 内容”。",
     "@matureContentAppLockedBody": {
         "description": "Body of the gate shown in place of an 18+ community or channel in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's Privacy tab and switch."
     },
@@ -19102,15 +19102,15 @@
     "@matureMessageHiddenPreview": {
         "description": "Shown instead of a message preview in the inbox, mentions, saved messages and the DM list when 18+ content is not available to the account or device."
     },
-    "ageRangeUnderMinimumTitle": "此账号无法使用 Fluxer",
+    "ageRangeUnderMinimumTitle": "此账号无法使用 RacingTalk",
     "@ageRangeUnderMinimumTitle": {
         "description": "Title of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "ageRangeUnderMinimumBody": "你的 Apple Account 共享的年龄范围低于 13 岁。Fluxer 仅面向 13 岁及以上的用户。",
+    "ageRangeUnderMinimumBody": "你的 Apple Account 共享的年龄范围低于 13 岁。RacingTalk 仅面向 13 岁及以上的用户。",
     "@ageRangeUnderMinimumBody": {
         "description": "Body of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "sensitiveContentAppLockedHint": "如需在这里选择“显示”，请在网页版或桌面版上打开 Fluxer，前往设置中的“隐私”，然后开启“允许在 iPhone 和 iPad 上显示 18+ 内容”。",
+    "sensitiveContentAppLockedHint": "如需在这里选择“显示”，请在网页版或桌面版上打开 RacingTalk，前往设置中的“隐私”，然后开启“允许在 iPhone 和 iPad 上显示 18+ 内容”。",
     "@sensitiveContentAppLockedHint": {
         "description": "Hint under the sensitive content settings in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's labels."
     },
@@ -19324,9 +19324,9 @@
     "@storePlutoniumRestoreFailed": {
         "description": "Toast when \"Restore purchases\" on the iOS Plutonium page failed."
     },
-    "storePlutoniumOwnedByOtherAccount": "此设备上的 Apple Account 已在另一个 Fluxer 账号上为 Plutonium 付费。",
+    "storePlutoniumOwnedByOtherAccount": "此设备上的 Apple Account 已在另一个 RacingTalk 账号上为 Plutonium 付费。",
     "@storePlutoniumOwnedByOtherAccount": {
-        "description": "Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another Fluxer account."
+        "description": "Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another RacingTalk account."
     },
     "storePlutoniumClaimFailedTitle": "未能添加 Plutonium",
     "@storePlutoniumClaimFailedTitle": {
@@ -19348,11 +19348,11 @@
     "@storePlutoniumRetry": {
         "description": "Button on the Plutonium page that loads the plans again after a failure."
     },
-    "observabilityReportingConsentSubtitle": "Fluxer 意外关闭。发送崩溃报告可以帮助我们更快地找到并修复问题。",
+    "observabilityReportingConsentSubtitle": "RacingTalk 意外关闭。发送崩溃报告可以帮助我们更快地找到并修复问题。",
     "@observabilityReportingConsentSubtitle": {
-        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Fluxer as is."
+        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name RacingTalk as is."
     },
-    "observabilityReportingConsentBody": "报告包含崩溃日志、错误、性能数据、网络请求耗时，以及导致问题的界面和点按操作，并关联到此次安装的随机 ID。报告绝不包含消息内容，且只会发送到 Fluxer 自己的错误追踪系统。你可以随时关闭此功能。",
+    "observabilityReportingConsentBody": "报告包含崩溃日志、错误、性能数据、网络请求耗时，以及导致问题的界面和点按操作，并关联到此次安装的随机 ID。报告绝不包含消息内容，且只会发送到 RacingTalk 自己的错误追踪系统。你可以随时关闭此功能。",
     "@observabilityReportingConsentBody": {
         "description": "Body copy on the post-crash crash reporting opt-in sheet explaining what is collected."
     },
@@ -19403,7 +19403,7 @@
     "@userSettingsNavHelp": {
         "description": "User settings navigation item that opens the help center on the official instance."
     },
-    "instanceInsecureConnection": "{domain} 未使用安全连接（https）。Fluxer 仅通过 http 连接你本地网络中的实例。",
+    "instanceInsecureConnection": "{domain} 未使用安全连接（https）。RacingTalk 仅通过 http 连接你本地网络中的实例。",
     "@instanceInsecureConnection": {
         "description": "Error when adding an instance whose address uses http on the public internet. domain is the instance address.",
         "placeholders": {
@@ -19712,7 +19712,7 @@
     },
     "notificationChannelDescription": "消息和提醒",
     "@notificationChannelDescription": {
-        "description": "Description shown for Fluxer notification channels in Android settings."
+        "description": "Description shown for RacingTalk notification channels in Android settings."
     },
     "notificationNewMessageFallback": "新消息",
     "@notificationNewMessageFallback": {

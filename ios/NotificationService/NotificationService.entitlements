@@ -6,12 +6,12 @@
 	<true/>
 	<key>com.apple.security.application-groups</key>
 	<array>
-		<string>group.com.fluxer</string>
+		<string>group.br.com.racingtalk.app</string>
 	</array>
 	<key>keychain-access-groups</key>
 	<array>
-		<string>$(AppIdentifierPrefix)com.fluxer</string>
-		<string>$(AppIdentifierPrefix)com.fluxer.canary</string>
+		<string>$(AppIdentifierPrefix)br.com.racingtalk.app</string>
+		<string>$(AppIdentifierPrefix)br.com.racingtalk.app.canary</string>
 	</array>
 </dict>
 </plist>

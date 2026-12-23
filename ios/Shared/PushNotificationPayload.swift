@@ -415,7 +415,7 @@ enum PushNotificationPayload {
     return nil
   }
 
-  static let appGroupSuiteName = "group.com.fluxer"
+  static let appGroupSuiteName = "group.br.com.racingtalk.app"
   static let notificationSoundSettingsKey = "fluxer_push_notification_sounds"
   static let messageSoundSettingKey = "message"
   static let directMessageSoundSettingKey = "direct_message"

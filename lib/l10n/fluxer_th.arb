@@ -2728,7 +2728,7 @@
     },
     "userProfilePremiumSubscriberSinceTooltip": "สมาชิก {premiumProductFullName} ตั้งแต่ {date}",
     "@userProfilePremiumSubscriberSinceTooltip": {
-        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Fluxer Plutonium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
+        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example RacingTalk Plutonium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
         "placeholders": {
             "premiumProductFullName": {
                 "type": "String"
@@ -3561,7 +3561,7 @@
     },
     "systemDmComposerBarrier": "ประกาศจากทีมงาน {productName} คุณไม่สามารถตอบกลับที่นี่ได้",
     "@systemDmComposerBarrier": {
-        "description": "Read-only system DM barrier message. productName is the Fluxer product name.",
+        "description": "Read-only system DM barrier message. productName is the RacingTalk product name.",
         "placeholders": {
             "productName": {
                 "type": "String"
@@ -4285,7 +4285,7 @@
     },
     "lookAndFeelCollapseDMsLabel": "ยุบ DM เป็นโฟลเดอร์",
     "@lookAndFeelCollapseDMsLabel": {
-        "description": "Toggle label — collapse unread DMs into the Fluxer button folder."
+        "description": "Toggle label — collapse unread DMs into the RacingTalk button folder."
     },
     "lookAndFeelCollapseDMsDescription": "เมื่อเปิดใช้งาน DM ที่ยังไม่ได้อ่านในแถบด้านข้างเซิร์ฟเวอร์จะถูกยุบเป็นโฟลเดอร์ในปุ่ม {productName} คลิกปุ่ม {productName} ขณะที่อยู่ในหน้า DM เพื่อขยายหรือยุบโฟลเดอร์",
     "@lookAndFeelCollapseDMsDescription": {
@@ -5484,7 +5484,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "RacingTalk"
             }
         }
     },
@@ -5972,9 +5972,9 @@
     "@userSettingsNavSecurityLogin": {
         "description": "User settings navigation item for security and login settings."
     },
-    "userSettingsNavFluxerPlutonium": "Fluxer Plutonium",
+    "userSettingsNavFluxerPlutonium": "RacingTalk Plutonium",
     "@userSettingsNavFluxerPlutonium": {
-        "description": "User settings navigation item for Fluxer Plutonium subscription settings."
+        "description": "User settings navigation item for RacingTalk Plutonium subscription settings."
     },
     "userSettingsNavGiftsAndCodes": "ของขวัญ",
     "@userSettingsNavGiftsAndCodes": {
@@ -6040,7 +6040,7 @@
     "@userSettingsNavAppLogs": {
         "description": "User settings navigation item for in-app logs."
     },
-    "userSettingsNavFluxerAppPrivacyPolicy": "นโยบายความเป็นส่วนตัวของแอป Fluxer",
+    "userSettingsNavFluxerAppPrivacyPolicy": "นโยบายความเป็นส่วนตัวของแอป RacingTalk",
     "userSettingsNavDeveloperTools": "เครื่องมือสำหรับนักพัฒนา",
     "@userSettingsNavDeveloperTools": {
         "description": "User settings navigation item for staff developer tools."
@@ -6235,17 +6235,17 @@
     "@instanceUrlHelper": {
         "description": "Helper text explaining official vs self-hosted instance URLs."
     },
-    "resetToDefaultInstance": "รีเซ็ตเป็น Fluxer",
+    "resetToDefaultInstance": "รีเซ็ตเป็น RacingTalk",
     "@resetToDefaultInstance": {
-        "description": "Tooltip for the button that resets the instance URL to the official Fluxer instance."
+        "description": "Tooltip for the button that resets the instance URL to the official RacingTalk instance."
     },
     "instanceConnect": "เชื่อมต่อ",
     "@instanceConnect": {
-        "description": "Button label to connect to a custom Fluxer instance."
+        "description": "Button label to connect to a custom RacingTalk instance."
     },
     "instanceConnecting": "กำลังเชื่อมต่อ…",
     "@instanceConnecting": {
-        "description": "Status text while discovering a custom Fluxer instance."
+        "description": "Status text while discovering a custom RacingTalk instance."
     },
     "instanceConnectFailed": "เชื่อมต่ออินสแตนซ์ไม่สำเร็จ",
     "@instanceConnectFailed": {
@@ -6270,7 +6270,7 @@
     },
     "changeInstance": "เปลี่ยน",
     "@changeInstance": {
-        "description": "Link to change the connected Fluxer instance."
+        "description": "Link to change the connected RacingTalk instance."
     },
     "instanceConnectionRequired": "เชื่อมต่อกับอินสแตนซ์เพื่อลงชื่อเข้าใช้",
     "@instanceConnectionRequired": {
@@ -8465,9 +8465,9 @@
     },
     "notificationsPushRelaySectionTitle": "ตัวส่งต่อการแจ้งเตือนแบบพุช",
     "@notificationsPushRelaySectionTitle": {
-        "description": "Notification settings section title for the Fluxer push relay."
+        "description": "Notification settings section title for the RacingTalk push relay."
     },
-    "notificationsPushRelaySectionDescription": "{pushProvider} ส่งการแจ้งเตือนแบบพุชผ่านบริการของตนเองเท่านั้น การแจ้งเตือนของอุปกรณ์นี้จึงผ่านตัวส่งต่อของ Fluxer",
+    "notificationsPushRelaySectionDescription": "{pushProvider} ส่งการแจ้งเตือนแบบพุชผ่านบริการของตนเองเท่านั้น การแจ้งเตือนของอุปกรณ์นี้จึงผ่านตัวส่งต่อของ RacingTalk",
     "@notificationsPushRelaySectionDescription": {
         "description": "Notification settings section description explaining why the push relay exists.",
         "placeholders": {
@@ -8476,9 +8476,9 @@
             }
         }
     },
-    "notificationsPushRelayConsentLabel": "ใช้ตัวส่งต่อพุชของ Fluxer",
+    "notificationsPushRelayConsentLabel": "ใช้ตัวส่งต่อพุชของ RacingTalk",
     "@notificationsPushRelayConsentLabel": {
-        "description": "Toggle label for agreeing to the Fluxer push relay on this device."
+        "description": "Toggle label for agreeing to the RacingTalk push relay on this device."
     },
     "notificationsPushRelayConsentDescription": "หากปิดใช้งาน การลงทะเบียนพุชของอุปกรณ์นี้จะถูกลบ และอุปกรณ์จะหยุดรับการแจ้งเตือนแบบพุช",
     "@notificationsPushRelayConsentDescription": {
@@ -8486,9 +8486,9 @@
     },
     "pushRelayConsentTitle": "ตัวส่งต่อการแจ้งเตือนแบบพุช",
     "@pushRelayConsentTitle": {
-        "description": "Title of the one-time Fluxer push relay consent sheet."
+        "description": "Title of the one-time RacingTalk push relay consent sheet."
     },
-    "pushRelayConsentDescription": "{pushProvider} ส่งการแจ้งเตือนแบบพุชผ่านบริการของตนเองเท่านั้น การแจ้งเตือนของอุปกรณ์นี้จึงผ่านตัวส่งต่อของ Fluxer",
+    "pushRelayConsentDescription": "{pushProvider} ส่งการแจ้งเตือนแบบพุชผ่านบริการของตนเองเท่านั้น การแจ้งเตือนของอุปกรณ์นี้จึงผ่านตัวส่งต่อของ RacingTalk",
     "@pushRelayConsentDescription": {
         "description": "Subtitle of the push relay consent sheet explaining why the relay exists.",
         "placeholders": {
@@ -10275,7 +10275,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "RacingTalk"
             }
         }
     },
@@ -11454,7 +11454,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "RacingTalk"
             }
         }
     },
@@ -12596,7 +12596,7 @@
     },
     "accessibilityReducedMotionOverrideLabel": "ลดการเคลื่อนไหว",
     "@accessibilityReducedMotionOverrideLabel": {
-        "description": "Toggle label for reducing motion in Fluxer."
+        "description": "Toggle label for reducing motion in RacingTalk."
     },
     "accessibilityReducedMotionOverrideSyncedDescription": "ปิดภาพเคลื่อนไหวและเอฟเฟกต์การเปลี่ยนภาพ ขณะนี้ควบคุมโดยการตั้งค่าระบบของคุณ",
     "@accessibilityReducedMotionOverrideSyncedDescription": {
@@ -13799,7 +13799,7 @@
     },
     "addGuildImportTemplateInvalid": "ข้อมูลเทมเพลตชุมชนไม่ถูกต้องหรือไม่สมบูรณ์",
     "@addGuildImportTemplateInvalid": {
-        "description": "API error when Fluxer rejects the imported community template payload."
+        "description": "API error when RacingTalk rejects the imported community template payload."
     },
     "memberListPermissionDeniedTitle": "คุณไม่สามารถดูรายชื่อสมาชิกได้",
     "@memberListPermissionDeniedTitle": {
@@ -14317,7 +14317,7 @@
         }
     },
     "premiumCompletePaymentTitle": "ชำระเงินให้เสร็จสมบูรณ์",
-    "premiumCompletePaymentBody": "คุณกำลังไปยัง Stripe เพื่อดำเนินการชำระเงินให้เสร็จสิ้น กลับไปที่ Fluxer เมื่อคุณดำเนินการเสร็จแล้ว",
+    "premiumCompletePaymentBody": "คุณกำลังไปยัง Stripe เพื่อดำเนินการชำระเงินให้เสร็จสิ้น กลับไปที่ RacingTalk เมื่อคุณดำเนินการเสร็จแล้ว",
     "premiumChoosePaymentMethodTitle": "เลือกช่องทางการชำระเงิน",
     "premiumPixPaymentPromptDescription": "ชำระเงินด้วย Pix อัตโนมัติเพื่ออนุญาตให้เรียกเก็บเงินเป็นประจำโดยตรงจากธนาคารในบราซิลของคุณ หรือเลือกใช้บัตรเพื่อป้อนข้อมูลบัตรเครดิตในหน้าถัดไปของ Stripe",
     "premiumUsePix": "ใช้ Pix",
@@ -14329,7 +14329,7 @@
     "premiumAlreadyVisionaryTitle": "คุณเป็น Visionary อยู่แล้ว",
     "premiumAlreadyVisionaryBody": "Visionary มีสิทธิ์เข้าถึงถาวรอยู่แล้ว จึงไม่จำเป็นต้องสมัครสมาชิกแบบต่ออายุอัตโนมัติ คุณยังสามารถซื้อของขวัญให้ผู้อื่นได้",
     "premiumExistingSubscriptionTitle": "มีการสมัครสมาชิกอยู่แล้ว",
-    "premiumExistingSubscriptionBody": "เราพบการสมัครใช้งาน Fluxer Plutonium ที่มีอยู่สำหรับบัญชีนี้ จัดการได้ที่พอร์ทัลการเรียกเก็บเงินที่ปลอดภัยเพื่ออัปเดตรายละเอียดการชำระเงินหรือตรวจสอบสถานะการต่ออายุ หากคุณเพิ่งชำระเงิน โปรดรอสักครู่แล้วเปิดหน้านี้อีกครั้ง",
+    "premiumExistingSubscriptionBody": "เราพบการสมัครใช้งาน RacingTalk Plutonium ที่มีอยู่สำหรับบัญชีนี้ จัดการได้ที่พอร์ทัลการเรียกเก็บเงินที่ปลอดภัยเพื่ออัปเดตรายละเอียดการชำระเงินหรือตรวจสอบสถานะการต่ออายุ หากคุณเพิ่งชำระเงิน โปรดรอสักครู่แล้วเปิดหน้านี้อีกครั้ง",
     "premiumPurchasesDisabledTitle": "ไม่สามารถซื้อได้",
     "premiumPurchasesDisabledBody": "การซื้อถูกปิดใช้งานสำหรับบัญชีนี้ ติดต่อ {supportEmail} หากดูเหมือนว่ามีข้อผิดพลาด",
     "@premiumPurchasesDisabledBody": {
@@ -14344,8 +14344,8 @@
     "@premiumPurchasesDisabledBodySelfHosted": {
         "description": "Shown on a self-hosted instance when purchases are disabled for the account. Names no email address."
     },
-    "premiumClaimAccountToPurchase": "รับสิทธิ์บัญชีของคุณเพื่อซื้อ Fluxer Plutonium",
-    "premiumVerifyEmailToPurchase": "คุณต้องยืนยันอีเมลของคุณก่อนจึงจะสามารถซื้อ Fluxer Plutonium ได้",
+    "premiumClaimAccountToPurchase": "รับสิทธิ์บัญชีของคุณเพื่อซื้อ RacingTalk Plutonium",
+    "premiumVerifyEmailToPurchase": "คุณต้องยืนยันอีเมลของคุณก่อนจึงจะสามารถซื้อ RacingTalk Plutonium ได้",
     "premiumPerkCommunities": "คอมมูนิตี้",
     "premiumPerkMessageCharacterLimit": "ขีดจำกัดตัวอักษรของข้อความ",
     "premiumPerkBookmarkedMessages": "ข้อความที่บุ๊กมาร์ก",
@@ -14387,7 +14387,7 @@
     "storePlutoniumHighlightsMore": "และอีกมากมาย",
     "storePlutoniumRenewsThroughPlay": "ต่ออายุอัตโนมัติผ่าน Google Play จนกว่าคุณจะยกเลิก",
     "storePlutoniumRenewsThroughAppStore": "ต่ออายุอัตโนมัติผ่าน App Store จนกว่าคุณจะยกเลิก",
-    "storePlutoniumAlreadySubscribed": "คุณมีการสมัครสมาชิก Fluxer Plutonium อยู่แล้ว",
+    "storePlutoniumAlreadySubscribed": "คุณมีการสมัครสมาชิก RacingTalk Plutonium อยู่แล้ว",
     "storePlutoniumWaiting": "ได้รับคำสั่งซื้อแล้ว Plutonium จะแสดงที่นี่เมื่อเปิดใช้งาน",
     "storePlutoniumVisionaryStatus": "Visionary มีสิทธิ์เข้าถึงถาวรอยู่แล้ว จึงไม่จำเป็นต้องมีการสมัครสมาชิกแบบประจำ",
     "userSettingsNavShortcuts": "ปุ่มลัด",
@@ -14648,9 +14648,9 @@
             }
         }
     },
-    "userSettingsJoinFluxerLabs": "เข้าร่วม Fluxer Labs",
+    "userSettingsJoinFluxerLabs": "เข้าร่วม RacingTalk Labs",
     "@userSettingsJoinFluxerLabs": {
-        "description": "User settings What's New action to join the Fluxer Labs community."
+        "description": "User settings What's New action to join the RacingTalk Labs community."
     },
     "userSettingsNavAppLicenses": "ใบอนุญาตแอป",
     "@userSettingsNavAppLicenses": {
@@ -15490,7 +15490,7 @@
     "@homeQuickActionDms": {
         "description": "Home screen quick action that opens Direct Messages."
     },
-    "assistantNeedsLogin": "เปิด Fluxer และลงชื่อเข้าใช้ก่อน",
+    "assistantNeedsLogin": "เปิด RacingTalk และลงชื่อเข้าใช้ก่อน",
     "@assistantNeedsLogin": {
         "description": "Siri/Shortcuts result when the user is logged out."
     },
@@ -15498,7 +15498,7 @@
     "@assistantNotInVoice": {
         "description": "Siri/Shortcuts result when mute or leave runs with no live call."
     },
-    "assistantNotFound": "Fluxer ไม่พบรายการนั้น",
+    "assistantNotFound": "RacingTalk ไม่พบรายการนั้น",
     "@assistantNotFound": {
         "description": "Siri/Shortcuts result when a friend, channel, or community cannot be resolved."
     },
@@ -15506,7 +15506,7 @@
     "@assistantDmsDisabled": {
         "description": "Siri/Shortcuts result when DM actions are blocked by instance config."
     },
-    "assistantFailed": "Fluxer ทำสิ่งนั้นไม่สำเร็จ",
+    "assistantFailed": "RacingTalk ทำสิ่งนั้นไม่สำเร็จ",
     "@assistantFailed": {
         "description": "Siri/Shortcuts fallback when an assistant command fails."
     },
@@ -15523,7 +15523,7 @@
             }
         }
     },
-    "assistantOkOpened": "กำลังเปิด Fluxer",
+    "assistantOkOpened": "กำลังเปิด RacingTalk",
     "applicationsTitle": "แอปพลิเคชัน",
     "@applicationsTitle": {
         "description": "Title for the developer Applications settings tab."
@@ -16384,7 +16384,7 @@
     },
     "notificationsPushDeliveryRelayOff": "ปิด",
     "@notificationsPushDeliveryRelayOff": {
-        "description": "Fluxer relay is required but not enabled for this device."
+        "description": "RacingTalk relay is required but not enabled for this device."
     },
     "appIconAndroidChangeConfirm": "เปลี่ยนไอคอน",
     "@appIconAndroidChangeConfirm": {
@@ -17885,17 +17885,17 @@
     "@notificationsPushDeliveryGatewayLabel": {
         "description": "Label for the UnifiedPush gateway host on notification settings."
     },
-    "notificationsPushDeliveryRelayLabel": "ตัวส่งต่อ Fluxer Push",
+    "notificationsPushDeliveryRelayLabel": "ตัวส่งต่อ RacingTalk Push",
     "@notificationsPushDeliveryRelayLabel": {
-        "description": "Label for Fluxer Push relay status on notification settings."
+        "description": "Label for RacingTalk Push relay status on notification settings."
     },
     "notificationsPushDeliveryRelayInUse": "กำลังใช้งาน",
     "@notificationsPushDeliveryRelayInUse": {
-        "description": "Fluxer relay is active for this device."
+        "description": "RacingTalk relay is active for this device."
     },
     "notificationsPushDeliveryRelayNotUsed": "ไม่ได้ใช้",
     "@notificationsPushDeliveryRelayNotUsed": {
-        "description": "This push provider does not use the Fluxer relay."
+        "description": "This push provider does not use the RacingTalk relay."
     },
     "appIconSectionDescriptionAndroid": "เลือกไอคอนที่จะแสดงบนหน้าจอหลักของคุณ การเปลี่ยนไอคอนจะรีสตาร์ทแอป",
     "@appIconSectionDescriptionAndroid": {
@@ -17905,7 +17905,7 @@
     "@appIconAndroidChangeTitle": {
         "description": "Title for the confirmation sheet before changing the app icon on Android."
     },
-    "appIconAndroidChangeDescription": "Fluxer จะรีสตาร์ทเพื่อใช้ไอคอนหน้าจอหลักใหม่",
+    "appIconAndroidChangeDescription": "RacingTalk จะรีสตาร์ทเพื่อใช้ไอคอนหน้าจอหลักใหม่",
     "@appIconAndroidChangeDescription": {
         "description": "Body for the confirmation sheet before changing the app icon on Android."
     },
@@ -17933,13 +17933,13 @@
     "@appIconOptionGreyscaleBrutalist": {
         "description": "App icon option for the greyscale brutalist alternate icon."
     },
-    "advancedCrashReportingSectionDescription": "ช่วย Fluxer แก้ไขข้อบกพร่องในแอปนี้โดยแชร์ข้อมูลข้อขัดข้องและประสิทธิภาพ ตัวเลือกนี้ปิดอยู่โดยค่าเริ่มต้น",
+    "advancedCrashReportingSectionDescription": "ช่วย RacingTalk แก้ไขข้อบกพร่องในแอปนี้โดยแชร์ข้อมูลข้อขัดข้องและประสิทธิภาพ ตัวเลือกนี้ปิดอยู่โดยค่าเริ่มต้น",
     "@advancedCrashReportingSectionDescription": {
-        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Fluxer as is. Fluxer is the company that runs the error tracker."
+        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name RacingTalk as is. RacingTalk is the company that runs the error tracker."
     },
-    "advancedCrashReportingDescription": "รายงานจะถูกส่งไปยังระบบติดตามข้อผิดพลาดของ Fluxer แม้ว่าคุณจะลงชื่อเข้าใช้อินสแตนซ์อื่นอยู่ก็ตาม รายงานจะเชื่อมโยงกับ ID แบบสุ่มของการติดตั้งนี้ และจะไม่มี ID บัญชีของคุณ ชื่ออินสแตนซ์ หรือเนื้อหาข้อความ",
+    "advancedCrashReportingDescription": "รายงานจะถูกส่งไปยังระบบติดตามข้อผิดพลาดของ RacingTalk แม้ว่าคุณจะลงชื่อเข้าใช้อินสแตนซ์อื่นอยู่ก็ตาม รายงานจะเชื่อมโยงกับ ID แบบสุ่มของการติดตั้งนี้ และจะไม่มี ID บัญชีของคุณ ชื่ออินสแตนซ์ หรือเนื้อหาข้อความ",
     "@advancedCrashReportingDescription": {
-        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Fluxer, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Fluxer as is."
+        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by RacingTalk, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name RacingTalk as is."
     },
     "observabilityReportingConsentTitle": "ช่วยแก้ไขข้อขัดข้อง",
     "@observabilityReportingConsentTitle": {
@@ -17961,13 +17961,13 @@
     },
     "userSettingsGiveFeedback": "ส่งความคิดเห็น",
     "@userSettingsGiveFeedback": {
-        "description": "User settings navigation action to open the Fluxer feedback site."
+        "description": "User settings navigation action to open the RacingTalk feedback site."
     },
     "instanceInvalidDiscoveryResponse": "ไม่สามารถอ่านการกำหนดค่าของอินสแตนซ์นี้ได้ โปรดตรวจสอบที่อยู่แล้วลองอีกครั้ง",
     "@instanceInvalidDiscoveryResponse": {
         "description": "Error when the instance discovery document cannot be parsed."
     },
-    "instanceOutdatedForClient": "อินสแตนซ์นี้ล้าสมัยเกินไปสำหรับแอปนี้ โปรดขอให้ผู้ดูแล {domain} อัปเดต Fluxer",
+    "instanceOutdatedForClient": "อินสแตนซ์นี้ล้าสมัยเกินไปสำหรับแอปนี้ โปรดขอให้ผู้ดูแล {domain} อัปเดต RacingTalk",
     "@instanceOutdatedForClient": {
         "description": "Error when the instance api_code_version is below what this client requires.",
         "placeholders": {
@@ -17976,7 +17976,7 @@
             }
         }
     },
-    "instanceRequiresNewerClient": "{domain} ใช้ Fluxer เวอร์ชันที่ใหม่กว่าแอปนี้ โปรดอัปเดตแอปแล้วลองอีกครั้ง",
+    "instanceRequiresNewerClient": "{domain} ใช้ RacingTalk เวอร์ชันที่ใหม่กว่าแอปนี้ โปรดอัปเดตแอปแล้วลองอีกครั้ง",
     "@instanceRequiresNewerClient": {
         "description": "Error when the instance speaks a protocol generation this client does not support.",
         "placeholders": {
@@ -18642,7 +18642,7 @@
     "@animatedImageUseStatic": {
         "description": "Body of the dialog shown when an animated image can't be used on this account."
     },
-    "gatewayOfflineToast": "คุณออฟไลน์อยู่ Fluxer จะเชื่อมต่อใหม่เมื่อคุณกลับมาออนไลน์",
+    "gatewayOfflineToast": "คุณออฟไลน์อยู่ RacingTalk จะเชื่อมต่อใหม่เมื่อคุณกลับมาออนไลน์",
     "@gatewayOfflineToast": {
         "description": "Banner shown instead of the reconnecting message when the device has no network connection. The app keeps showing cached content and reconnects on its own."
     },
@@ -19094,7 +19094,7 @@
     "@matureMediaMinorLockedLabel": {
         "description": "Shown on blurred sensitive media when the account belongs to a minor, in place of the reveal button."
     },
-    "matureContentAppLockedBody": "เนื้อหา 18+ ปิดอยู่บน iPhone และ iPad หากต้องการดูคอมมูนิตี้และช่องที่ระบุว่าเป็น 18+ ที่นี่ ให้เปิด Fluxer บนเว็บหรือบนเดสก์ท็อป ไปที่ \"ความเป็นส่วนตัว\" ในการตั้งค่า แล้วเปิด \"อนุญาตเนื้อหา 18+ บน iPhone และ iPad\"",
+    "matureContentAppLockedBody": "เนื้อหา 18+ ปิดอยู่บน iPhone และ iPad หากต้องการดูคอมมูนิตี้และช่องที่ระบุว่าเป็น 18+ ที่นี่ ให้เปิด RacingTalk บนเว็บหรือบนเดสก์ท็อป ไปที่ \"ความเป็นส่วนตัว\" ในการตั้งค่า แล้วเปิด \"อนุญาตเนื้อหา 18+ บน iPhone และ iPad\"",
     "@matureContentAppLockedBody": {
         "description": "Body of the gate shown in place of an 18+ community or channel in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's Privacy tab and switch."
     },
@@ -19102,15 +19102,15 @@
     "@matureMessageHiddenPreview": {
         "description": "Shown instead of a message preview in the inbox, mentions, saved messages and the DM list when 18+ content is not available to the account or device."
     },
-    "ageRangeUnderMinimumTitle": "Fluxer ไม่พร้อมใช้งานสำหรับบัญชีนี้",
+    "ageRangeUnderMinimumTitle": "RacingTalk ไม่พร้อมใช้งานสำหรับบัญชีนี้",
     "@ageRangeUnderMinimumTitle": {
         "description": "Title of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "ageRangeUnderMinimumBody": "ช่วงอายุที่ Apple Account ของคุณแชร์ไว้ต่ำกว่า 13 ปี Fluxer มีไว้สำหรับผู้ที่มีอายุ 13 ปีขึ้นไปเท่านั้น",
+    "ageRangeUnderMinimumBody": "ช่วงอายุที่ Apple Account ของคุณแชร์ไว้ต่ำกว่า 13 ปี RacingTalk มีไว้สำหรับผู้ที่มีอายุ 13 ปีขึ้นไปเท่านั้น",
     "@ageRangeUnderMinimumBody": {
         "description": "Body of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "sensitiveContentAppLockedHint": "หากต้องการเลือก \"แสดง\" ที่นี่ ให้เปิด Fluxer บนเว็บหรือบนเดสก์ท็อป ไปที่ \"ความเป็นส่วนตัว\" ในการตั้งค่า แล้วเปิด \"อนุญาตเนื้อหา 18+ บน iPhone และ iPad\"",
+    "sensitiveContentAppLockedHint": "หากต้องการเลือก \"แสดง\" ที่นี่ ให้เปิด RacingTalk บนเว็บหรือบนเดสก์ท็อป ไปที่ \"ความเป็นส่วนตัว\" ในการตั้งค่า แล้วเปิด \"อนุญาตเนื้อหา 18+ บน iPhone และ iPad\"",
     "@sensitiveContentAppLockedHint": {
         "description": "Hint under the sensitive content settings in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's labels."
     },
@@ -19324,9 +19324,9 @@
     "@storePlutoniumRestoreFailed": {
         "description": "Toast when \"Restore purchases\" on the iOS Plutonium page failed."
     },
-    "storePlutoniumOwnedByOtherAccount": "Apple Account บนอุปกรณ์นี้ชำระค่า Plutonium ให้กับบัญชี Fluxer อื่นอยู่แล้ว",
+    "storePlutoniumOwnedByOtherAccount": "Apple Account บนอุปกรณ์นี้ชำระค่า Plutonium ให้กับบัญชี RacingTalk อื่นอยู่แล้ว",
     "@storePlutoniumOwnedByOtherAccount": {
-        "description": "Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another Fluxer account."
+        "description": "Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another RacingTalk account."
     },
     "storePlutoniumClaimFailedTitle": "ไม่ได้เพิ่ม Plutonium",
     "@storePlutoniumClaimFailedTitle": {
@@ -19348,11 +19348,11 @@
     "@storePlutoniumRetry": {
         "description": "Button on the Plutonium page that loads the plans again after a failure."
     },
-    "observabilityReportingConsentSubtitle": "Fluxer ปิดตัวลงโดยไม่คาดคิด การส่งรายงานข้อขัดข้องช่วยให้เราค้นหาและแก้ไขปัญหาได้เร็วขึ้น",
+    "observabilityReportingConsentSubtitle": "RacingTalk ปิดตัวลงโดยไม่คาดคิด การส่งรายงานข้อขัดข้องช่วยให้เราค้นหาและแก้ไขปัญหาได้เร็วขึ้น",
     "@observabilityReportingConsentSubtitle": {
-        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Fluxer as is."
+        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name RacingTalk as is."
     },
-    "observabilityReportingConsentBody": "รายงานประกอบด้วยบันทึกข้อขัดข้อง ข้อผิดพลาด ข้อมูลประสิทธิภาพ ระยะเวลาของคำขอเครือข่าย และหน้าจอกับการแตะที่นำไปสู่ปัญหา ซึ่งเชื่อมโยงกับรหัสสุ่มของการติดตั้งนี้ รายงานจะไม่มีเนื้อหาข้อความเลย และจะส่งไปยังระบบติดตามข้อผิดพลาดของ Fluxer เองเท่านั้น คุณปิดตัวเลือกนี้ได้ทุกเมื่อ",
+    "observabilityReportingConsentBody": "รายงานประกอบด้วยบันทึกข้อขัดข้อง ข้อผิดพลาด ข้อมูลประสิทธิภาพ ระยะเวลาของคำขอเครือข่าย และหน้าจอกับการแตะที่นำไปสู่ปัญหา ซึ่งเชื่อมโยงกับรหัสสุ่มของการติดตั้งนี้ รายงานจะไม่มีเนื้อหาข้อความเลย และจะส่งไปยังระบบติดตามข้อผิดพลาดของ RacingTalk เองเท่านั้น คุณปิดตัวเลือกนี้ได้ทุกเมื่อ",
     "@observabilityReportingConsentBody": {
         "description": "Body copy on the post-crash crash reporting opt-in sheet explaining what is collected."
     },
@@ -19403,7 +19403,7 @@
     "@userSettingsNavHelp": {
         "description": "User settings navigation item that opens the help center on the official instance."
     },
-    "instanceInsecureConnection": "{domain} ไม่ได้ใช้การเชื่อมต่อที่ปลอดภัย (https) Fluxer จะเชื่อมต่อผ่าน http เฉพาะกับอินสแตนซ์ในเครือข่ายภายในของคุณเท่านั้น",
+    "instanceInsecureConnection": "{domain} ไม่ได้ใช้การเชื่อมต่อที่ปลอดภัย (https) RacingTalk จะเชื่อมต่อผ่าน http เฉพาะกับอินสแตนซ์ในเครือข่ายภายในของคุณเท่านั้น",
     "@instanceInsecureConnection": {
         "description": "Error when adding an instance whose address uses http on the public internet. domain is the instance address.",
         "placeholders": {
@@ -19712,7 +19712,7 @@
     },
     "notificationChannelDescription": "ข้อความและการแจ้งเตือน",
     "@notificationChannelDescription": {
-        "description": "Description shown for Fluxer notification channels in Android settings."
+        "description": "Description shown for RacingTalk notification channels in Android settings."
     },
     "notificationNewMessageFallback": "ข้อความใหม่",
     "@notificationNewMessageFallback": {

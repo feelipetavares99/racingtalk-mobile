@@ -86,7 +86,7 @@
     "@gatewayConnectedToast": {
         "description": "Banner shown when the gateway connection is restored."
     },
-    "gatewayOfflineToast": "Вы не ў сетцы. Fluxer падключыцца зноў, калі з’явіцца сетка.",
+    "gatewayOfflineToast": "Вы не ў сетцы. RacingTalk падключыцца зноў, калі з’явіцца сетка.",
     "@gatewayOfflineToast": {
         "description": "Banner shown instead of the reconnecting message when the device has no network connection. The app keeps showing cached content and reconnects on its own."
     },
@@ -4212,7 +4212,7 @@
     },
     "userProfilePremiumSubscriberSinceTooltip": "Падпісчык {premiumProductFullName} з {date}",
     "@userProfilePremiumSubscriberSinceTooltip": {
-        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Fluxer Plutonium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
+        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example RacingTalk Plutonium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
         "placeholders": {
             "premiumProductFullName": {
                 "type": "String"
@@ -5310,7 +5310,7 @@
     },
     "systemDmComposerBarrier": "Сістэмныя аб’явы ад каманды {productName}. Адказваць тут нельга.",
     "@systemDmComposerBarrier": {
-        "description": "Read-only system DM barrier message. productName is the Fluxer product name.",
+        "description": "Read-only system DM barrier message. productName is the RacingTalk product name.",
         "placeholders": {
             "productName": {
                 "type": "String"
@@ -5726,7 +5726,7 @@
     "@matureChannelUnavailableBody": {
         "description": "Body when a minor cannot access a mature channel."
     },
-    "matureContentAppLockedBody": "Змесціва 18+ на iPhone і iPad выключана. Каб праглядаць тут суполкі і каналы з адзнакай 18+, адкрыйце Fluxer у вэб-версіі або на камп’ютары, перайдзіце ў раздзел «Прыватнасць» у наладах і ўключыце «Дазволіць змесціва 18+ на iPhone і iPad».",
+    "matureContentAppLockedBody": "Змесціва 18+ на iPhone і iPad выключана. Каб праглядаць тут суполкі і каналы з адзнакай 18+, адкрыйце RacingTalk у вэб-версіі або на камп’ютары, перайдзіце ў раздзел «Прыватнасць» у наладах і ўключыце «Дазволіць змесціва 18+ на iPhone і iPad».",
     "@matureContentAppLockedBody": {
         "description": "Body of the gate shown in place of an 18+ community or channel in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's Privacy tab and switch."
     },
@@ -5734,29 +5734,29 @@
     "@matureMessageHiddenPreview": {
         "description": "Shown instead of a message preview in the inbox, mentions, saved messages and the DM list when 18+ content is not available to the account or device."
     },
-    "ageRangeUnderMinimumTitle": "Fluxer недаступны для гэтага ўліковага запісу",
+    "ageRangeUnderMinimumTitle": "RacingTalk недаступны для гэтага ўліковага запісу",
     "@ageRangeUnderMinimumTitle": {
         "description": "Title of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "ageRangeUnderMinimumBody": "Паводле ўзроставага дыяпазону, які перадае ваш Apple Account, вам менш за 13 гадоў. Fluxer прызначаны толькі для людзей ад 13 гадоў.",
+    "ageRangeUnderMinimumBody": "Паводле ўзроставага дыяпазону, які перадае ваш Apple Account, вам менш за 13 гадоў. RacingTalk прызначаны толькі для людзей ад 13 гадоў.",
     "@ageRangeUnderMinimumBody": {
         "description": "Body of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "ageRangeUnderMinimumBodyGoogle": "Паводле ўзроставага дыяпазону, які перадае ваш Google Account, вам менш за 13 гадоў. Fluxer прызначаны толькі для людзей ад 13 гадоў.",
+    "ageRangeUnderMinimumBodyGoogle": "Паводле ўзроставага дыяпазону, які перадае ваш Google Account, вам менш за 13 гадоў. RacingTalk прызначаны толькі для людзей ад 13 гадоў.",
     "@ageRangeUnderMinimumBodyGoogle": {
         "description": "Body of the full-screen page shown on Android when the age range shared through Google Play is under 13."
     },
-    "ageRangeUnlockUnderAdult": "Змесціва для дарослых застаецца выключаным, бо паводле ўзроставага дыяпазону ў вашым Apple Account вам менш за 18 гадоў. Дыяпазон застаецца на гэтай прыладзе і не адпраўляецца ў Fluxer.",
+    "ageRangeUnlockUnderAdult": "Змесціва для дарослых застаецца выключаным, бо паводле ўзроставага дыяпазону ў вашым Apple Account вам менш за 18 гадоў. Дыяпазон застаецца на гэтай прыладзе і не адпраўляецца ў RacingTalk.",
     "@ageRangeUnlockUnderAdult": {
         "description": "Shown in the sensitive content settings on iPhone and iPad when the age range from the Apple Account is under 18. The app keeps it on the device and never sends it."
     },
-    "ageRangeUnlockUnderAdultGoogle": "Змесціва для дарослых застаецца выключаным, бо паводле ўзроставага дыяпазону ў вашым Google Account вам менш за 18 гадоў. Дыяпазон застаецца на гэтай прыладзе і не адпраўляецца ў Fluxer.",
+    "ageRangeUnlockUnderAdultGoogle": "Змесціва для дарослых застаецца выключаным, бо паводле ўзроставага дыяпазону ў вашым Google Account вам менш за 18 гадоў. Дыяпазон застаецца на гэтай прыладзе і не адпраўляецца ў RacingTalk.",
     "@ageRangeUnlockUnderAdultGoogle": {
         "description": "Shown in the sensitive content settings on Android when the age range from the Google Account is under 18. The app keeps it on the device and never sends it."
     },
-    "ageRangeUnlockDateOfBirthRequired": "Каб Fluxer мог выкарыстаць ваш узроставы дыяпазон, ва ўліковым запісе павінна быць указана дата нараджэння.",
+    "ageRangeUnlockDateOfBirthRequired": "Каб RacingTalk мог выкарыстаць ваш узроставы дыяпазон, ва ўліковым запісе павінна быць указана дата нараджэння.",
     "@ageRangeUnlockDateOfBirthRequired": {
-        "description": "Shown under the \"Unlock mature content\" button when the account has no date of birth, which Fluxer needs before it accepts an age range."
+        "description": "Shown under the \"Unlock mature content\" button when the account has no date of birth, which RacingTalk needs before it accepts an age range."
     },
     "matureContentProceedButton": "Працягнуць",
     "@matureContentProceedButton": {
@@ -5802,7 +5802,7 @@
     "@sensitiveContentSaveButton": {
         "description": "Save button for sensitive content settings."
     },
-    "sensitiveContentAppLockedHint": "Каб выбраць тут «Паказаць», адкрыйце Fluxer у вэб-версіі або на камп’ютары, перайдзіце ў раздзел «Прыватнасць» у наладах і ўключыце «Дазволіць змесціва 18+ на iPhone і iPad».",
+    "sensitiveContentAppLockedHint": "Каб выбраць тут «Паказаць», адкрыйце RacingTalk у вэб-версіі або на камп’ютары, перайдзіце ў раздзел «Прыватнасць» у наладах і ўключыце «Дазволіць змесціва 18+ на iPhone і iPad».",
     "@sensitiveContentAppLockedHint": {
         "description": "Hint under the sensitive content settings in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's labels."
     },
@@ -6474,7 +6474,7 @@
     },
     "lookAndFeelCollapseDMsLabel": "Згарнуць асабістыя чаты ў папку",
     "@lookAndFeelCollapseDMsLabel": {
-        "description": "Toggle label — collapse unread DMs into the Fluxer button folder."
+        "description": "Toggle label — collapse unread DMs into the RacingTalk button folder."
     },
     "lookAndFeelOpenCommunitiesToLastChannelLabel": "Адкрываць суполкі на апошнім канале",
     "@lookAndFeelOpenCommunitiesToLastChannelLabel": {
@@ -7263,7 +7263,7 @@
     },
     "accessibilityReducedMotionOverrideLabel": "Памяншаць рух",
     "@accessibilityReducedMotionOverrideLabel": {
-        "description": "Toggle label for reducing motion in Fluxer."
+        "description": "Toggle label for reducing motion in RacingTalk."
     },
     "accessibilityReducedMotionOverrideSyncedDescription": "Адключыць анімацыі і пераходы. Зараз гэтым кіруе сістэмная налада.",
     "@accessibilityReducedMotionOverrideSyncedDescription": {
@@ -9244,7 +9244,7 @@
     },
     "notificationChannelDescription": "Паведамленні і апавяшчэнні",
     "@notificationChannelDescription": {
-        "description": "Description shown for Fluxer notification channels in Android settings."
+        "description": "Description shown for RacingTalk notification channels in Android settings."
     },
     "notificationNewMessageFallback": "Новае паведамленне",
     "@notificationNewMessageFallback": {
@@ -9622,7 +9622,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "RacingTalk"
             }
         }
     },
@@ -10376,7 +10376,7 @@
     },
     "addGuildImportTemplateInvalid": "Даныя шаблона суполкі няправільныя або пашкоджаныя.",
     "@addGuildImportTemplateInvalid": {
-        "description": "API error when Fluxer rejects the imported community template payload."
+        "description": "API error when RacingTalk rejects the imported community template payload."
     },
     "chatMessageRemoveAllReactionsConfirmTitle": "Прыбраць усе рэакцыі",
     "@chatMessageRemoveAllReactionsConfirmTitle": {
@@ -12337,9 +12337,9 @@
     "@userSettingsNavSecurityLogin": {
         "description": "User settings navigation item for security and login settings."
     },
-    "userSettingsNavFluxerPlutonium": "Fluxer Plutonium",
+    "userSettingsNavFluxerPlutonium": "RacingTalk Plutonium",
     "@userSettingsNavFluxerPlutonium": {
-        "description": "User settings navigation item for Fluxer Plutonium subscription settings."
+        "description": "User settings navigation item for RacingTalk Plutonium subscription settings."
     },
     "userSettingsNavGiftsAndCodes": "Падарункі",
     "@userSettingsNavGiftsAndCodes": {
@@ -12473,7 +12473,7 @@
         }
     },
     "premiumCompletePaymentTitle": "Завяршыць аплату",
-    "premiumCompletePaymentBody": "Цяпер вы пяройдзеце ў Stripe, каб завяршыць аплату. Пасля аплаты вярніцеся ў Fluxer.",
+    "premiumCompletePaymentBody": "Цяпер вы пяройдзеце ў Stripe, каб завяршыць аплату. Пасля аплаты вярніцеся ў RacingTalk.",
     "premiumChoosePaymentMethodTitle": "Выберыце спосаб аплаты",
     "premiumPixPaymentPromptDescription": "Плаціце праз Pix automático, каб дазволіць рэгулярныя спісанні проста з вашага бразільскага банка. Або выберыце «Аплата карткай», каб увесці даныя крэдытнай карткі на наступным экране Stripe.",
     "premiumUsePix": "Выкарыстаць Pix",
@@ -12485,7 +12485,7 @@
     "premiumAlreadyVisionaryTitle": "Вы ўжо Visionary",
     "premiumAlreadyVisionaryBody": "Visionary ужо дае бестэрміновы доступ, таму рэгулярная падпіска не патрэбна. Купляць падарункі для іншых па-ранейшаму можна.",
     "premiumExistingSubscriptionTitle": "Падпіска ўжо ёсць",
-    "premiumExistingSubscriptionBody": "Мы знайшлі ў гэтага ўліковага запісу наяўную падпіску Fluxer Plutonium. Кіруйце ёю ў абароненым плацежным партале, каб абнавіць плацежныя даныя або праверыць стан працягнення. Калі вы толькі што аплацілі, пачакайце хвіліну і зноў адкрыйце гэту старонку.",
+    "premiumExistingSubscriptionBody": "Мы знайшлі ў гэтага ўліковага запісу наяўную падпіску RacingTalk Plutonium. Кіруйце ёю ў абароненым плацежным партале, каб абнавіць плацежныя даныя або праверыць стан працягнення. Калі вы толькі што аплацілі, пачакайце хвіліну і зноў адкрыйце гэту старонку.",
     "premiumPurchasesDisabledTitle": "Пакупкі недаступныя",
     "premiumPurchasesDisabledBody": "Пакупкі для гэтага ўліковага запісу адключаны. Калі гэта падобна на памылку, напішыце на {supportEmail}.",
     "@premiumPurchasesDisabledBody": {
@@ -12500,8 +12500,8 @@
     "@premiumPurchasesDisabledBodySelfHosted": {
         "description": "Shown on a self-hosted instance when purchases are disabled for the account. Names no email address."
     },
-    "premiumClaimAccountToPurchase": "Каб купіць Fluxer Plutonium, замацуйце за сабой уліковы запіс.",
-    "premiumVerifyEmailToPurchase": "Каб купіць Fluxer Plutonium, пацвердзіце адрас электроннай пошты.",
+    "premiumClaimAccountToPurchase": "Каб купіць RacingTalk Plutonium, замацуйце за сабой уліковы запіс.",
+    "premiumVerifyEmailToPurchase": "Каб купіць RacingTalk Plutonium, пацвердзіце адрас электроннай пошты.",
     "premiumPerkCommunities": "Суполкі",
     "premiumPerkMessageCharacterLimit": "Ліміт сімвалаў у паведамленні",
     "premiumPerkBookmarkedMessages": "Закладкі на паведамленні",
@@ -12563,10 +12563,10 @@
     "@storePlutoniumRestoreFailed": {
         "description": "Toast when \"Restore purchases\" on the iOS Plutonium page failed."
     },
-    "storePlutoniumAlreadySubscribed": "У вас ужо ёсць падпіска Fluxer Plutonium.",
-    "storePlutoniumOwnedByOtherAccount": "Apple Account на гэтай прыладзе ўжо аплачвае Plutonium для іншага ўліковага запісу Fluxer.",
+    "storePlutoniumAlreadySubscribed": "У вас ужо ёсць падпіска RacingTalk Plutonium.",
+    "storePlutoniumOwnedByOtherAccount": "Apple Account на гэтай прыладзе ўжо аплачвае Plutonium для іншага ўліковага запісу RacingTalk.",
     "@storePlutoniumOwnedByOtherAccount": {
-        "description": "Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another Fluxer account."
+        "description": "Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another RacingTalk account."
     },
     "storePlutoniumClaimFailedTitle": "Plutonium не дададзены",
     "@storePlutoniumClaimFailedTitle": {
@@ -12808,7 +12808,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "RacingTalk"
             }
         }
     },
@@ -12830,7 +12830,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "RacingTalk"
             }
         }
     },
@@ -13144,27 +13144,27 @@
     "@notificationsPushDeliveryGatewayLabel": {
         "description": "Label for the UnifiedPush gateway host on notification settings."
     },
-    "notificationsPushDeliveryRelayLabel": "Рэтранслятар Fluxer Push",
+    "notificationsPushDeliveryRelayLabel": "Рэтранслятар RacingTalk Push",
     "@notificationsPushDeliveryRelayLabel": {
-        "description": "Label for Fluxer Push relay status on notification settings."
+        "description": "Label for RacingTalk Push relay status on notification settings."
     },
     "notificationsPushDeliveryRelayInUse": "Выкарыстоўваецца",
     "@notificationsPushDeliveryRelayInUse": {
-        "description": "Fluxer relay is active for this device."
+        "description": "RacingTalk relay is active for this device."
     },
     "notificationsPushDeliveryRelayOff": "Выключана",
     "@notificationsPushDeliveryRelayOff": {
-        "description": "Fluxer relay is required but not enabled for this device."
+        "description": "RacingTalk relay is required but not enabled for this device."
     },
     "notificationsPushDeliveryRelayNotUsed": "Не выкарыстоўваецца",
     "@notificationsPushDeliveryRelayNotUsed": {
-        "description": "This push provider does not use the Fluxer relay."
+        "description": "This push provider does not use the RacingTalk relay."
     },
     "notificationsPushRelaySectionTitle": "Рэтранслятар push-апавяшчэнняў",
     "@notificationsPushRelaySectionTitle": {
-        "description": "Notification settings section title for the Fluxer push relay."
+        "description": "Notification settings section title for the RacingTalk push relay."
     },
-    "notificationsPushRelaySectionDescription": "{pushProvider} дастаўляе push-апавяшчэнні толькі праз уласны сэрвіс, таму апавяшчэнні для гэтай прылады праходзяць праз рэтранслятар Fluxer.",
+    "notificationsPushRelaySectionDescription": "{pushProvider} дастаўляе push-апавяшчэнні толькі праз уласны сэрвіс, таму апавяшчэнні для гэтай прылады праходзяць праз рэтранслятар RacingTalk.",
     "@notificationsPushRelaySectionDescription": {
         "description": "Notification settings section description explaining why the push relay exists.",
         "placeholders": {
@@ -13173,9 +13173,9 @@
             }
         }
     },
-    "notificationsPushRelayConsentLabel": "Выкарыстоўваць push-рэтранслятар Fluxer",
+    "notificationsPushRelayConsentLabel": "Выкарыстоўваць push-рэтранслятар RacingTalk",
     "@notificationsPushRelayConsentLabel": {
-        "description": "Toggle label for agreeing to the Fluxer push relay on this device."
+        "description": "Toggle label for agreeing to the RacingTalk push relay on this device."
     },
     "notificationsPushRelayConsentDescription": "Калі выключыць, рэгістрацыя push для гэтай прылады будзе выдалена і прылада перастане атрымліваць push-апавяшчэнні.",
     "@notificationsPushRelayConsentDescription": {
@@ -13183,9 +13183,9 @@
     },
     "pushRelayConsentTitle": "Рэтранслятар push-апавяшчэнняў",
     "@pushRelayConsentTitle": {
-        "description": "Title of the one-time Fluxer push relay consent sheet."
+        "description": "Title of the one-time RacingTalk push relay consent sheet."
     },
-    "pushRelayConsentDescription": "{pushProvider} дастаўляе push-апавяшчэнні толькі праз уласны сэрвіс, таму апавяшчэнні для гэтай прылады праходзяць праз рэтранслятар Fluxer.",
+    "pushRelayConsentDescription": "{pushProvider} дастаўляе push-апавяшчэнні толькі праз уласны сэрвіс, таму апавяшчэнні для гэтай прылады праходзяць праз рэтранслятар RacingTalk.",
     "@pushRelayConsentDescription": {
         "description": "Subtitle of the push relay consent sheet explaining why the relay exists.",
         "placeholders": {
@@ -13333,7 +13333,7 @@
     "@appIconAndroidChangeTitle": {
         "description": "Title for the confirmation sheet before changing the app icon on Android."
     },
-    "appIconAndroidChangeDescription": "Fluxer перазапусціцца, каб прымяніць новы значок на галоўным экране.",
+    "appIconAndroidChangeDescription": "RacingTalk перазапусціцца, каб прымяніць новы значок на галоўным экране.",
     "@appIconAndroidChangeDescription": {
         "description": "Body for the confirmation sheet before changing the app icon on Android."
     },
@@ -13389,27 +13389,27 @@
     "@advancedPerformanceReportingTitle": {
         "description": "Advanced settings section title for crash and performance reporting."
     },
-    "advancedCrashReportingSectionDescription": "Дапамажыце Fluxer выпраўляць памылкі ў гэтай праграме: дзяліцеся данымі пра збоі і прадукцыйнасць. Прадвызначана гэта выключана.",
+    "advancedCrashReportingSectionDescription": "Дапамажыце RacingTalk выпраўляць памылкі ў гэтай праграме: дзяліцеся данымі пра збоі і прадукцыйнасць. Прадвызначана гэта выключана.",
     "@advancedCrashReportingSectionDescription": {
-        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Fluxer as is. Fluxer is the company that runs the error tracker."
+        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name RacingTalk as is. RacingTalk is the company that runs the error tracker."
     },
     "advancedPerformanceReportingLabel": "Адпраўляць справаздачы пра збоі і прадукцыйнасць",
     "@advancedPerformanceReportingLabel": {
         "description": "Toggle label for opting into crash and performance reporting."
     },
-    "advancedCrashReportingDescription": "Справаздачы трапляюць у сістэму адсочвання памылак Fluxer, нават калі вы ўвайшлі на іншым экзэмпляры. Яны звязаны з выпадковым ID гэтага ўсталявання і не ўтрымліваюць ID вашага ўліковага запісу, назваў экзэмпляраў або змесціва паведамленняў.",
+    "advancedCrashReportingDescription": "Справаздачы трапляюць у сістэму адсочвання памылак RacingTalk, нават калі вы ўвайшлі на іншым экзэмпляры. Яны звязаны з выпадковым ID гэтага ўсталявання і не ўтрымліваюць ID вашага ўліковага запісу, назваў экзэмпляраў або змесціва паведамленняў.",
     "@advancedCrashReportingDescription": {
-        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Fluxer, the company, never to the instance the user is signed in to. They are tied to a random per-install ID and leave out the account ID, instance names and message content. Keep the name Fluxer as is."
+        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by RacingTalk, the company, never to the instance the user is signed in to. They are tied to a random per-install ID and leave out the account ID, instance names and message content. Keep the name RacingTalk as is."
     },
     "observabilityReportingConsentTitle": "Дапамажыце выправіць збоі",
     "@observabilityReportingConsentTitle": {
         "description": "Title of the post-crash opt-in sheet for crash and error reporting."
     },
-    "observabilityReportingConsentSubtitle": "Fluxer нечакана закрыўся. Справаздача пра збой дапаможа нам хутчэй знайсці і выправіць праблему.",
+    "observabilityReportingConsentSubtitle": "RacingTalk нечакана закрыўся. Справаздача пра збой дапаможа нам хутчэй знайсці і выправіць праблему.",
     "@observabilityReportingConsentSubtitle": {
-        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Fluxer as is."
+        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name RacingTalk as is."
     },
-    "observabilityReportingConsentBody": "Справаздачы ўтрымліваюць журналы збояў, памылкі, даныя пра прадукцыйнасць, час выканання сеткавых запытаў, а таксама экраны і націсканні, якія папярэднічалі праблеме, і звязаны з выпадковым ID гэтага ўсталявання. Яны ніколі не ўтрымліваюць змесціва паведамленняў і трапляюць толькі ва ўласную сістэму адсочвання памылак Fluxer. Выключыць гэта можна ў любы час.",
+    "observabilityReportingConsentBody": "Справаздачы ўтрымліваюць журналы збояў, памылкі, даныя пра прадукцыйнасць, час выканання сеткавых запытаў, а таксама экраны і націсканні, якія папярэднічалі праблеме, і звязаны з выпадковым ID гэтага ўсталявання. Яны ніколі не ўтрымліваюць змесціва паведамленняў і трапляюць толькі ва ўласную сістэму адсочвання памылак RacingTalk. Выключыць гэта можна ў любы час.",
     "@observabilityReportingConsentBody": {
         "description": "Body copy on the post-crash crash reporting opt-in sheet explaining what is collected."
     },
@@ -13628,9 +13628,9 @@
     "@userSettingsNavAppLogs": {
         "description": "User settings navigation item for in-app logs."
     },
-    "userSettingsNavFluxerAppPrivacyPolicy": "Палітыка прыватнасці праграмы Fluxer",
+    "userSettingsNavFluxerAppPrivacyPolicy": "Палітыка прыватнасці праграмы RacingTalk",
     "@userSettingsNavFluxerAppPrivacyPolicy": {
-        "description": "User settings navigation item shown on self-hosted instances. It opens the privacy policy of Fluxer, the company that makes the app, which still receives push relay traffic and opt-in crash reports. Keep the name Fluxer as is."
+        "description": "User settings navigation item shown on self-hosted instances. It opens the privacy policy of RacingTalk, the company that makes the app, which still receives push relay traffic and opt-in crash reports. Keep the name RacingTalk as is."
     },
     "userSettingsTitle": "Налады",
     "@userSettingsTitle": {
@@ -13660,13 +13660,13 @@
     "@userSettingsNavWhatsNew": {
         "description": "User settings navigation item for release notes."
     },
-    "userSettingsJoinFluxerLabs": "Далучыцца да Fluxer Labs",
+    "userSettingsJoinFluxerLabs": "Далучыцца да RacingTalk Labs",
     "@userSettingsJoinFluxerLabs": {
-        "description": "User settings What's New action to join the Fluxer Labs community."
+        "description": "User settings What's New action to join the RacingTalk Labs community."
     },
     "userSettingsGiveFeedback": "Пакінуць водгук",
     "@userSettingsGiveFeedback": {
-        "description": "User settings navigation action to open the Fluxer feedback site."
+        "description": "User settings navigation action to open the RacingTalk feedback site."
     },
     "userSettingsNavAppLicenses": "Ліцэнзіі праграмы",
     "@userSettingsNavAppLicenses": {
@@ -13947,17 +13947,17 @@
     "@instanceUrlHelper": {
         "description": "Helper text explaining official vs self-hosted instance URLs."
     },
-    "resetToDefaultInstance": "Вярнуць Fluxer",
+    "resetToDefaultInstance": "Вярнуць RacingTalk",
     "@resetToDefaultInstance": {
-        "description": "Tooltip for the button that resets the instance URL to the official Fluxer instance."
+        "description": "Tooltip for the button that resets the instance URL to the official RacingTalk instance."
     },
     "instanceConnect": "Падключыць",
     "@instanceConnect": {
-        "description": "Button label to connect to a custom Fluxer instance."
+        "description": "Button label to connect to a custom RacingTalk instance."
     },
     "instanceConnecting": "Падключэнне…",
     "@instanceConnecting": {
-        "description": "Status text while discovering a custom Fluxer instance."
+        "description": "Status text while discovering a custom RacingTalk instance."
     },
     "instanceConnectFailed": "Не ўдалося падключыцца да экзэмпляра",
     "@instanceConnectFailed": {
@@ -13976,7 +13976,7 @@
     "@instanceInvalidDiscoveryResponse": {
         "description": "Error when the instance discovery document cannot be parsed."
     },
-    "instanceOutdatedForClient": "Гэты экзэмпляр састарэў для гэтай праграмы. Папрасіце адміністратара {domain} абнавіць Fluxer.",
+    "instanceOutdatedForClient": "Гэты экзэмпляр састарэў для гэтай праграмы. Папрасіце адміністратара {domain} абнавіць RacingTalk.",
     "@instanceOutdatedForClient": {
         "description": "Error when the instance api_code_version is below what this client requires.",
         "placeholders": {
@@ -13985,7 +13985,7 @@
             }
         }
     },
-    "instanceRequiresNewerClient": "На {domain} працуе навейшая версія Fluxer, чым гэта праграма. Абнавіце праграму і паспрабуйце яшчэ раз.",
+    "instanceRequiresNewerClient": "На {domain} працуе навейшая версія RacingTalk, чым гэта праграма. Абнавіце праграму і паспрабуйце яшчэ раз.",
     "@instanceRequiresNewerClient": {
         "description": "Error when the instance speaks a protocol generation this client does not support.",
         "placeholders": {
@@ -13994,7 +13994,7 @@
             }
         }
     },
-    "instanceInsecureConnection": "{domain} не выкарыстоўвае абароненае злучэнне (https). Па http Fluxer падключаецца толькі да экзэмпляраў у вашай лакальнай сетцы.",
+    "instanceInsecureConnection": "{domain} не выкарыстоўвае абароненае злучэнне (https). Па http RacingTalk падключаецца толькі да экзэмпляраў у вашай лакальнай сетцы.",
     "@instanceInsecureConnection": {
         "description": "Error when adding an instance whose address uses http on the public internet. domain is the instance address.",
         "placeholders": {
@@ -14043,7 +14043,7 @@
     },
     "changeInstance": "Змяніць",
     "@changeInstance": {
-        "description": "Link to change the connected Fluxer instance."
+        "description": "Link to change the connected RacingTalk instance."
     },
     "instanceConnectionRequired": "Каб увайсці, падключыцеся да экзэмпляра",
     "@instanceConnectionRequired": {
@@ -18432,7 +18432,7 @@
     "@homeQuickActionDms": {
         "description": "Home screen quick action that opens Direct Messages."
     },
-    "assistantNeedsLogin": "Спачатку адкрыйце Fluxer і ўвайдзіце.",
+    "assistantNeedsLogin": "Спачатку адкрыйце RacingTalk і ўвайдзіце.",
     "@assistantNeedsLogin": {
         "description": "Siri/Shortcuts result when the user is logged out."
     },
@@ -18440,7 +18440,7 @@
     "@assistantNotInVoice": {
         "description": "Siri/Shortcuts result when mute or leave runs with no live call."
     },
-    "assistantNotFound": "Fluxer не ўдалося гэта знайсці.",
+    "assistantNotFound": "RacingTalk не ўдалося гэта знайсці.",
     "@assistantNotFound": {
         "description": "Siri/Shortcuts result when a friend, channel, or community cannot be resolved."
     },
@@ -18448,7 +18448,7 @@
     "@assistantDmsDisabled": {
         "description": "Siri/Shortcuts result when DM actions are blocked by instance config."
     },
-    "assistantFailed": "Fluxer не ўдалося гэта выканаць.",
+    "assistantFailed": "RacingTalk не ўдалося гэта выканаць.",
     "@assistantFailed": {
         "description": "Siri/Shortcuts fallback when an assistant command fails."
     },
@@ -18465,7 +18465,7 @@
             }
         }
     },
-    "assistantOkOpened": "Fluxer адкрываецца.",
+    "assistantOkOpened": "RacingTalk адкрываецца.",
     "assistantOkMessageSent": "Паведамленне адпраўлена.",
     "assistantOkCustomStatusSet": "Уласны статус абноўлены.",
     "assistantOkCustomStatusCleared": "Уласны статус ачышчаны.",
@@ -19909,7 +19909,7 @@
     "@appLockConfigure": {
         "description": "App lock: appLockConfigure"
     },
-    "appLockSettingDescription": "Fluxer будзе пытацца ваш PIN-код, калі праграма прабудзе ў фоне выбраны вамі час. Блакіроўка дзейнічае для ўсіх уліковых запісаў на гэтай прыладзе.",
+    "appLockSettingDescription": "RacingTalk будзе пытацца ваш PIN-код, калі праграма прабудзе ў фоне выбраны вамі час. Блакіроўка дзейнічае для ўсіх уліковых запісаў на гэтай прыладзе.",
     "@appLockSettingDescription": {
         "description": "App lock: appLockSettingDescription"
     },
@@ -19949,7 +19949,7 @@
     "@appLockTurnOffConfirmTitle": {
         "description": "App lock: appLockTurnOffConfirmTitle"
     },
-    "appLockTurnOffConfirmBody": "Fluxer будзе адкрывацца без PIN-кода.",
+    "appLockTurnOffConfirmBody": "RacingTalk будзе адкрывацца без PIN-кода.",
     "@appLockTurnOffConfirmBody": {
         "description": "App lock: appLockTurnOffConfirmBody"
     },
@@ -19991,7 +19991,7 @@
     "@appLockTooManyAttemptsShort": {
         "description": "App lock: appLockTooManyAttemptsShort"
     },
-    "appLockUnlockTitle": "Разблакіраваць Fluxer",
+    "appLockUnlockTitle": "Разблакіраваць RacingTalk",
     "@appLockUnlockTitle": {
         "description": "App lock: appLockUnlockTitle"
     },
@@ -20029,7 +20029,7 @@
     "@appLockSignOutConfirmBody": {
         "description": "App lock: appLockSignOutConfirmBody"
     },
-    "appLockBiometricReason": "Разблакіраваць Fluxer",
+    "appLockBiometricReason": "Разблакіраваць RacingTalk",
     "@appLockBiometricReason": {
         "description": "App lock: appLockBiometricReason"
     },
@@ -20096,7 +20096,7 @@
     "@appLockChangePinButton": {
         "description": "App lock: appLockChangePinButton"
     },
-    "appLockRowDescription": "Патрабаваць PIN-код для адкрыцця Fluxer",
+    "appLockRowDescription": "Патрабаваць PIN-код для адкрыцця RacingTalk",
     "@appLockRowDescription": {
         "description": "App lock: appLockRowDescription"
     },
@@ -20109,11 +20109,11 @@
             }
         }
     },
-    "appLockRowDescriptionEnabledImmediately": "Уключана. Блакіруецца адразу, як толькі вы выходзіце з Fluxer.",
+    "appLockRowDescriptionEnabledImmediately": "Уключана. Блакіруецца адразу, як толькі вы выходзіце з RacingTalk.",
     "@appLockRowDescriptionEnabledImmediately": {
         "description": "App lock: settings row description while app lock is on with no delay"
     },
-    "appLockRowDescriptionWithBiometric": "Патрабаваць PIN-код або {method} для адкрыцця Fluxer",
+    "appLockRowDescriptionWithBiometric": "Патрабаваць PIN-код або {method} для адкрыцця RacingTalk",
     "@appLockRowDescriptionWithBiometric": {
         "description": "App lock: appLockRowDescriptionWithBiometric",
         "placeholders": {
@@ -20448,7 +20448,7 @@
     },
     "loginHeading": "Увайсці ў {productName}",
     "@loginHeading": {
-        "description": "Heading on the sign-in screen. {productName} is the name of the instance the user is signing in to, for example Fluxer.",
+        "description": "Heading on the sign-in screen. {productName} is the name of the instance the user is signing in to, for example RacingTalk.",
         "placeholders": {
             "productName": {
                 "type": "String"

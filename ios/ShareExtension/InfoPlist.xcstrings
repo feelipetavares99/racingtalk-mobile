@@ -7,13 +7,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "مشاركة إلى Fluxer"
+            "value" : "مشاركة إلى RacingTalk"
           }
         },
         "bg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сподели във Fluxer"
+            "value" : "Сподели във RacingTalk"
           }
         },
         "cs" : {
@@ -25,43 +25,43 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Del til Fluxer"
+            "value" : "Del til RacingTalk"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "An Fluxer senden"
+            "value" : "An RacingTalk senden"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Κοινοποίηση στο Fluxer"
+            "value" : "Κοινοποίηση στο RacingTalk"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Share to Fluxer"
+            "value" : "Share to RacingTalk"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Share to Fluxer"
+            "value" : "Share to RacingTalk"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Compartir en Fluxer"
+            "value" : "Compartir en RacingTalk"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Compartir en Fluxer"
+            "value" : "Compartir en RacingTalk"
           }
         },
         "fi" : {
@@ -73,25 +73,25 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Partager sur Fluxer"
+            "value" : "Partager sur RacingTalk"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "שיתוף ל-Fluxer"
+            "value" : "שיתוף ל-RacingTalk"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer पर शेयर करें"
+            "value" : "RacingTalk पर शेयर करें"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dijeli u Fluxer"
+            "value" : "Dijeli u RacingTalk"
           }
         },
         "hu" : {
@@ -103,109 +103,109 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bagikan ke Fluxer"
+            "value" : "Bagikan ke RacingTalk"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Condividi su Fluxer"
+            "value" : "Condividi su RacingTalk"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxerに共有"
+            "value" : "RacingTalkに共有"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer로 공유"
+            "value" : "RacingTalk로 공유"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bendrinti per Fluxer"
+            "value" : "Bendrinti per RacingTalk"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Del til Fluxer"
+            "value" : "Del til RacingTalk"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Delen via Fluxer"
+            "value" : "Delen via RacingTalk"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Udostępnij w Fluxer"
+            "value" : "Udostępnij w RacingTalk"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Compartilhar no Fluxer"
+            "value" : "Compartilhar no RacingTalk"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trimite în Fluxer"
+            "value" : "Trimite în RacingTalk"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отправить в Fluxer"
+            "value" : "Отправить в RacingTalk"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dela till Fluxer"
+            "value" : "Dela till RacingTalk"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "แชร์ไปยัง Fluxer"
+            "value" : "แชร์ไปยัง RacingTalk"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer'a Paylaş"
+            "value" : "RacingTalk'a Paylaş"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Поділитися у Fluxer"
+            "value" : "Поділитися у RacingTalk"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chia sẻ lên Fluxer"
+            "value" : "Chia sẻ lên RacingTalk"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "分享到 Fluxer"
+            "value" : "分享到 RacingTalk"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "分享到 Fluxer"
+            "value" : "分享到 RacingTalk"
           }
         }
       }

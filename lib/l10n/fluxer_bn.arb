@@ -701,7 +701,7 @@
     },
     "loginHeading": "{productName}-এ সাইন-ইন করুন",
     "@loginHeading": {
-        "description": "Heading on the sign-in screen. {productName} is the name of the instance the user is signing in to, for example Fluxer.",
+        "description": "Heading on the sign-in screen. {productName} is the name of the instance the user is signing in to, for example RacingTalk.",
         "placeholders": {
             "productName": {
                 "type": "String"
@@ -731,7 +731,7 @@
     },
     "userSettingsGiveFeedback": "আপনার মূল্যবান মতামত আমাদেরকে জানান",
     "@userSettingsGiveFeedback": {
-        "description": "User settings navigation action to open the Fluxer feedback site."
+        "description": "User settings navigation action to open the RacingTalk feedback site."
     },
     "registerSubmit": "অ্যাকাউন্ট খুলুন",
     "@registerSubmit": {

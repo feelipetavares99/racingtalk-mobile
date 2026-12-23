@@ -5,6 +5,7 @@ import 'package:fluxer_app/features/gifts/utils/gift_code_utils.dart';
 const int kMaxInviteCodesPerMessage = 10;
 
 const List<String> kOfficialInviteUrlBases = <String>[
+  'https://chat.racingtalk.com.br/invite',
   'https://fluxer.app/invite',
   'https://canary.fluxer.app/invite',
   'https://web.fluxer.app/invite',
@@ -15,6 +16,7 @@ const List<String> kOfficialInviteUrlBases = <String>[
 
 const List<String> _officialMessageInviteUrlBases = <String>[
   'https://fluxer.gg',
+  'https://chat.racingtalk.com.br/invite',
   'https://fluxer.app/invite',
   'https://web.fluxer.app/invite',
   'https://fluxer.com/invite',

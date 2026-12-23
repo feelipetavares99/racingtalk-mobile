@@ -20,6 +20,7 @@ class MessageJumpLink extends ChannelJumpLink {
 }
 
 const Set<String> kOfficialChannelJumpHosts = <String>{
+  'chat.racingtalk.com.br',
   'fluxer.com',
   'canary.fluxer.com',
   'fluxer.app',
