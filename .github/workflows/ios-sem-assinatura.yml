@@ -8,11 +8,20 @@ permissions:
 
 jobs:
   build:
-    runs-on: xcode-27
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: macos-26
+            xcode: "26.6"
+          - runner: xcode-27
+            xcode: "27.1"
+    name: Xcode ${{ matrix.xcode }}
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 90
     env:
       LANG: en_US.UTF-8
-      DEVELOPER_DIR: /Applications/Xcode_27.1.app/Contents/Developer
+      DEVELOPER_DIR: /Applications/Xcode_${{ matrix.xcode }}.app/Contents/Developer
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
