@@ -29,10 +29,11 @@ def edit(path, *subs):
     file.write_bytes(text.encode('utf-8'))
 
 
-def symbol_svg(color):
+def symbol_svg(color, size=512):
+    zoom = size / 512
     lines = ''.join(f'<line x1="{a}" y1="{b}" x2="{c}" y2="{d}"/>' for a, b, c, d in LINES)
-    return ('<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 512 512">'
-            f'<g transform="translate(97.28 142.52) scale(0.79)" stroke="{color}" stroke-width="14" stroke-linecap="round">{lines}</g></svg>\n')
+    return ('<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 %d %d">' % (size, size) +
+            f'<g transform="translate({97.28 * zoom:g} {142.52 * zoom:g}) scale({0.79 * zoom:g})" stroke="{color}" stroke-width="14" stroke-linecap="round">{lines}</g></svg>\n')
 
 
 def symbol_png(path, width, height, background=None, zoom=1.0, color=ORANGE):
@@ -135,7 +136,8 @@ for name in ('AppIcon.icon', 'CanaryAppIcon.icon'):
     icon = ROOT / 'ios/Runner' / name
     for old in (icon / 'Assets').iterdir():
         old.unlink()
-    (icon / 'Assets/Vector.svg').write_text(symbol_svg(ORANGE), 'utf-8')
+    # Icon Composer files use a 1024 pt canvas
+    (icon / 'Assets/Vector.svg').write_text(symbol_svg(ORANGE, 1024), 'utf-8')
     (icon / 'icon.json').write_text(json.dumps({
         'fill': {'solid': 'srgb:0.05490,0.05490,0.06275,1.00000'},
         'groups': [{'layers': [{'image-name': 'Vector.svg', 'name': 'Vector'}],
