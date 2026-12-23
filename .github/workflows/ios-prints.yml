@@ -48,7 +48,7 @@ jobs:
           # A new attempt reuses what Xcode has already built.
           for attempt in 1 2 3; do
             if flutter build ios --simulator --debug --flavor stable \
-              -t integration_test/racingtalk/prints_test.dart \
+              -t integration_test/racingtalk/prints.dart \
               --dart-define-from-file=tool/dart_defines/stable.json \
               --dart-define=PUSH_PROVIDER=apns 2>&1 | tee build.log; then
               exit 0
@@ -71,12 +71,14 @@ jobs:
           app=$(ls -d build/ios/iphonesimulator/*.app | head -1)
           xcrun simctl install "$device" "$app"
           xcrun simctl launch --console-pty "$device" br.com.racingtalk.app > prints/app.log 2>&1 &
-          for i in $(seq -w 1 50); do
+          for i in $(seq -w 1 100); do
             xcrun simctl io "$device" screenshot "prints/$i.png" >/dev/null 2>&1 || true
+            echo "$i $(grep -ao 'PRINT:[^:]*' prints/app.log | tail -1)" >> prints/indice.txt
             if grep -q PRINT_FIM prints/app.log; then break; fi
             sleep 3
           done
-          grep -E 'PRINT|EXCEPTION|failed|passed' prints/app.log | head -40 || true
+          grep -aE 'PRINT|EXCEPTION|failed|passed' prints/app.log | head -40 || true
+          xcrun simctl spawn "$device" log show --last 8m --style compact --predicate 'process == "Runner" AND messageType >= 16' > prints/sistema.log 2>&1 || true
           xcrun simctl terminate "$device" br.com.racingtalk.app || true
           sleep 3
           xcrun simctl io "$device" screenshot prints/tela-inicial.png
