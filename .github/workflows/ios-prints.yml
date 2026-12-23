@@ -14,7 +14,7 @@ jobs:
       matrix:
         runner: [macos-26, macos-26-intel]
     runs-on: ${{ matrix.runner }}
-    timeout-minutes: 150
+    timeout-minutes: 200
     env:
       LANG: en_US.UTF-8
       DEVELOPER_DIR: /Applications/Xcode_26.6.app/Contents/Developer
@@ -42,11 +42,21 @@ jobs:
       - run: flutter pub get
       - run: dart run build_runner build
       - name: Build for the simulator
+        shell: bash
         run: |
-          flutter build ios --simulator --debug --flavor stable \
-            -t integration_test/racingtalk/prints_test.dart \
-            --dart-define-from-file=tool/dart_defines/stable.json \
-            --dart-define=PUSH_PROVIDER=apns
+          # The Dart compiler can crash with a segmentation fault on Intel Macs.
+          # A new attempt reuses what Xcode has already built.
+          for attempt in 1 2 3; do
+            if flutter build ios --simulator --debug --flavor stable \
+              -t integration_test/racingtalk/prints_test.dart \
+              --dart-define-from-file=tool/dart_defines/stable.json \
+              --dart-define=PUSH_PROVIDER=apns 2>&1 | tee build.log; then
+              exit 0
+            fi
+            grep -q 'Segmentation fault' build.log || exit 1
+            echo "::warning::The Dart compiler crashed on attempt $attempt"
+          done
+          exit 1
       - name: Take the screenshots
         run: |
           mkdir -p prints
