@@ -12274,7 +12274,8 @@ class FluxerLocalizationsPt extends FluxerLocalizations {
       'Background delivery restricted. Allow RacingTalk to run in the background so notifications arrive on time';
 
   @override
-  String get notificationsPushDeliveryRelayLabel => 'Retransmissão RacingTalk Push';
+  String get notificationsPushDeliveryRelayLabel =>
+      'Retransmissão RacingTalk Push';
 
   @override
   String get notificationsPushDeliveryRelayInUse => 'Em uso';
@@ -24229,6 +24230,25 @@ class FluxerLocalizationsPtBr extends FluxerLocalizationsPt {
   String get logInWithPasskey => 'Entrar com uma chave de acesso';
 
   @override
+  String get signInWithBrowser => 'Entrar pelo navegador';
+
+  @override
+  String get signInWithBrowserPasskeyHint =>
+      'Para usar uma chave de acesso nesta instância, entre pelo navegador.';
+
+  @override
+  String get browserSignInFailed =>
+      'Não foi possível entrar pelo navegador. Tente de novo.';
+
+  @override
+  String get signInFinishInBrowser =>
+      'Termine de entrar no navegador. Esta janela fecha quando você concluir.';
+
+  @override
+  String get signInBrowserOpenFailed =>
+      'Não foi possível abrir o navegador. Defina um navegador padrão e tente de novo.';
+
+  @override
   String loginLegalAgreement(String links) {
     String _temp0 = intl.Intl.selectLogic(links, {
       'both':
@@ -24266,6 +24286,19 @@ class FluxerLocalizationsPtBr extends FluxerLocalizationsPt {
 
   @override
   String get register => 'Cadastrar';
+
+  @override
+  String loginHeading(String productName) {
+    return 'Entrar no $productName';
+  }
+
+  @override
+  String loginNewAccountPrompt(String productName) {
+    return 'Novo no $productName? ';
+  }
+
+  @override
+  String get loginCreateAccountLink => 'Criar conta';
 
   @override
   String get orDivider => 'OU';
@@ -24340,6 +24373,10 @@ class FluxerLocalizationsPtBr extends FluxerLocalizationsPt {
   @override
   String get mfaPasskeyUnavailable =>
       'As chaves de acesso desta instância não funcionam neste app, e sua conta não tem outro método de verificação. Faça login pela web.';
+
+  @override
+  String get mfaPasskeyUnavailableOnLinux =>
+      'Este app não usa chaves de acesso no Linux, e sua conta não tem outro método de verificação. Adicione um app autenticador à sua conta em outro dispositivo e entre aqui com o código dele.';
 
   @override
   String get mfaUseSecurityKey =>
@@ -34536,7 +34573,8 @@ class FluxerLocalizationsPtBr extends FluxerLocalizationsPt {
   String get notificationsPushDeliveryGatewayLabel => 'Gateway';
 
   @override
-  String get notificationsPushDeliveryRelayLabel => 'Retransmissão RacingTalk Push';
+  String get notificationsPushDeliveryRelayLabel =>
+      'Retransmissão RacingTalk Push';
 
   @override
   String get notificationsPushDeliveryRelayInUse => 'Em uso';
@@ -40740,6 +40778,90 @@ class FluxerLocalizationsPtBr extends FluxerLocalizationsPt {
   }
 
   @override
+  String get appLockTimeoutImmediately => 'Imediatamente';
+
+  @override
+  String get appLockTimeoutThirtySeconds => '30 segundos';
+
+  @override
+  String get appLockTimeoutOneMinute => '1 minuto';
+
+  @override
+  String get appLockTimeoutFiveMinutes => '5 minutos';
+
+  @override
+  String get appLockTimeoutFifteenMinutes => '15 minutos';
+
+  @override
+  String get appLockTimeoutOneHour => '1 hora';
+
+  @override
+  String get appLockUnlockTitle => 'Desbloquear o RacingTalk';
+
+  @override
+  String appLockUnlockSubtitlePin(int digits) {
+    return 'Digite seu PIN de $digits dígitos';
+  }
+
+  @override
+  String appLockCooldownMessage(String time) {
+    return 'Muitas tentativas. Tente de novo em $time.';
+  }
+
+  @override
+  String get appLockWrongPin => 'PIN incorreto';
+
+  @override
+  String get appLockForgotPin => 'Esqueceu o PIN? Sair';
+
+  @override
+  String get appLockSignOutConfirmTitle =>
+      'Sair e desativar o bloqueio do app?';
+
+  @override
+  String get appLockSignOutConfirmBody =>
+      'Todas as contas neste dispositivo serão desconectadas e o bloqueio do app será desativado.';
+
+  @override
+  String get appLockBiometricReason => 'Desbloquear o RacingTalk';
+
+  @override
+  String get appLockPinFieldLabel => 'PIN';
+
+  @override
+  String get appLockBiometricFailed => 'Não reconhecido. Tente de novo.';
+
+  @override
+  String get appLockBiometricFaceId => 'Face ID';
+
+  @override
+  String get appLockBiometricFaceUnlock => 'desbloqueio facial';
+
+  @override
+  String get appLockBiometricFingerprint => 'impressão digital';
+
+  @override
+  String get appLockBiometricTouchId => 'Touch ID';
+
+  @override
+  String get appLockBiometricGeneric => 'biometria';
+
+  @override
+  String appLockUseBiometric(String method) {
+    return 'Usar $method';
+  }
+
+  @override
+  String appLockUnlockSubtitleWithBiometric(String method) {
+    return 'Use $method ou digite seu PIN';
+  }
+
+  @override
+  String appLockBiometricEither(String first, String second) {
+    return '$first ou $second';
+  }
+
+  @override
   String get voiceDiagnosticsCopy => 'Copy voice diagnostics';
 
   @override
@@ -40751,4 +40873,63 @@ class FluxerLocalizationsPtBr extends FluxerLocalizationsPt {
 
   @override
   String get voiceDiagnosticsInCallHint => 'In a call';
+
+  @override
+  String macPermissionProgress(int current, int total) {
+    return 'Etapa $current de $total';
+  }
+
+  @override
+  String get keybindsNoOtherAccountMentions =>
+      'Nenhuma menção nova nas suas outras contas.';
+
+  @override
+  String get quickSwitcherAccountSessionExpired => 'Sessão expirada';
+
+  @override
+  String get accountSwitcherSlotHint =>
+      'Pressione de 1 a 9 para trocar direto.';
+
+  @override
+  String get accountSwitcherOpenHint => 'Abra a qualquer momento com';
+
+  @override
+  String get accountSwitcherManageHint =>
+      'Escolha uma conta para gerenciar ou arraste as contas para mudar a ordem.';
+
+  @override
+  String get accountSwitcherDone => 'Concluído';
+
+  @override
+  String get accountSwitcherCurrentAccount => 'Conta atual';
+
+  @override
+  String accountSwitcherSlotPosition(int slot) {
+    return 'Pressione $slot';
+  }
+
+  @override
+  String get accountSwitcherMoveLeft => 'Mover para a esquerda';
+
+  @override
+  String get accountSwitcherMoveRight => 'Mover para a direita';
+
+  @override
+  String accountSwitcherMoved(String displayName, int position, int count) {
+    return '$displayName foi para a posição $position de $count';
+  }
+
+  @override
+  String get accountSwitcherSearch => 'Buscar contas';
+
+  @override
+  String accountSwitcherNoMatches(String query) {
+    return 'Nenhuma conta corresponde a \"$query\".';
+  }
+
+  @override
+  String get navA11ySignInPage => 'Página de entrada';
+
+  @override
+  String get uiA11yRecoveryKeyHint => '32 caracteres em 8 grupos de 4';
 }
