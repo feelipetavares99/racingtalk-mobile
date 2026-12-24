@@ -10,11 +10,6 @@ import 'package:fluxer_app/features/ui/ui.dart';
 import 'package:fluxer_app/material_ui.dart';
 import 'package:fluxer_app/shared/icons/phosphor.dart';
 
-/// Whether the zones can be called corners.
-bool zonesAreCorners(LapComparison comparison) =>
-    comparison.zones.length ==
-    (comparison.other.officialCorners ?? comparison.lap.officialCorners);
-
 /// The answer first: where the time went, in words and on the map.
 class LapSummaryTab extends StatelessWidget {
   const LapSummaryTab({
@@ -23,6 +18,7 @@ class LapSummaryTab extends StatelessWidget {
     required this.controller,
     required this.onZoneTap,
     this.notice,
+    this.onRetry,
     super.key,
   });
 
@@ -31,6 +27,7 @@ class LapSummaryTab extends StatelessWidget {
   final LapViewController controller;
   final ValueChanged<int> onZoneTap;
   final String? notice;
+  final VoidCallback? onRetry;
 
   @override
   Widget build(BuildContext context) {
@@ -41,18 +38,22 @@ class LapSummaryTab extends StatelessWidget {
         const <ZoneDifference>[];
     return TeamList(
       children: <Widget>[
-        if (notice != null) TeamCard(child: TeamHint(notice!)),
+        if (notice != null) TeamNotice(notice!, onRetry: onRetry),
         if (comparison != null) ...<Widget>[
           TeamSectionTitle(
             texts.whereTime,
-            hint: losses.isEmpty ? texts.noLosses : texts.whereTimeHint,
+            hint: losses.isNotEmpty
+                ? texts.whereTimeHint
+                : comparison.gapSeconds > kSameTimeSeconds
+                ? texts.spreadLosses
+                : texts.noLosses,
           ),
           for (final ZoneDifference loss in losses)
             _LossCard(
               loss: loss,
               name: texts.zone(
                 loss.zone.number,
-                isCorner: zonesAreCorners(comparison),
+                isCorner: comparison.zonesAreCorners,
               ),
               onTap: () => onZoneTap(loss.zone.number - 1),
             ),

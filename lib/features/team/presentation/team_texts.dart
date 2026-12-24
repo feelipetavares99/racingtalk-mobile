@@ -27,6 +27,12 @@ class TeamTexts {
     'Could not load. Check your connection and try again.',
   );
 
+  String get unavailable => _t('Isto não está disponível', 'Not available');
+  String get unavailableBody => _t(
+    'Pode ter sido apagado, ou você não tem mais acesso.',
+    'It may have been removed, or you no longer have access.',
+  );
+
   String get offTitle =>
       _t('A Equipe está desligada aqui', 'Team is off in this channel');
   String get offBody => _t(
@@ -38,10 +44,10 @@ class TeamTexts {
     'Turn this channel into your Team?',
   );
   String get offerBody => _t(
-    'As voltas de quem participar aparecem aqui sozinhas, para comparar e '
-        'analisar. A conversa do canal continua igual.',
-    'Laps from everyone who joins show up here on their own, ready to compare. '
-        'The channel chat stays the same.',
+    'Cada piloto liga o envio de voltas no RacingTalk do PC. Depois disso, as '
+        'voltas aparecem aqui sozinhas. A conversa do canal continua igual.',
+    'Each driver turns on uploads in RacingTalk on their PC. After that, laps '
+        'show up here on their own. The channel chat stays the same.',
   );
   String get turnOn => _t('Ligar a Equipe', 'Turn on Team');
   String get turnOnFailed => _t(
@@ -56,10 +62,10 @@ class TeamTexts {
   );
   String get noLapsTitle => _t('Nenhuma volta ainda', 'No laps yet');
   String get noLapsBody => _t(
-    'As voltas chegam sozinhas quando alguém da equipe anda no iRacing com o '
-        'RacingTalk aberto no PC.',
-    'Laps arrive on their own when someone drives in iRacing with RacingTalk '
-        'open on the PC.',
+    'Cada piloto liga o envio neste canal, no RacingTalk do PC. Depois é só '
+        'andar no iRacing com ele aberto.',
+    'Each driver turns on uploads for this channel in RacingTalk on their PC. '
+        'Then just drive in iRacing with it open.',
   );
 
   String get trainingNow => _t('Treinando agora', 'Training now');
@@ -131,6 +137,11 @@ class TeamTexts {
     'The other lap has no saved charts. Choose another one to compare.',
   );
 
+  String get rivalFailed => _t(
+    'Não deu para carregar a outra volta.',
+    'Could not load the other lap.',
+  );
+
   String gapHeadline(double seconds) {
     if (seconds.abs() < 0.0005) {
       return _t('Mesmo tempo', 'Same time');
@@ -149,6 +160,10 @@ class TeamTexts {
   String get noLosses => _t(
     'Nenhum trecho perdeu tempo para a outra volta.',
     'No part of the track lost time to the other lap.',
+  );
+  String get spreadLosses => _t(
+    'A diferença está espalhada pela volta toda, sem um trecho principal.',
+    'The difference is spread over the whole lap, with no main spot.',
   );
   String get lostTime => _t('Perdeu tempo', 'Lost time');
   String get gainedTime => _t('Ganhou tempo', 'Gained time');

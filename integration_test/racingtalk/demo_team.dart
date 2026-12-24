@@ -121,10 +121,14 @@ class DemoTeamApi implements TeamApi {
   Future<bool> sendsLaps(String channelId) async => sending;
 
   @override
-  Future<void> turnOn(String channelId) async => enabled = true;
+  Future<void> turnOn(String channelId, {required bool isNew}) async =>
+      enabled = true;
 
   @override
-  Future<List<TeamSession>> sessions(String channelId) async => <TeamSession>[
+  Future<List<TeamSession>> sessions(
+    String channelId, {
+    required DateTime since,
+  }) async => <TeamSession>[
     _session(driverTwo, _ms(slow), 12, 22 * 60, trainingNow: true),
     _session(driverOne, _ms(fast), 31, 64 * 60),
     _session(driverThree, _ms(slow) + 731, 9, 17 * 60),

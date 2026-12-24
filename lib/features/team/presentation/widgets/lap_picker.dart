@@ -52,13 +52,16 @@ class _LapPicker extends ConsumerWidget {
         : ref.watch(
             teamRecordsProvider((channelId: channelId, comboKey: comboKey)),
           );
-    final AsyncValue<List<TeamLap>> own = ref.watch(
-      driverLapsProvider((
-        channelId: channelId,
-        ownerId: lap.ownerId,
-        comboKey: comboKey,
-      )),
-    );
+    // Without the key, laps from other tracks would come along.
+    final AsyncValue<List<TeamLap>>? own = comboKey == null
+        ? null
+        : ref.watch(
+            driverLapsProvider((
+              channelId: channelId,
+              ownerId: lap.ownerId,
+              comboKey: comboKey,
+            )),
+          );
     final BestLap? reference = combo?.reference;
     final List<BestLap> bests = <BestLap>[
       for (final DriverRecord driver
@@ -66,12 +69,15 @@ class _LapPicker extends ConsumerWidget {
         if (driver.best!.lapId != lap.lapId) driver.best!,
     ];
     final List<TeamLap> others = <TeamLap>[
-      for (final TeamLap other in own.value ?? const <TeamLap>[])
-        if (other.lapId != lap.lapId && other.lapMs > 0 && other.hasTelemetry)
+      for (final TeamLap other in own?.value ?? const <TeamLap>[])
+        if (other.lapId != lap.lapId &&
+            other.valid &&
+            other.lapMs > 0 &&
+            other.hasTelemetry)
           other,
     ]..sort((TeamLap a, TeamLap b) => a.lapMs.compareTo(b.lapMs));
     final bool loading =
-        (records?.isLoading ?? false) || (own.isLoading && !own.hasValue);
+        (records?.isLoading ?? false) || (own?.isLoading ?? false);
     final bool hasReference =
         reference != null && reference.lapId != lap.lapId;
     return ListView(
@@ -118,7 +124,7 @@ class _LapPicker extends ConsumerWidget {
           )
         else if (!hasReference && bests.isEmpty && others.isEmpty)
           TeamHint(
-            own.hasError && (records?.hasError ?? true)
+            (own?.hasError ?? false) || (records?.hasError ?? false)
                 ? texts.loadFailed
                 : texts.noOtherLaps,
           ),

@@ -1,5 +1,6 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:fluxer_app/features/team/domain/team_models.dart';
 import 'package:fluxer_app/features/team/presentation/driver_page.dart';
 import 'package:fluxer_app/features/team/presentation/lap_page.dart';
 import 'package:fluxer_app/features/team/presentation/team_page.dart';
@@ -29,6 +30,18 @@ Future<void> _pump(
   for (int i = 0; i < 5; i++) {
     await tester.pump(const Duration(milliseconds: 100));
   }
+}
+
+class _EmptyFirstPageApi extends DemoTeamApi {
+  @override
+  Future<TeamLapPage> laps(
+    String channelId, {
+    required String ownerId,
+    String? comboKey,
+    String? before,
+  }) async => before == null
+      ? const TeamLapPage(laps: <TeamLap>[], nextBefore: 'older')
+      : super.laps(channelId, ownerId: ownerId, before: before);
 }
 
 Future<void> _settle(WidgetTester tester) async {
@@ -128,6 +141,21 @@ void main() {
     await _settle(tester);
     expect(api.enabled, isTrue);
     expect(find.text('Pilotos'), findsOneWidget);
+  });
+
+  testWidgets('a driver whose laps are far back in the list still shows them', (
+    WidgetTester tester,
+  ) async {
+    await _pump(
+      tester,
+      const DriverPage(
+        channelId: _channel,
+        guildId: null,
+        ownerId: DemoTeamApi.driverTwo,
+      ),
+      api: _EmptyFirstPageApi(),
+    );
+    expect(find.text('Analisar a melhor volta'), findsOneWidget);
   });
 
   testWidgets('who does not send laps yet learns how to', (

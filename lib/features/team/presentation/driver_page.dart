@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:fluxer_app/core/talker.dart';
 import 'package:fluxer_app/core/theme/fluxer_theme_extension.dart';
+import 'package:fluxer_app/features/team/data/team_api.dart';
 import 'package:fluxer_app/features/team/domain/team_drivers.dart';
 import 'package:fluxer_app/features/team/domain/team_models.dart';
 import 'package:fluxer_app/features/team/presentation/lap_page.dart';
@@ -31,6 +32,8 @@ class DriverPage extends ConsumerStatefulWidget {
 }
 
 class _DriverPageState extends ConsumerState<DriverPage> {
+  static const int _maxEmptyPages = 10;
+
   final List<TeamLap> _laps = <TeamLap>[];
   String? _nextBefore;
   bool _loading = true;
@@ -52,21 +55,23 @@ class _DriverPageState extends ConsumerState<DriverPage> {
 
   Future<void> _load() async {
     try {
-      final TeamLapPage page = await ref
-          .read(teamApiProvider)
-          .laps(
-            widget.channelId,
-            ownerId: widget.ownerId,
-            before: _nextBefore,
-          );
-      if (!mounted) {
-        return;
+      final TeamApi api = ref.read(teamApiProvider);
+      // In a busy team a page can come without laps of this driver.
+      for (int page = 0; page < _maxEmptyPages; page++) {
+        final TeamLapPage found = await api.laps(
+          widget.channelId,
+          ownerId: widget.ownerId,
+          before: _nextBefore,
+        );
+        _laps.addAll(found.laps);
+        _nextBefore = found.nextBefore;
+        if (found.laps.isNotEmpty || _nextBefore == null) {
+          break;
+        }
       }
-      setState(() {
-        _laps.addAll(page.laps);
-        _nextBefore = page.nextBefore;
-        _loading = false;
-      });
+      if (mounted) {
+        setState(() => _loading = false);
+      }
     } on Exception catch (error, stack) {
       talker.handle(error, stack, '[Team] Could not load laps');
       if (mounted) {
@@ -106,6 +111,13 @@ class _DriverPageState extends ConsumerState<DriverPage> {
               icon: PhosphorIconsBold.steeringWheel,
               title: texts.noLapsTitle,
               body: texts.noLapsBody,
+              action: _nextBefore == null
+                  ? null
+                  : FluxerButton.secondary(
+                      label: texts.loadMore,
+                      fitContent: true,
+                      onPressed: _loadMore,
+                    ),
             );
     }
     return TeamList(

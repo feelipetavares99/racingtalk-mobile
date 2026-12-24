@@ -100,6 +100,17 @@ List<TrackZone> trackZones(LapTelemetry lap) {
   ];
 }
 
+/// For a lap driven without slowing down, such as on an oval.
+List<TrackZone> _equalParts(int count) => <TrackZone>[
+  for (int i = 0; i < count; i++)
+    TrackZone(
+      number: i + 1,
+      start: i / count,
+      apex: (i + 0.5) / count,
+      end: (i + 1) / count,
+    ),
+];
+
 Float64List _smooth(Float64List values) {
   final int half = math.max(1, values.length ~/ 400);
   final Float64List out = Float64List(values.length);
@@ -123,7 +134,8 @@ class LapComparison {
     for (int i = 0; i < points; i++) {
       delta[i] = lap.time[i] - LapTelemetry.at(other.time, i / (points - 1));
     }
-    final List<TrackZone> zones = trackZones(other);
+    final List<TrackZone> corners = trackZones(other);
+    final List<TrackZone> zones = corners.isEmpty ? _equalParts(6) : corners;
     return LapComparison._(
       lap: lap,
       other: other,
@@ -132,6 +144,9 @@ class LapComparison {
         for (final TrackZone zone in zones)
           _difference(zone, lap, other, delta),
       ],
+      zonesAreCorners:
+          corners.isNotEmpty &&
+          corners.length == (other.officialCorners ?? lap.officialCorners),
     );
   }
 
@@ -140,6 +155,7 @@ class LapComparison {
     required this.other,
     required this.delta,
     required this.zones,
+    required this.zonesAreCorners,
   });
 
   final LapTelemetry lap;
@@ -150,6 +166,9 @@ class LapComparison {
 
   /// In track order. Their lost time adds up to [gapSeconds].
   final List<ZoneDifference> zones;
+
+  /// Whether there is one zone for each official corner of the track.
+  final bool zonesAreCorners;
 
   double get gapSeconds => delta.last;
 

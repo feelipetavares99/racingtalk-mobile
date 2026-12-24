@@ -6,7 +6,6 @@ import 'package:fluxer_app/features/team/domain/lap_telemetry.dart';
 import 'package:fluxer_app/features/team/presentation/team_colors.dart';
 import 'package:fluxer_app/features/team/presentation/team_texts.dart';
 import 'package:fluxer_app/features/team/presentation/widgets/lap_chart.dart';
-import 'package:fluxer_app/features/team/presentation/widgets/lap_summary_tab.dart';
 import 'package:fluxer_app/features/team/presentation/widgets/lap_view_controller.dart';
 import 'package:fluxer_app/features/team/presentation/widgets/team_widgets.dart';
 import 'package:fluxer_app/features/team/presentation/widgets/track_map.dart';
@@ -20,6 +19,7 @@ class LapChartsTab extends StatefulWidget {
     required this.comparison,
     required this.controller,
     this.notice,
+    this.onRetry,
     super.key,
   });
 
@@ -27,6 +27,7 @@ class LapChartsTab extends StatefulWidget {
   final LapComparison? comparison;
   final LapViewController controller;
   final String? notice;
+  final VoidCallback? onRetry;
 
   @override
   State<LapChartsTab> createState() => _LapChartsTabState();
@@ -55,7 +56,7 @@ class _LapChartsTabState extends State<LapChartsTab> {
           child: TeamList(
             children: <Widget>[
               if (widget.notice != null)
-                TeamCard(child: TeamHint(widget.notice!)),
+                TeamNotice(widget.notice!, onRetry: widget.onRetry),
               TrackMap(
                 lap: widget.lap,
                 comparison: comparison,
@@ -152,7 +153,6 @@ class _ZonePicker extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final TeamTexts texts = TeamTexts.of(context);
-    final bool corners = zonesAreCorners(comparison);
     return ListenableBuilder(
       listenable: controller,
       builder: (BuildContext context, Widget? _) => SizedBox(
@@ -169,7 +169,7 @@ class _ZonePicker extends StatelessWidget {
             for (final (int index, ZoneDifference zone)
                 in comparison.zones.indexed)
               _ZoneButton(
-                label: texts.zone(zone.zone.number, isCorner: corners),
+                label: texts.zone(zone.zone.number, isCorner: comparison.zonesAreCorners),
                 selected: controller.zone == index,
                 onTap: () => _showZone(controller, comparison, index),
               ),

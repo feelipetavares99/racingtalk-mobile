@@ -116,6 +116,17 @@ void main() {
     expect(trackZones(lap), isEmpty);
   });
 
+  test('a lap without corners is compared in equal parts', () {
+    final LapTelemetry fast = LapTelemetry.fromJson(_package());
+    final LapTelemetry slow = LapTelemetry.fromJson(
+      _package(time: <double>[for (int i = 0; i < 20; i++) i * 96 / 19]),
+    );
+    final LapComparison comparison = LapComparison(slow, fast);
+    expect(comparison.zones, hasLength(6));
+    expect(comparison.zonesAreCorners, isFalse);
+    expect(comparison.biggestLosses(), hasLength(3));
+  });
+
   test('refuses a file with missing points or another format', () {
     expect(
       () => LapTelemetry.fromJson(

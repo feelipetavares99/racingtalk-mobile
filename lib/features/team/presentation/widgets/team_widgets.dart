@@ -1,4 +1,5 @@
 import 'package:cupertino_ui/cupertino_ui.dart' show CupertinoPageRoute;
+import 'package:dio/dio.dart' show DioException;
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:fluxer_app/core/theme/fluxer_theme_extension.dart';
@@ -180,6 +181,31 @@ class TeamSectionTitle extends StatelessWidget {
   }
 }
 
+/// A short message above the content, with a button when trying again helps.
+class TeamNotice extends StatelessWidget {
+  const TeamNotice(this.text, {this.onRetry, super.key});
+
+  final String text;
+  final VoidCallback? onRetry;
+
+  @override
+  Widget build(BuildContext context) => TeamCard(
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: <Widget>[
+        TeamHint(text),
+        if (onRetry != null) ...<Widget>[
+          SizedBox(height: context.layout.s3),
+          FluxerButton.secondary(
+            label: TeamTexts.of(context).retry,
+            onPressed: onRetry,
+          ),
+        ],
+      ],
+    ),
+  );
+}
+
 class TeamHint extends StatelessWidget {
   const TeamHint(this.text, {super.key});
 
@@ -266,13 +292,26 @@ class TeamMessage extends StatelessWidget {
 }
 
 class TeamLoadFailed extends StatelessWidget {
-  const TeamLoadFailed({required this.onRetry, super.key});
+  const TeamLoadFailed({required this.onRetry, this.error, super.key});
+
+  final Object? error;
 
   final VoidCallback onRetry;
 
   @override
   Widget build(BuildContext context) {
     final TeamTexts texts = TeamTexts.of(context);
+    final Object? error = this.error;
+    final int? status = error is DioException
+        ? error.response?.statusCode
+        : null;
+    if (status == 403 || status == 404) {
+      return TeamMessage(
+        icon: PhosphorIconsBold.warningCircle,
+        title: texts.unavailable,
+        body: texts.unavailableBody,
+      );
+    }
     return TeamMessage(
       icon: PhosphorIconsBold.warningCircle,
       title: texts.loadFailed,
@@ -305,7 +344,7 @@ class TeamAsync<T> extends StatelessWidget {
       padding: EdgeInsets.all(32),
       child: Center(child: FluxerLoadingSpinner()),
     ),
-    _ => TeamLoadFailed(onRetry: onRetry),
+    _ => TeamLoadFailed(onRetry: onRetry, error: value.error),
   };
 }
 

@@ -29,7 +29,9 @@ Future<void> openTeamPage(
       teamRoute(TeamPage(channelId: channelId, guildId: guildId)),
     );
   } finally {
-    container.read(obscuringOverlayTrackerProvider.notifier).pop();
+    container
+      ..invalidate(myTeamsProvider)
+      ..read(obscuringOverlayTrackerProvider.notifier).pop();
   }
 }
 
@@ -56,6 +58,12 @@ class _TeamPageState extends ConsumerState<TeamPage> {
   @override
   Widget build(BuildContext context) {
     final TeamTexts texts = TeamTexts.of(context);
+    final String? guildId = widget.guildId;
+    ref.listen(teamInfoProvider(widget.channelId), (_, next) {
+      if (guildId != null && (next.value?.isOn ?? false)) {
+        ref.read(seenTeamsProvider.notifier).add(guildId, widget.channelId);
+      }
+    });
     return TeamPageFrame(
       title: texts.team,
       child: TeamAsync<TeamInfo>(
@@ -63,7 +71,10 @@ class _TeamPageState extends ConsumerState<TeamPage> {
         onRetry: () => ref.invalidate(teamInfoProvider(widget.channelId)),
         builder: (TeamInfo info) => switch (info) {
           TeamInfo(isOn: true) => _buildTeam(context, texts),
-          TeamInfo(canOffer: true) => _TurnOnTeam(channelId: widget.channelId),
+          TeamInfo(canOffer: true) => _TurnOnTeam(
+            channelId: widget.channelId,
+            isNew: !info.exists,
+          ),
           _ => TeamMessage(
             icon: PhosphorIconsBold.flagCheckered,
             title: texts.offTitle,
@@ -105,7 +116,9 @@ class _TeamPageState extends ConsumerState<TeamPage> {
 }
 
 class _TurnOnTeam extends ConsumerStatefulWidget {
-  const _TurnOnTeam({required this.channelId});
+  const _TurnOnTeam({required this.channelId, required this.isNew});
+
+  final bool isNew;
 
   final String channelId;
 
@@ -123,7 +136,7 @@ class _TurnOnTeamState extends ConsumerState<_TurnOnTeam> {
       _failed = false;
     });
     try {
-      await ref.read(teamApiProvider).turnOn(widget.channelId);
+      await ref.read(teamApiProvider).turnOn(widget.channelId, isNew: widget.isNew);
       if (mounted) {
         ref.invalidate(teamInfoProvider(widget.channelId));
       }

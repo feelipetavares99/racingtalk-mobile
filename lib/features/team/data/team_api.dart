@@ -14,9 +14,15 @@ abstract interface class TeamApi {
   /// Whether the user agreed, on the PC, to send their laps to this team.
   Future<bool> sendsLaps(String channelId);
 
-  Future<void> turnOn(String channelId);
+  /// [isNew] when the channel has never been a team; otherwise the kind it had
+  /// before is kept.
+  Future<void> turnOn(String channelId, {required bool isNew});
 
-  Future<List<TeamSession>> sessions(String channelId);
+  /// The most recent sessions, going back at least to [since].
+  Future<List<TeamSession>> sessions(
+    String channelId, {
+    required DateTime since,
+  });
 
   Future<TeamLapPage> laps(
     String channelId, {
@@ -36,6 +42,8 @@ abstract interface class TeamApi {
 
 class DioTeamApi implements TeamApi {
   const DioTeamApi(this._dio);
+
+  static const int _maxSessionPages = 5;
 
   final Dio _dio;
 
@@ -71,15 +79,32 @@ class DioTeamApi implements TeamApi {
       (await _get(_path(channelId, 'me')))['opted_in'] == true;
 
   @override
-  Future<void> turnOn(String channelId) => _dio.put<void>(
-    _path(channelId, 'base'),
-    data: const <String, dynamic>{'enabled': true, 'mode': 'equipe'},
-  );
+  Future<void> turnOn(String channelId, {required bool isNew}) =>
+      _dio.put<void>(
+        _path(channelId, 'base'),
+        data: <String, dynamic>{'enabled': true, if (isNew) 'mode': 'equipe'},
+      );
 
   @override
-  Future<List<TeamSession>> sessions(String channelId) async {
-    final Json json = await _get(_path(channelId, 'sessions'));
-    return jsonObjects(json['sessions']).map(TeamSession.fromJson).toList();
+  Future<List<TeamSession>> sessions(
+    String channelId, {
+    required DateTime since,
+  }) async {
+    final List<TeamSession> sessions = <TeamSession>[];
+    String? before;
+    for (int page = 0; page < _maxSessionPages; page++) {
+      final Json json = await _get(
+        _path(channelId, 'sessions'),
+        query: <String, dynamic>{'limit': 100, 'before': ?before},
+      );
+      sessions.addAll(jsonObjects(json['sessions']).map(TeamSession.fromJson));
+      before = json['next_before'] as String?;
+      final DateTime? oldest = sessions.lastOrNull?.startedAt;
+      if (before == null || (oldest != null && oldest.isBefore(since))) {
+        break;
+      }
+    }
+    return sessions;
   }
 
   @override

@@ -189,13 +189,19 @@ class _LapPageState extends ConsumerState<LapPage> {
             ? null
             : rival == null
             ? texts.noRival
-            : texts.rivalNoTelemetry;
+            : rivalTelemetry == null
+            ? texts.rivalNoTelemetry
+            : texts.rivalFailed;
+        final VoidCallback? onRetry = rivalTelemetry?.hasError ?? false
+            ? () => ref.invalidate(lapTelemetryProvider(_key(rival!.lapId)))
+            : null;
         return _tab == LapTab.summary
             ? LapSummaryTab(
                 lap: data,
                 comparison: comparison,
                 controller: _view,
                 notice: notice,
+                onRetry: onRetry,
                 onZoneTap: (int index) => _openZone(comparison!, index),
               )
             : LapChartsTab(
@@ -203,6 +209,7 @@ class _LapPageState extends ConsumerState<LapPage> {
                 comparison: comparison,
                 controller: _view,
                 notice: notice,
+                onRetry: onRetry,
               );
       },
     );
