@@ -83,8 +83,8 @@ class TeamTexts {
   String week(int laps, int seconds) => laps == 0
       ? _t('Sem voltas nesta semana', 'No laps this week')
       : _t(
-          '${count(laps)} na semana · ${duration(seconds)}',
-          '${count(laps)} this week · ${duration(seconds)}',
+          '${count(laps)} na semana\n${duration(seconds)} de treino',
+          '${count(laps)} this week\n${duration(seconds)} of practice',
         );
   String count(int laps) =>
       laps == 1 ? _t('1 volta', '1 lap') : _t('$laps voltas', '$laps laps');
