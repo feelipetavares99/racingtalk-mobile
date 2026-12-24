@@ -12,7 +12,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        runner: [macos-26, macos-26-intel]
+        # The graphics of the Intel simulator fail and freeze the screen.
+        runner: [macos-26]
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 200
     env:
@@ -71,7 +72,7 @@ jobs:
           app=$(ls -d build/ios/iphonesimulator/*.app | head -1)
           xcrun simctl install "$device" "$app"
           xcrun simctl launch --console-pty "$device" br.com.racingtalk.app > prints/app.log 2>&1 &
-          for name in 2-entrar 3-criar-conta 4-esqueci-a-senha; do
+          for name in 2-entrar 3-criar-conta 4-esqueci-a-senha 5-equipe-pilotos 6-equipe-recordes 7-equipe-treinos 8-volta-resumo 12-volta-mapa 9-volta-graficos 10-volta-curva 11-volta-dados; do
             for i in $(seq 240); do
               if grep -aqE "PRINT:$name:|PRINT_FIM" prints/app.log; then break; fi
               sleep 1

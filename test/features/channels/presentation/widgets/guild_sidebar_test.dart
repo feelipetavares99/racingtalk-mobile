@@ -52,6 +52,7 @@ import 'package:fluxer_app/features/mature_content/providers/agreements_provider
 import 'package:fluxer_app/features/mature_content/providers/sensitive_content_provider.dart';
 import 'package:fluxer_app/features/settings/providers/preferences/appearance_preferences_provider.dart';
 import 'package:fluxer_app/features/settings/providers/view_models/user_settings_view_model.dart';
+import 'package:fluxer_app/features/team/providers/team_providers.dart';
 import 'package:fluxer_app/features/ui/bottom_sheet/fluxer_sheet_motion.dart';
 import 'package:fluxer_app/features/ui/ui.dart';
 import 'package:fluxer_app/features/voice/providers/session_provider.dart';
@@ -729,6 +730,29 @@ void main() {
       expect(find.text('Create channel'), findsNothing);
       await releaseTestWidgetTree(tester);
     });
+
+    for (final (String teamGuildId, Matcher shortcut) in <(String, Matcher)>[
+      (_guildId, findsOneWidget),
+      (_otherGuildId, findsNothing),
+    ]) {
+      testWidgets('team shortcut when the team is in $teamGuildId', (
+        tester,
+      ) async {
+        _setMobileSurface(tester);
+        await tester.pumpWidget(
+          _buildTestApp(
+            overrides: _buildOverrides(
+              channelListState: _state(),
+              unread: const {'c1': UnreadState(), 'c2': UnreadState()},
+              teams: <String, String>{teamGuildId: 'c1'},
+            ),
+          ),
+        );
+        await _pumpSidebar(tester);
+        expect(find.text('Team'), shortcut);
+        await releaseTestWidgetTree(tester);
+      });
+    }
 
     testWidgets('channel menu hides move to category without manage channels', (
       tester,
@@ -2491,6 +2515,7 @@ List<Override> _buildOverrides({
   ChannelListViewModel Function()? channelListViewModelFactory,
   int guildPermissions = 0,
   FluxerDatabase? database,
+  Map<String, String> teams = const {},
 }) {
   final db = database ?? openTestDatabase();
   final String routeLocation = selectedChannelId != null
@@ -2504,6 +2529,7 @@ List<Override> _buildOverrides({
     fluxerDatabaseProvider.overrideWithValue(db),
     currentUserIdProvider.overrideWithValue('me'),
     experimentsProvider.overrideWithValue(null),
+    myTeamsProvider.overrideWith((ref) async => teams),
     routeStateProvider.overrideWithValue(
       RouteState(
         location: routeLocation,

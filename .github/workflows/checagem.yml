@@ -29,7 +29,7 @@ jobs:
           name: textos-gerados
           path: lib/l10n/generated/fluxer_localizations_pt.dart
       - run: dart run build_runner build
-      - run: flutter analyze --no-fatal-infos --no-fatal-warnings lib test/core/theme test/features/shell
+      - run: flutter analyze --no-fatal-infos --no-fatal-warnings lib integration_test/racingtalk test/core/theme test/features/shell test/features/team
 
   # The same suite runs on the upstream release this app is based on, so a
   # failure can be told apart from one that was already there.
