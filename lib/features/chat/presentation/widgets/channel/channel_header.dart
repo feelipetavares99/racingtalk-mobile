@@ -40,6 +40,9 @@ import 'package:fluxer_app/features/settings/providers/preferences/appearance_pr
 import 'package:fluxer_app/features/shell/navigation/chat_back.dart';
 import 'package:fluxer_app/features/shell/navigation/invoke_shell_back.dart';
 import 'package:fluxer_app/features/shell/presentation/responsive_layout.dart';
+import 'package:fluxer_app/features/team/presentation/team_page.dart';
+import 'package:fluxer_app/features/team/presentation/team_texts.dart';
+import 'package:fluxer_app/features/team/providers/team_providers.dart';
 import 'package:fluxer_app/features/threads/presentation/thread_header_buttons.dart';
 import 'package:fluxer_app/features/threads/presentation/thread_menu_sheet.dart';
 import 'package:fluxer_app/features/threads/utils/thread_title.dart';
@@ -514,6 +517,25 @@ class ChannelHeader extends ConsumerWidget {
                       ),
                     ),
                   ],
+                  if (showMessageActions &&
+                      channel != null &&
+                      channel.type == ChannelType.guildText &&
+                      !matureGateUp &&
+                      watchShowsTeamButton(ref, channel.id, channel.guildId))
+                    FluxerButton.circle(
+                      icon: PhosphorIconsBold.flagCheckered,
+                      variant: FluxerButtonVariant.secondary,
+                      size: FluxerButtonSize.small,
+                      iconSize: 20,
+                      semanticLabel: TeamTexts.of(context).openTeam,
+                      onPressed: () => unawaited(
+                        openTeamPage(
+                          context,
+                          channelId: channel.id,
+                          guildId: channel.guildId,
+                        ),
+                      ),
+                    ),
                   if (showMessageActions &&
                       dm == null &&
                       channel != null &&

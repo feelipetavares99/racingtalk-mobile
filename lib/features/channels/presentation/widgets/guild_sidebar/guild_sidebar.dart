@@ -104,6 +104,9 @@ import 'package:fluxer_app/features/settings/providers/preferences/appearance_pr
 import 'package:fluxer_app/features/settings/providers/view_models/user_settings_view_model.dart';
 import 'package:fluxer_app/features/shell/presentation/responsive_layout.dart';
 import 'package:fluxer_app/features/shell/providers/layout/sidebar_width_provider.dart';
+import 'package:fluxer_app/features/team/presentation/team_page.dart';
+import 'package:fluxer_app/features/team/presentation/team_texts.dart';
+import 'package:fluxer_app/features/team/providers/team_providers.dart';
 import 'package:fluxer_app/features/threads/presentation/thread_sidebar_tile.dart';
 import 'package:fluxer_app/features/ui/action_menu/context_menu_widgets.dart';
 import 'package:fluxer_app/features/ui/input_hold/fluxer_input_hold_scope.dart';

@@ -496,7 +496,26 @@ class _GuildSidebarChannelListState
                 routeState.guildId == widget.guildId,
           ),
         );
+    final String? teamChannelId = ref.watch(
+      myTeamsProvider.select(
+        (AsyncValue<Map<String, String>> teams) =>
+            teams.value?[widget.guildId],
+      ),
+    );
     final List<Widget> pageRows = <Widget>[
+      if (teamChannelId != null)
+        _GuildPageSidebarTile(
+          icon: PhosphorIconsFill.flagCheckered,
+          label: TeamTexts.of(context).team,
+          isSelected: false,
+          onTap: () => unawaited(
+            openTeamPage(
+              context,
+              channelId: teamChannelId,
+              guildId: widget.guildId,
+            ),
+          ),
+        ),
       if (showMembersEntry)
         _GuildPageSidebarTile(
           icon: PhosphorIconsFill.users,
