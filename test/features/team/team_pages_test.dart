@@ -11,11 +11,7 @@ import '../../helpers/pump_fluxer_app.dart';
 
 const String _channel = DemoTeamApi.channelId;
 
-Future<void> _pump(
-  WidgetTester tester,
-  Widget page, {
-  DemoTeamApi? api,
-}) async {
+Future<void> _pump(WidgetTester tester, Widget page, {DemoTeamApi? api}) async {
   tester.view
     ..physicalSize = const Size(393 * 3, 852 * 3)
     ..devicePixelRatio = 3;

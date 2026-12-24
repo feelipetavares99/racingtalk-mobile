@@ -25,9 +25,10 @@ Future<void> openTeamPage(
   );
   container.read(obscuringOverlayTrackerProvider.notifier).push();
   try {
-    await Navigator.of(context, rootNavigator: true).push(
-      teamRoute(TeamPage(channelId: channelId, guildId: guildId)),
-    );
+    await Navigator.of(
+      context,
+      rootNavigator: true,
+    ).push(teamRoute(TeamPage(channelId: channelId, guildId: guildId)));
   } finally {
     container
       ..invalidate(myTeamsProvider)
@@ -98,10 +99,7 @@ class _TeamPageState extends ConsumerState<TeamPage> {
         ),
         Expanded(
           child: _tab == 0
-              ? DriversTab(
-                  channelId: widget.channelId,
-                  guildId: widget.guildId,
-                )
+              ? DriversTab(channelId: widget.channelId, guildId: widget.guildId)
               : RecordsTab(
                   channelId: widget.channelId,
                   guildId: widget.guildId,
@@ -133,7 +131,9 @@ class _TurnOnTeamState extends ConsumerState<_TurnOnTeam> {
       _failed = false;
     });
     try {
-      await ref.read(teamApiProvider).turnOn(widget.channelId, isNew: widget.isNew);
+      await ref
+          .read(teamApiProvider)
+          .turnOn(widget.channelId, isNew: widget.isNew);
       if (mounted) {
         ref.invalidate(teamInfoProvider(widget.channelId));
       }

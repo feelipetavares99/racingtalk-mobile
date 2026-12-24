@@ -108,8 +108,7 @@ final FutureProviderFamily<bool, String> sendsLapsProvider = FutureProvider
 
 final FutureProviderFamily<List<TeamSession>, String> teamSessionsProvider =
     FutureProvider.autoDispose.family<List<TeamSession>, String>(
-      (Ref ref, String channelId) =>
-          ref
+      (Ref ref, String channelId) => ref
           .watch(teamApiProvider)
           .sessions(channelId, since: weekStart(DateTime.now())),
       dependencies: _teamApi,
@@ -173,9 +172,8 @@ typedef TeamDriverKey = ({String userId, String? guildId});
 /// Name and photo of a driver, null until known.
 final ProviderFamily<GuildUserDisplay?, TeamDriverKey> teamDriverProvider =
     Provider.autoDispose.family<GuildUserDisplay?, TeamDriverKey>(
-      (Ref ref, TeamDriverKey key) => ref
-          .watch(guildUserDisplayProvider((key.userId, key.guildId)))
-          .value,
+      (Ref ref, TeamDriverKey key) =>
+          ref.watch(guildUserDisplayProvider((key.userId, key.guildId))).value,
       dependencies: const <ProviderOrFamily>[],
     );
 

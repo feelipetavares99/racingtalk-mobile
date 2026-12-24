@@ -86,9 +86,8 @@ class TeamTexts {
           'Nesta semana: ${count(laps)} · ${duration(seconds)}',
           'This week: ${count(laps)} · ${duration(seconds)}',
         );
-  String count(int laps) => laps == 1
-      ? _t('1 volta', '1 lap')
-      : _t('$laps voltas', '$laps laps');
+  String count(int laps) =>
+      laps == 1 ? _t('1 volta', '1 lap') : _t('$laps voltas', '$laps laps');
 
   String get trackAndCar => _t('Pista e carro', 'Track and car');
   String get change => _t('Trocar', 'Change');
@@ -102,10 +101,8 @@ class TeamTexts {
     'The sum of the best sectors from everyone.',
   );
   String sector(int number) => _t('Setor $number', 'Sector $number');
-  String get tapToAnalyse => _t(
-    'Toque em um tempo para ver a volta.',
-    'Tap a time to see the lap.',
-  );
+  String get tapToAnalyse =>
+      _t('Toque em um tempo para ver a volta.', 'Tap a time to see the lap.');
 
   String get analysis => _t('Análise da volta', 'Lap analysis');
   String get summary => _t('Resumo', 'Summary');
@@ -244,8 +241,10 @@ class TeamTexts {
   String get throttle => _t('Acelerador', 'Throttle');
   String get gear => _t('Marcha', 'Gear');
   String get steering => _t('Volante', 'Steering');
-  String get moreCharts => _t('Mostrar marcha e volante', 'Show gear and steering');
-  String get lessCharts => _t('Esconder marcha e volante', 'Hide gear and steering');
+  String get moreCharts =>
+      _t('Mostrar marcha e volante', 'Show gear and steering');
+  String get lessCharts =>
+      _t('Esconder marcha e volante', 'Hide gear and steering');
 
   String get lapTimeLabel => _t('Tempo', 'Time');
   String get topSpeed => _t('Velocidade máxima', 'Top speed');

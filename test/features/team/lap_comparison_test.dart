@@ -18,8 +18,7 @@ Map<String, dynamic> _package({List<double>? time}) {
     'contexto': <String, dynamic>{'comprimentoM': 4000, 'curvasOficiais': 5},
     'volta': <String, dynamic>{'tempo': 95.0},
     'canais': <String, dynamic>{
-      'tempo':
-          time ?? <double>[for (int i = 0; i < points; i++) i * 95 / 19],
+      'tempo': time ?? <double>[for (int i = 0; i < points; i++) i * 95 / 19],
       'velocidade': flat(150),
       'acelerador': flat(1),
       'freio': flat(0),

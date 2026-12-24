@@ -33,8 +33,7 @@ class LapSummaryTab extends StatelessWidget {
     final TeamTexts texts = TeamTexts.of(context);
     final LapComparison? comparison = this.comparison;
     final List<ZoneDifference> losses =
-        comparison?.biggestLosses() ??
-        const <ZoneDifference>[];
+        comparison?.biggestLosses() ?? const <ZoneDifference>[];
     return TeamList(
       children: <Widget>[
         if (notice != null) TeamNotice(notice!, onRetry: onRetry),

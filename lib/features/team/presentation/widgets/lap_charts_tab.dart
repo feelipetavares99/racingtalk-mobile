@@ -169,7 +169,10 @@ class _ZonePicker extends StatelessWidget {
             for (final (int index, ZoneDifference zone)
                 in comparison.zones.indexed)
               _ZoneButton(
-                label: texts.zone(zone.zone.number, isCorner: comparison.zonesAreCorners),
+                label: texts.zone(
+                  zone.zone.number,
+                  isCorner: comparison.zonesAreCorners,
+                ),
                 selected: controller.zone == index,
                 onTap: () => _showZone(controller, comparison, index),
               ),

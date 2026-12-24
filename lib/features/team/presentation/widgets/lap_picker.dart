@@ -78,8 +78,7 @@ class _LapPicker extends ConsumerWidget {
     ]..sort((TeamLap a, TeamLap b) => a.lapMs.compareTo(b.lapMs));
     final bool loading =
         (records?.isLoading ?? false) || (own?.isLoading ?? false);
-    final bool hasReference =
-        reference != null && reference.lapId != lap.lapId;
+    final bool hasReference = reference != null && reference.lapId != lap.lapId;
     return ListView(
       controller: controller,
       padding: EdgeInsets.fromLTRB(

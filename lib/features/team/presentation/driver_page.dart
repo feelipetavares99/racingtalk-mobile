@@ -88,10 +88,7 @@ class _DriverPageState extends ConsumerState<DriverPage> {
     final TeamTexts texts = TeamTexts.of(context);
     final String? name = ref
         .watch(
-          teamDriverProvider((
-            userId: widget.ownerId,
-            guildId: widget.guildId,
-          )),
+          teamDriverProvider((userId: widget.ownerId, guildId: widget.guildId)),
         )
         ?.displayName;
     return TeamPageFrame(

@@ -29,8 +29,7 @@ class DriversTab extends ConsumerWidget {
           now: DateTime.now(),
         );
         return RefreshIndicator(
-          onRefresh: () =>
-              ref.refresh(teamSessionsProvider(channelId).future),
+          onRefresh: () => ref.refresh(teamSessionsProvider(channelId).future),
           child: TeamList(
             children: <Widget>[
               if (notSending)

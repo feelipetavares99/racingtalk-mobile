@@ -73,8 +73,12 @@ class LapTelemetry {
 
     final Object? context = json['contexto'];
     final Object? summary = json['resumo'];
-    final Json contextMap = context is Json ? context : const <String, dynamic>{};
-    final Json summaryMap = summary is Json ? summary : const <String, dynamic>{};
+    final Json contextMap = context is Json
+        ? context
+        : const <String, dynamic>{};
+    final Json summaryMap = summary is Json
+        ? summary
+        : const <String, dynamic>{};
     final Float64List? x = optional('x');
     final Float64List? y = optional('y');
     final Object? fuel = summaryMap['combustivel'];

@@ -229,8 +229,7 @@ class _CurvesPainter extends CustomPainter {
     ];
     final (double low, double high) = chart.range ?? _limits(lines);
     final double span = math.max(high - low, 1e-9);
-    double y(double value) =>
-        size.height - (value - low) / span * size.height;
+    double y(double value) => size.height - (value - low) / span * size.height;
 
     canvas
       ..save()

@@ -44,7 +44,10 @@ class LapDataTab extends StatelessWidget {
         _DataCard(
           hasRival: rival != null,
           rows: <Widget>[
-            row(texts.lapTimeLabel, (TeamLap lap, _) => texts.lapTime(lap.lapMs)),
+            row(
+              texts.lapTimeLabel,
+              (TeamLap lap, _) => texts.lapTime(lap.lapMs),
+            ),
             for (int i = 0; i < sectors; i++)
               row(
                 texts.sector(i + 1),

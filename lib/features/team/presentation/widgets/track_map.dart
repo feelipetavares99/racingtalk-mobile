@@ -157,8 +157,7 @@ class _TrackShape {
     final int step = math.max(1, x.length ~/ 900);
     return <Offset>[
       for (int i = 0; i < x.length; i += step)
-        center +
-            Offset((x[i] - middle.dx) * scale, (middle.dy - y[i]) * scale),
+        center + Offset((x[i] - middle.dx) * scale, (middle.dy - y[i]) * scale),
     ];
   }
 

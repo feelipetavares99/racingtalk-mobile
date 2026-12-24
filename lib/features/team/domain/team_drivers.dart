@@ -101,7 +101,9 @@ class LapSession {
   TeamLap? get best {
     TeamLap? best;
     for (final TeamLap lap in laps) {
-      if (lap.valid && lap.lapMs > 0 && (best == null || lap.lapMs < best.lapMs)) {
+      if (lap.valid &&
+          lap.lapMs > 0 &&
+          (best == null || lap.lapMs < best.lapMs)) {
         best = lap;
       }
     }

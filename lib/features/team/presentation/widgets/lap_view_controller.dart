@@ -43,8 +43,8 @@ class LapViewController extends ChangeNotifier {
     _show(start, start + newWidth, null);
   }
 
-  void pointAt(double fractionOfView) => cursor.value =
-      _start + (_end - _start) * fractionOfView.clamp(0.0, 1.0);
+  void pointAt(double fractionOfView) =>
+      cursor.value = _start + (_end - _start) * fractionOfView.clamp(0.0, 1.0);
 
   void _show(double start, double end, int? zone) {
     _start = math.max(0, start);
