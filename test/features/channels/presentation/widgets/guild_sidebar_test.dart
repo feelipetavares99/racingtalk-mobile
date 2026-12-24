@@ -731,31 +731,28 @@ void main() {
       await releaseTestWidgetTree(tester);
     });
 
-    testWidgets('only a community with a team gets the team shortcut', (
-      tester,
-    ) async {
-      _setMobileSurface(tester);
-      for (final Map<String, String> teams in const <Map<String, String>>[
-        <String, String>{_guildId: 'c1'},
-        <String, String>{_otherGuildId: 'c1'},
-      ]) {
+    for (final (String teamGuildId, Matcher shortcut) in <(String, Matcher)>[
+      (_guildId, findsOneWidget),
+      (_otherGuildId, findsNothing),
+    ]) {
+      testWidgets('team shortcut when the team is in $teamGuildId', (
+        tester,
+      ) async {
+        _setMobileSurface(tester);
         await tester.pumpWidget(
           _buildTestApp(
             overrides: _buildOverrides(
               channelListState: _state(),
               unread: const {'c1': UnreadState(), 'c2': UnreadState()},
-              teams: teams,
+              teams: <String, String>{teamGuildId: 'c1'},
             ),
           ),
         );
         await _pumpSidebar(tester);
-        expect(
-          find.text('Team'),
-          teams.containsKey(_guildId) ? findsOneWidget : findsNothing,
-        );
+        expect(find.text('Team'), shortcut);
         await releaseTestWidgetTree(tester);
-      }
-    });
+      });
+    }
 
     testWidgets('channel menu hides move to category without manage channels', (
       tester,
