@@ -52,6 +52,7 @@ import 'package:fluxer_app/features/mature_content/providers/agreements_provider
 import 'package:fluxer_app/features/mature_content/providers/sensitive_content_provider.dart';
 import 'package:fluxer_app/features/settings/providers/preferences/appearance_preferences_provider.dart';
 import 'package:fluxer_app/features/settings/providers/view_models/user_settings_view_model.dart';
+import 'package:fluxer_app/features/team/providers/team_providers.dart';
 import 'package:fluxer_app/features/ui/bottom_sheet/fluxer_sheet_motion.dart';
 import 'package:fluxer_app/features/ui/ui.dart';
 import 'package:fluxer_app/features/voice/providers/session_provider.dart';
@@ -728,6 +729,32 @@ void main() {
       expect(find.text('Edit category'), findsOneWidget);
       expect(find.text('Create channel'), findsNothing);
       await releaseTestWidgetTree(tester);
+    });
+
+    testWidgets('only a community with a team gets the team shortcut', (
+      tester,
+    ) async {
+      _setMobileSurface(tester);
+      for (final Map<String, String> teams in const <Map<String, String>>[
+        <String, String>{_guildId: 'c1'},
+        <String, String>{_otherGuildId: 'c1'},
+      ]) {
+        await tester.pumpWidget(
+          _buildTestApp(
+            overrides: _buildOverrides(
+              channelListState: _state(),
+              unread: const {'c1': UnreadState(), 'c2': UnreadState()},
+              teams: teams,
+            ),
+          ),
+        );
+        await _pumpSidebar(tester);
+        expect(
+          find.text('Team'),
+          teams.containsKey(_guildId) ? findsOneWidget : findsNothing,
+        );
+        await releaseTestWidgetTree(tester);
+      }
     });
 
     testWidgets('channel menu hides move to category without manage channels', (
@@ -2491,6 +2518,7 @@ List<Override> _buildOverrides({
   ChannelListViewModel Function()? channelListViewModelFactory,
   int guildPermissions = 0,
   FluxerDatabase? database,
+  Map<String, String> teams = const {},
 }) {
   final db = database ?? openTestDatabase();
   final String routeLocation = selectedChannelId != null
@@ -2504,6 +2532,7 @@ List<Override> _buildOverrides({
     fluxerDatabaseProvider.overrideWithValue(db),
     currentUserIdProvider.overrideWithValue('me'),
     experimentsProvider.overrideWithValue(null),
+    myTeamsProvider.overrideWith((ref) async => teams),
     routeStateProvider.overrideWithValue(
       RouteState(
         location: routeLocation,

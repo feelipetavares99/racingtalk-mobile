@@ -39,7 +39,7 @@ jobs:
         run: flutter analyze --no-fatal-infos --no-fatal-warnings lib/features/team lib/features/chat/presentation/widgets/channel lib/features/channels/presentation integration_test/racingtalk test/features/team
       - name: Tests
         if: always()
-        run: flutter test test/features/team
+        run: flutter test test/features/team test/features/channels/presentation/widgets/guild_sidebar_test.dart
       - uses: actions/upload-artifact@v4
         if: always()
         with:
