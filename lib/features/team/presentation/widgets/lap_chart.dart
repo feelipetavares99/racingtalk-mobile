@@ -209,6 +209,8 @@ class _CurvesPainter extends CustomPainter {
     required this.gained,
   }) : super(repaint: chart.controller);
 
+  static const double _labelRoom = 16;
+
   final LapChart chart;
   final Color grid;
   final TextStyle labels;
@@ -229,7 +231,10 @@ class _CurvesPainter extends CustomPainter {
     ];
     final (double low, double high) = chart.range ?? _limits(lines);
     final double span = math.max(high - low, 1e-9);
-    double y(double value) => size.height - (value - low) / span * size.height;
+    // Leaves room for the limits above and below the curves.
+    final double inset = chart.range == null ? _labelRoom : 0;
+    final double plot = size.height - 2 * inset;
+    double y(double value) => inset + plot - (value - low) / span * plot;
 
     canvas
       ..save()
@@ -264,8 +269,8 @@ class _CurvesPainter extends CustomPainter {
     }
     canvas.restore();
     if (chart.range == null) {
-      _label(canvas, chart.format(high), const Offset(2, 2));
-      _label(canvas, chart.format(low), Offset(2, size.height - 2), up: true);
+      _label(canvas, chart.format(high), const Offset(2, 0));
+      _label(canvas, chart.format(low), Offset(2, size.height), up: true);
     }
   }
 
@@ -304,8 +309,7 @@ class _CurvesPainter extends CustomPainter {
         low -= 0.05;
       }
     }
-    final double margin = (high - low) * 0.05;
-    return (low - margin, high + margin);
+    return (low, math.max(high, low + 1e-3));
   }
 
   void _label(Canvas canvas, String text, Offset at, {bool up = false}) {

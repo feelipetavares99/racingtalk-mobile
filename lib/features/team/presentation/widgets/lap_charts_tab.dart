@@ -203,7 +203,7 @@ class _ZoneButton extends StatelessWidget {
         selected: selected,
         child: Material(
           color: selected
-              ? context.colors.brandPrimaryFill
+              ? context.colors.brandPrimary
               : context.colors.backgroundTertiary,
           borderRadius: context.layout.radiusLg,
           clipBehavior: Clip.antiAlias,

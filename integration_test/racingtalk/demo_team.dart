@@ -49,8 +49,8 @@ class DemoTeamApi implements TeamApi {
   ]);
 
   static final LapTelemetry slow = _drive(const <_Corner>[
-    _Corner(at: 0.10, speed: 94, degrees: 95),
-    _Corner(at: 0.24, speed: 151, degrees: 55),
+    _Corner(at: 0.10, speed: 98, degrees: 95),
+    _Corner(at: 0.24, speed: 154, degrees: 55),
     _Corner(at: 0.38, speed: 64, degrees: 120, braking: 11),
     _Corner(at: 0.52, speed: 126, degrees: -70),
     _Corner(at: 0.68, speed: 83, degrees: 100, braking: 13),

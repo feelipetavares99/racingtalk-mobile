@@ -308,7 +308,7 @@ class _IdealLap extends StatelessWidget {
                       ),
                     ),
                   ),
-                  TeamTime(texts.lapTime(sector.ms)),
+                  TeamTime(texts.sectorTime(sector.ms)),
                 ],
               ),
             ),

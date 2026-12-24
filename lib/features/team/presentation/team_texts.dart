@@ -83,8 +83,8 @@ class TeamTexts {
   String week(int laps, int seconds) => laps == 0
       ? _t('Sem voltas nesta semana', 'No laps this week')
       : _t(
-          'Nesta semana: ${count(laps)} · ${duration(seconds)}',
-          'This week: ${count(laps)} · ${duration(seconds)}',
+          '${count(laps)} na semana · ${duration(seconds)}',
+          '${count(laps)} this week · ${duration(seconds)}',
         );
   String count(int laps) =>
       laps == 1 ? _t('1 volta', '1 lap') : _t('$laps voltas', '$laps laps');
@@ -305,6 +305,10 @@ class TeamTexts {
     final String millis = (ms % 1000).toString().padLeft(3, '0');
     return '$minutes:$seconds${portuguese ? ',' : '.'}$millis';
   }
+
+  /// "25,394" under a minute, "1:02,394" above it.
+  String sectorTime(int ms) =>
+      ms > 0 && ms < 60000 ? _decimal(ms / 1000, 3) : lapTime(ms);
 
   /// "+0,842 s", with the sign always there.
   String signedSeconds(double seconds, {int digits = 3}) {

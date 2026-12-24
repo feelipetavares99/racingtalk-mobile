@@ -77,7 +77,6 @@ class _DriverCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final TeamTexts texts = TeamTexts.of(context);
-    final String? line = trackAndCarLine(card.latest.track, card.latest.car);
     return TeamCard(
       onTap: () => Navigator.of(context).push(
         teamRoute(
@@ -117,7 +116,8 @@ class _DriverCard extends StatelessWidget {
                       ),
                     ],
                   ),
-                if (line != null) TeamHint(line),
+                if (card.latest.track case final String track) TeamHint(track),
+                if (card.latest.car case final String car) TeamHint(car),
                 TeamHint(texts.week(card.weekLaps, card.weekSeconds)),
               ],
             ),

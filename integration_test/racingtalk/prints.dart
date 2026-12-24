@@ -12,6 +12,7 @@ import 'package:fluxer_app/features/team/presentation/lap_page.dart';
 import 'package:fluxer_app/features/team/presentation/team_page.dart';
 import 'package:fluxer_app/features/team/presentation/widgets/lap_charts_tab.dart';
 import 'package:fluxer_app/features/team/presentation/widgets/team_widgets.dart';
+import 'package:fluxer_app/features/team/presentation/widgets/track_map.dart';
 import 'package:fluxer_app/main.dart' as app;
 
 import 'demo_team.dart';
@@ -82,6 +83,7 @@ Future<void> _photographTeam() async {
       ownerId: DemoTeamApi.driverTwo,
     ),
     '8-volta-resumo': _lapPage(LapTab.summary),
+    '12-volta-mapa': _lapPage(LapTab.summary),
     '9-volta-graficos': _lapPage(LapTab.charts),
     '10-volta-curva': _lapPage(LapTab.charts),
     '11-volta-dados': _lapPage(LapTab.data),
@@ -101,6 +103,14 @@ Future<void> _photographTeam() async {
         ..cursor.value = zone.apex;
       await _wait(1);
     }
+    if (page.key == '12-volta-mapa') {
+      final BuildContext map = _findElement<TrackMap>()!;
+      await Scrollable.of(map).position.animateTo(
+        Scrollable.of(map).position.maxScrollExtent,
+        duration: const Duration(milliseconds: 300),
+        curve: Curves.easeOut,
+      );
+    }
     await _photograph(page.key);
     rootNavigatorKey.currentState!.pop();
     await _wait(1);
@@ -116,19 +126,20 @@ Widget _lapPage(LapTab tab) => LapPage(
 
 bool _isLoginVisible() => _find<LoginScreen>() != null;
 
-T? _find<T extends Widget>() {
+T? _find<T extends Widget>() => _findElement<T>()?.widget as T?;
+
+Element? _findElement<T extends Widget>() {
   final BuildContext? root = rootNavigatorKey.currentContext;
   if (root == null) {
     return null;
   }
-  T? found;
+  Element? found;
   void visit(Element element) {
     if (found != null) {
       return;
     }
-    final Widget widget = element.widget;
-    if (widget is T) {
-      found = widget;
+    if (element.widget is T) {
+      found = element;
       return;
     }
     element.visitChildren(visit);

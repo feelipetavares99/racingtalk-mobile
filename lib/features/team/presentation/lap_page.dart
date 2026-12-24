@@ -122,6 +122,7 @@ class _LapPageState extends ConsumerState<LapPage> {
             lap: lap,
             rival: rival,
             guildId: widget.guildId,
+            compact: _tab == LapTab.charts,
             loading: combos.isLoading && !combos.hasValue,
             onPick: () => unawaited(_pickRival(lap, combo)),
           ),
@@ -217,6 +218,7 @@ class _CompareHeader extends StatelessWidget {
     required this.lap,
     required this.rival,
     required this.guildId,
+    required this.compact,
     required this.loading,
     required this.onPick,
   });
@@ -224,6 +226,9 @@ class _CompareHeader extends StatelessWidget {
   final TeamLap lap;
   final BestLap? rival;
   final String? guildId;
+
+  /// Leaves the screen to the charts.
+  final bool compact;
   final bool loading;
   final VoidCallback onPick;
 
@@ -232,6 +237,35 @@ class _CompareHeader extends StatelessWidget {
     final TeamTexts texts = TeamTexts.of(context);
     final TeamColors colors = TeamColors.of(context);
     final BestLap? rival = this.rival;
+    if (compact && rival != null) {
+      return TeamCard(
+        onTap: onPick,
+        padding: EdgeInsets.symmetric(
+          horizontal: context.layout.s3,
+          vertical: context.layout.s2,
+        ),
+        child: Row(
+          children: <Widget>[
+            Expanded(
+              child: _CompactLap(
+                color: colors.lap,
+                ownerId: lap.ownerId,
+                guildId: guildId,
+                lapMs: lap.lapMs,
+              ),
+            ),
+            Expanded(
+              child: _CompactLap(
+                color: colors.rival,
+                ownerId: rival.ownerId,
+                guildId: guildId,
+                lapMs: rival.lapMs,
+              ),
+            ),
+          ],
+        ),
+      );
+    }
     return TeamCard(
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -275,6 +309,41 @@ class _CompareHeader extends StatelessWidget {
       ),
     );
   }
+}
+
+class _CompactLap extends StatelessWidget {
+  const _CompactLap({
+    required this.color,
+    required this.ownerId,
+    required this.guildId,
+    required this.lapMs,
+  });
+
+  final Color color;
+  final String ownerId;
+  final String? guildId;
+  final int lapMs;
+
+  @override
+  Widget build(BuildContext context) => Row(
+    children: <Widget>[
+      LapDot(color: color, size: 12),
+      SizedBox(width: context.layout.s2),
+      Expanded(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: <Widget>[
+            TeamDriverName(
+              userId: ownerId,
+              guildId: guildId,
+              style: context.textStyles.bodySmall,
+            ),
+            TeamTime(TeamTexts.of(context).lapTime(lapMs)),
+          ],
+        ),
+      ),
+    ],
+  );
 }
 
 class _LapLine extends StatelessWidget {

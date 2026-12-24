@@ -51,7 +51,7 @@ class LapDataTab extends StatelessWidget {
             for (int i = 0; i < sectors; i++)
               row(
                 texts.sector(i + 1),
-                (TeamLap lap, _) => texts.lapTime(lap.sectorsMs[i]),
+                (TeamLap lap, _) => texts.sectorTime(lap.sectorsMs[i]),
               ),
             row(
               texts.topSpeed,
