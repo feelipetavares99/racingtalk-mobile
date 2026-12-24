@@ -1,5 +1,3 @@
-import 'dart:typed_data';
-
 import 'package:dio/dio.dart';
 import 'package:flutter/foundation.dart';
 import 'package:fluxer_app/features/team/domain/lap_telemetry.dart';
@@ -161,7 +159,7 @@ class DioTeamApi implements TeamApi {
         receiveTimeout: const Duration(seconds: 40),
       ),
     );
-    return compute(
+    return await compute(
       LapTelemetry.decode,
       Uint8List.fromList(response.data ?? const <int>[]),
     );

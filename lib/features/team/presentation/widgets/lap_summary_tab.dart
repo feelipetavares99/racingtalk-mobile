@@ -6,7 +6,6 @@ import 'package:fluxer_app/features/team/presentation/team_texts.dart';
 import 'package:fluxer_app/features/team/presentation/widgets/lap_view_controller.dart';
 import 'package:fluxer_app/features/team/presentation/widgets/team_widgets.dart';
 import 'package:fluxer_app/features/team/presentation/widgets/track_map.dart';
-import 'package:fluxer_app/features/ui/ui.dart';
 import 'package:fluxer_app/material_ui.dart';
 import 'package:fluxer_app/shared/icons/phosphor.dart';
 
@@ -34,7 +33,7 @@ class LapSummaryTab extends StatelessWidget {
     final TeamTexts texts = TeamTexts.of(context);
     final LapComparison? comparison = this.comparison;
     final List<ZoneDifference> losses =
-        comparison?.biggestLosses(atLeast: kSameTimeSeconds) ??
+        comparison?.biggestLosses() ??
         const <ZoneDifference>[];
     return TeamList(
       children: <Widget>[

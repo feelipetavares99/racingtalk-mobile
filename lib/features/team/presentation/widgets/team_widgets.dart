@@ -97,6 +97,35 @@ class TeamPageFrame extends StatelessWidget {
   }
 }
 
+/// Tabs that shrink instead of running off a narrow screen.
+class TeamTabs extends StatelessWidget {
+  const TeamTabs({
+    required this.labels,
+    required this.selectedIndex,
+    required this.onChanged,
+    super.key,
+  });
+
+  final List<String> labels;
+  final int selectedIndex;
+  final ValueChanged<int> onChanged;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: EdgeInsets.symmetric(horizontal: context.layout.pageGutter),
+    child: FittedBox(
+      fit: BoxFit.scaleDown,
+      child: FluxerSegmentedTabs(
+        tabs: <FluxerTab>[
+          for (final String label in labels) FluxerTab(label: label),
+        ],
+        selectedIndex: selectedIndex,
+        onChanged: onChanged,
+      ),
+    ),
+  );
+}
+
 /// The scrolling body every team screen uses.
 class TeamList extends StatelessWidget {
   const TeamList({required this.children, super.key});

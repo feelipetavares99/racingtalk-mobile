@@ -126,14 +126,12 @@ class _DriverPageState extends ConsumerState<DriverPage> {
           _SessionCard(
             key: ValueKey<String>(session.sessionId),
             session: session,
-            onOpen: (TeamLap lap) => unawaited(
-              Navigator.of(context).push(
-                teamRoute(
-                  LapPage(
-                    channelId: widget.channelId,
-                    guildId: widget.guildId,
-                    lapId: lap.lapId,
-                  ),
+            onOpen: (TeamLap lap) => Navigator.of(context).push(
+              teamRoute(
+                LapPage(
+                  channelId: widget.channelId,
+                  guildId: widget.guildId,
+                  lapId: lap.lapId,
                 ),
               ),
             ),

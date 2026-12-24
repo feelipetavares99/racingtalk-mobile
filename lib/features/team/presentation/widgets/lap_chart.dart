@@ -6,7 +6,6 @@ import 'package:fluxer_app/features/team/domain/lap_telemetry.dart';
 import 'package:fluxer_app/features/team/presentation/team_colors.dart';
 import 'package:fluxer_app/features/team/presentation/widgets/lap_view_controller.dart';
 import 'package:fluxer_app/features/team/presentation/widgets/team_widgets.dart';
-import 'package:fluxer_app/features/ui/ui.dart';
 import 'package:fluxer_app/material_ui.dart';
 
 typedef LapSeries = ({Float64List values, Color color});

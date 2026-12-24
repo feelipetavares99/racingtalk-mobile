@@ -1,5 +1,3 @@
-import 'dart:async';
-
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:fluxer_app/core/theme/fluxer_theme_extension.dart';
 import 'package:fluxer_app/features/team/domain/team_drivers.dart';
@@ -8,7 +6,6 @@ import 'package:fluxer_app/features/team/presentation/driver_page.dart';
 import 'package:fluxer_app/features/team/presentation/team_texts.dart';
 import 'package:fluxer_app/features/team/presentation/widgets/team_widgets.dart';
 import 'package:fluxer_app/features/team/providers/team_providers.dart';
-import 'package:fluxer_app/features/ui/ui.dart';
 import 'package:fluxer_app/material_ui.dart';
 import 'package:fluxer_app/shared/icons/phosphor.dart';
 
@@ -83,14 +80,12 @@ class _DriverCard extends StatelessWidget {
     final TeamTexts texts = TeamTexts.of(context);
     final String? line = trackAndCarLine(card.latest.track, card.latest.car);
     return TeamCard(
-      onTap: () => unawaited(
-        Navigator.of(context).push(
-          teamRoute(
-            DriverPage(
-              channelId: channelId,
-              guildId: guildId,
-              ownerId: card.ownerId,
-            ),
+      onTap: () => Navigator.of(context).push(
+        teamRoute(
+          DriverPage(
+            channelId: channelId,
+            guildId: guildId,
+            ownerId: card.ownerId,
           ),
         ),
       ),

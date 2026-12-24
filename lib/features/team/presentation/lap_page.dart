@@ -127,12 +127,8 @@ class _LapPageState extends ConsumerState<LapPage> {
           ),
         ),
         SizedBox(height: context.layout.s3),
-        FluxerSegmentedTabs(
-          tabs: <FluxerTab>[
-            FluxerTab(label: texts.summary),
-            FluxerTab(label: texts.charts),
-            FluxerTab(label: texts.data),
-          ],
+        TeamTabs(
+          labels: <String>[texts.summary, texts.charts, texts.data],
           selectedIndex: _tab.index,
           onChanged: (int index) => setState(() => _tab = LapTab.values[index]),
         ),
@@ -259,28 +255,17 @@ class _CompareHeader extends StatelessWidget {
           ),
           SizedBox(height: context.layout.s2),
           if (rival != null)
-            _LapLine(
-              color: colors.rival,
-              ownerId: rival.ownerId,
-              guildId: guildId,
-              lapMs: rival.lapMs,
-              action: Semantics(
-                button: true,
-                child: InkWell(
-                  onTap: onPick,
-                  child: Padding(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 8,
-                      vertical: 12,
-                    ),
-                    child: Text(
-                      texts.change,
-                      style: context.textStyles.bodyMedium.copyWith(
-                        color: context.colors.textLink,
-                        fontWeight: FontWeight.w600,
-                      ),
-                    ),
-                  ),
+            Semantics(
+              button: true,
+              child: InkWell(
+                onTap: onPick,
+                child: _LapLine(
+                  color: colors.rival,
+                  ownerId: rival.ownerId,
+                  guildId: guildId,
+                  lapMs: rival.lapMs,
+                  note: texts.change,
+                  noteColor: context.colors.textLink,
                 ),
               ),
             )
@@ -298,16 +283,16 @@ class _LapLine extends StatelessWidget {
     required this.ownerId,
     required this.guildId,
     required this.lapMs,
-    this.note,
-    this.action,
+    required this.note,
+    this.noteColor,
   });
 
   final Color color;
   final String ownerId;
   final String? guildId;
   final int lapMs;
-  final String? note;
-  final Widget? action;
+  final String note;
+  final Color? noteColor;
 
   @override
   Widget build(BuildContext context) {
@@ -316,16 +301,17 @@ class _LapLine extends StatelessWidget {
         LapDot(color: color, size: 12),
         SizedBox(width: context.layout.s2),
         Expanded(
-          child: Row(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: <Widget>[
-              Flexible(
-                child: TeamDriverName(userId: ownerId, guildId: guildId),
+              TeamDriverName(userId: ownerId, guildId: guildId),
+              Text(
+                note,
+                style: context.textStyles.bodySmall.copyWith(
+                  color: noteColor ?? context.colors.textSecondary,
+                  fontWeight: noteColor == null ? null : FontWeight.w600,
+                ),
               ),
-              if (note != null) ...<Widget>[
-                SizedBox(width: context.layout.s2),
-                TeamHint(note!),
-              ],
-              ?action,
             ],
           ),
         ),

@@ -90,11 +90,8 @@ class _TeamPageState extends ConsumerState<TeamPage> {
       children: <Widget>[
         Padding(
           padding: EdgeInsets.only(bottom: context.layout.s2),
-          child: FluxerSegmentedTabs(
-            tabs: <FluxerTab>[
-              FluxerTab(label: texts.drivers),
-              FluxerTab(label: texts.records),
-            ],
+          child: TeamTabs(
+            labels: <String>[texts.drivers, texts.records],
             selectedIndex: _tab,
             onChanged: (int index) => setState(() => _tab = index),
           ),

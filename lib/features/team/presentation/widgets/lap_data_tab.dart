@@ -5,7 +5,6 @@ import 'package:fluxer_app/features/team/presentation/team_colors.dart';
 import 'package:fluxer_app/features/team/presentation/team_texts.dart';
 import 'package:fluxer_app/features/team/presentation/widgets/lap_chart.dart';
 import 'package:fluxer_app/features/team/presentation/widgets/team_widgets.dart';
-import 'package:fluxer_app/features/ui/ui.dart';
 import 'package:fluxer_app/material_ui.dart';
 
 /// The numbers of both laps, one row per measure.

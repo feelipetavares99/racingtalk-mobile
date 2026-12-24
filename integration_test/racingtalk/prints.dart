@@ -87,11 +87,9 @@ Future<void> _photographTeam() async {
     '11-volta-dados': _lapPage(LapTab.data),
   };
   for (final MapEntry<String, Widget> page in pages.entries) {
-    unawaited(
-      rootNavigatorKey.currentState!.push(
-        teamRoute(
-          ProviderScope(overrides: demoTeamOverrides(), child: page.value),
-        ),
+    rootNavigatorKey.currentState!.push(
+      teamRoute(
+        ProviderScope(overrides: demoTeamOverrides(), child: page.value),
       ),
     );
     await _wait(4);

@@ -146,11 +146,9 @@ class _Records extends StatelessWidget {
   final String channelId;
   final String? guildId;
 
-  void _open(BuildContext context, BestLap lap) => unawaited(
-    Navigator.of(context).push(
-      teamRoute(
-        LapPage(channelId: channelId, guildId: guildId, lapId: lap.lapId),
-      ),
+  void _open(BuildContext context, BestLap lap) => Navigator.of(context).push(
+    teamRoute(
+      LapPage(channelId: channelId, guildId: guildId, lapId: lap.lapId),
     ),
   );
 

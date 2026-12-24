@@ -41,7 +41,7 @@ class _EmptyFirstPageApi extends DemoTeamApi {
     String? before,
   }) async => before == null
       ? const TeamLapPage(laps: <TeamLap>[], nextBefore: 'older')
-      : super.laps(channelId, ownerId: ownerId, before: before);
+      : await super.laps(channelId, ownerId: ownerId, before: before);
 }
 
 Future<void> _settle(WidgetTester tester) async {
